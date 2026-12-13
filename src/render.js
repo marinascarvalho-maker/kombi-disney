@@ -56,7 +56,7 @@ const PERIODO = {
   dia: 'De dia',
   almoço: 'Almoço',
 }
-const DOTS = ['#E3001B', '#2F8FE0', '#FFC20E', '#111111']
+const DOTS = ['#F46FB0', '#4FA8F0', '#FFD43B', '#3CC6C9', '#A98BE8', '#8ED23F']
 const PEAK = 'Tempos de carro sem trânsito. No pico, conte mais 20% a 40%.'
 const RANK = { atrasado: 0, hoje: 1, amanha: 2, breve: 3, livre: 4, futuro: 5 }
 
@@ -65,6 +65,22 @@ function img(path, alt = '') {
   if (!safe) return ''
   const hidden = alt ? '' : ' aria-hidden="true"'
   return `<img src="${esc(asset(safe))}" alt="${esc(alt)}"${hidden} />`
+}
+
+function catClass(categoria) {
+  if (categoria === 'parque') return 'cat-parque'
+  if (categoria === 'compras') return 'cat-compras'
+  if (categoria === 'comida') return 'cat-comida'
+  if (categoria === 'viagem') return 'cat-viagem'
+  return 'cat-passeio'
+}
+
+function ingressoClass(text) {
+  const value = String(text || '').toLowerCase()
+  if (value.includes('já tem') || value.includes('inclu') || value.includes('grátis') || value.includes('gratis')) return 'chip-ok'
+  if (value.includes('comprar') || value.includes('pagar')) return 'chip-buy'
+  if (value.includes('reserv')) return 'chip-book'
+  return 'chip-soft'
 }
 
 function ctx(state) {
@@ -339,7 +355,7 @@ function renderItem(item, index, day, state, c, marks) {
         <h3><span class="emo">${esc(item.emoji || '')}</span>${esc(item.nome)}</h3>
         <div class="chips">
           ${item.status ? `<span class="chip ${statusClass(item.status)}" title="${esc(leg)}">${esc(item.status)}</span>` : ''}
-          ${item.ingresso ? `<span class="chip chip-soft">${esc(item.ingresso)}</span>` : ''}
+          ${item.ingresso ? `<span class="chip ${ingressoClass(item.ingresso)}">${esc(item.ingresso)}</span>` : ''}
           ${pastChip}
           ${youChip}
         </div>
@@ -505,7 +521,7 @@ function renderPlaces(state, c) {
         ? state.data.lugares.length
         : state.data.lugares.filter((place) => item.cats.includes(place.categoria)).length
     const on = item.id === filter.id
-    return `<button type="button" class="filter" data-filter="${item.id}" aria-pressed="${on ? 'true' : 'false'}">${esc(item.label)} ${count}</button>`
+    return `<button type="button" class="filter f-${item.id}" data-filter="${item.id}" aria-pressed="${on ? 'true' : 'false'}">${esc(item.label)} ${count}</button>`
   }).join('')
   const cards = places
     .map((place) => {
@@ -523,7 +539,7 @@ function renderPlaces(state, c) {
         if (horas.fonte) fonte = `<details class="fonte"><summary>Fonte do horário</summary><p class="fine">${esc(horas.fonte)}</p></details>`
       }
       const house = routesFromHouse(state.privado, place)
-      return `<article class="card" id="place-${esc(place.id)}">
+      return `<article class="card ${catClass(place.categoria)}" id="place-${esc(place.id)}">
         <p class="kicker">${esc(CAT[place.categoria] || place.categoria)} ${esc(place.emoji || '')}</p>
         <h2>${esc(place.nome)}</h2>
         <p class="fine">${esc(distanceLine(place.da_casa))}</p>
