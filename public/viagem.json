@@ -1,0 +1,2955 @@
+{
+ "app": {
+  "nome": "Kombi Disney",
+  "versao_dados": "2026-12-13",
+  "atualizado_em": "2026-12-13T14:30:00-03:00",
+  "fuso_viagem": "America/New_York",
+  "fuso_familia": "America/Fortaleza",
+  "diferenca_horas": "Orlando = Fortaleza − 2h",
+  "cores": {
+   "vermelho": "#E3001B",
+   "amarelo": "#FFC20E",
+   "preto": "#0B0B0B",
+   "branco": "#FFFFFF",
+   "azul_kombi": "#2F8FE0"
+  },
+  "logo": "logo/logo-kombi-disney-v1-sticker.png",
+  "padrao_fundo": "padrao-pijama.svg",
+  "icones": "icons/icons.json"
+ },
+ "viagem": {
+  "titulo": "Orlando 2026/2027",
+  "inicio": "2026-12-26",
+  "fim": "2027-01-07",
+  "cidade_base": "Clermont, FL (Windsor Cay)",
+  "total_pessoas": 15,
+  "nota_privacidade": "Endereço da casa, telefones da família e da agência e lembretes ligados a documentos ficam em privado.json (atrás do código da família)."
+ },
+ "grupos": {
+  "familia-marina": "Família da Marina",
+  "familia-bia": "Família da Bia",
+  "avos": "Tio Gama e Tia Valéria",
+  "familia-thais": "Família da Thaís"
+ },
+ "participantes": [
+  {
+   "id": "marina",
+   "apelido": "Marina",
+   "grupo": "familia-marina",
+   "categoria": "adulto",
+   "personagem_favorito": "",
+   "icone_personagem": null
+  },
+  {
+   "id": "gama",
+   "apelido": "Gama",
+   "grupo": "familia-marina",
+   "categoria": "adulto",
+   "personagem_favorito": "",
+   "icone_personagem": null
+  },
+  {
+   "id": "malu",
+   "apelido": "Malu",
+   "grupo": "familia-marina",
+   "categoria": "adulto (13 anos: paga como adulto)",
+   "personagem_favorito": "",
+   "icone_personagem": null
+  },
+  {
+   "id": "mila",
+   "apelido": "Mila",
+   "grupo": "familia-marina",
+   "categoria": "criança (adulto na Disney a partir de 10 anos)",
+   "personagem_favorito": "",
+   "icone_personagem": null
+  },
+  {
+   "id": "celina",
+   "apelido": "Celina",
+   "grupo": "familia-marina",
+   "categoria": "criança",
+   "personagem_favorito": "",
+   "icone_personagem": null
+  },
+  {
+   "id": "bia",
+   "apelido": "Bia",
+   "grupo": "familia-bia",
+   "categoria": "adulto",
+   "personagem_favorito": "",
+   "icone_personagem": null
+  },
+  {
+   "id": "jeff",
+   "apelido": "Jeff",
+   "grupo": "familia-bia",
+   "categoria": "adulto",
+   "personagem_favorito": "",
+   "icone_personagem": null
+  },
+  {
+   "id": "gustavo",
+   "apelido": "Gustavo",
+   "grupo": "familia-bia",
+   "categoria": "criança",
+   "personagem_favorito": "",
+   "icone_personagem": null
+  },
+  {
+   "id": "matheus",
+   "apelido": "Matheus",
+   "grupo": "familia-bia",
+   "categoria": "bebê (não paga ingresso)",
+   "personagem_favorito": "",
+   "icone_personagem": null
+  },
+  {
+   "id": "tio-gama",
+   "apelido": "Tio Gama",
+   "grupo": "avos",
+   "categoria": "adulto",
+   "personagem_favorito": "",
+   "icone_personagem": null
+  },
+  {
+   "id": "tia-valeria",
+   "apelido": "Tia Valéria",
+   "grupo": "avos",
+   "categoria": "adulto",
+   "personagem_favorito": "",
+   "icone_personagem": null
+  },
+  {
+   "id": "thais",
+   "apelido": "Thaís",
+   "grupo": "familia-thais",
+   "categoria": "adulto",
+   "personagem_favorito": "",
+   "icone_personagem": null
+  },
+  {
+   "id": "raul",
+   "apelido": "Raul",
+   "grupo": "familia-thais",
+   "categoria": "adulto",
+   "personagem_favorito": "",
+   "icone_personagem": null
+  },
+  {
+   "id": "bebel",
+   "apelido": "Bebel",
+   "grupo": "familia-thais",
+   "categoria": "criança",
+   "personagem_favorito": "",
+   "icone_personagem": null
+  },
+  {
+   "id": "clarinha",
+   "apelido": "Clarinha",
+   "grupo": "familia-thais",
+   "categoria": "criança (até 3 anos: grátis na maioria dos lugares)",
+   "personagem_favorito": "",
+   "icone_personagem": null
+  }
+ ],
+ "voos": {
+  "observacao": "Horários locais de cada aeroporto. Valem pra todos com passagem emitida; as passagens da família da Thaís ainda não aparecem nos arquivos.",
+  "ida": [
+   {
+    "data": "2026-12-26",
+    "voo": "Azul AD4656",
+    "de": "Fortaleza (FOR)",
+    "sai": "10:15",
+    "para": "Recife (REC)",
+    "chega": "11:30"
+   },
+   {
+    "data": "2026-12-26",
+    "voo": "Azul AD8710",
+    "de": "Recife (REC)",
+    "sai": "13:10",
+    "para": "Orlando (MCO)",
+    "chega": "20:00",
+    "duracao": "8h50"
+   }
+  ],
+  "volta": [
+   {
+    "data": "2027-01-07",
+    "voo": "Azul AD8709",
+    "de": "Orlando (MCO)",
+    "sai": "22:00",
+    "para": "Campinas (VCP)",
+    "chega": "08:55 (08/01)"
+   },
+   {
+    "data": "2027-01-08",
+    "voo": "Azul AD2798",
+    "de": "Campinas (VCP)",
+    "sai": "13:35",
+    "para": "Fortaleza (FOR)",
+    "chega": "17:05"
+   }
+  ],
+  "familia_thais": {
+   "status": "PENDENTE",
+   "texto": "Volta prevista em 04/01 à noite; passagens não emitidas nos arquivos — conferir."
+  },
+  "bagagem": "Por pessoa (conforme bilhete): item pessoal 10 kg + mala de mão 10 kg; malas de 23 kg despachadas conforme combinado por família."
+ },
+ "hospedagem": {
+  "nome": "Casa em Clermont (Windsor Cay)",
+  "check_in": "a partir das 16:00 de 26/12",
+  "check_out": "até 10:00 de 07/01",
+  "entrada": "autoatendimento por código (no modo família)",
+  "destaques": [
+   "10 quartos, 8 banheiros",
+   "piscina privativa telada (aquecimento opcional, US$ 35/dia, pedir com 48 h, mín. 2 dias)",
+   "quartos temáticos: Harry Potter, princesas, Toy Story, Mickey e Minnie",
+   "berço e cadeirinha de alimentação grátis sob pedido",
+   "clube do resort (Reef Club): lazy river, toboáguas, minigolfe, arcade, splash pad"
+  ],
+  "estacionamento": "driveway para 2 carros (conferir regras do condomínio para o 3º)"
+ },
+ "dias": [
+  {
+   "data": "2026-12-26",
+   "dia_semana": "sáb",
+   "titulo": "Chegada",
+   "tipo": "viagem",
+   "look_do_dia": {
+    "texto": "Todos de preto",
+    "emoji": "🖤"
+   },
+   "itens": [
+    {
+     "hora": "10:15",
+     "ingresso": "já tem passagem",
+     "lugar": null,
+     "quem": null,
+     "quem_texto": "todos (passagens da família da Thaís: conferir emissão)",
+     "detalhe": "Chega em Recife às 11h30 (horário do Brasil)",
+     "link": null,
+     "periodo": "manhã",
+     "nome": "Voo Fortaleza → Recife (Azul AD4656)",
+     "emoji": "✈️",
+     "categoria": "voo",
+     "status": "CONFIRMADO"
+    },
+    {
+     "hora": "13:10",
+     "ingresso": "já tem passagem",
+     "lugar": "mco",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "8h50 de voo · pousa em Orlando às 20h00 (horário de Orlando, 2h a menos que Fortaleza)",
+     "link": null,
+     "periodo": "tarde",
+     "nome": "Voo Recife → Orlando (Azul AD8710)",
+     "emoji": "✈️",
+     "categoria": "voo",
+     "status": "CONFIRMADO"
+    },
+    {
+     "hora": "20:00",
+     "ingresso": null,
+     "lugar": "mco",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": null,
+     "link": null,
+     "periodo": "noite",
+     "nome": "Chegada em Orlando (MCO), imigração e bagagens",
+     "emoji": "🛬",
+     "categoria": "viagem",
+     "status": "CONFIRMADO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": null,
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Carros reservados pelo Gama (locadora e horário não estão nos arquivos)",
+     "link": null,
+     "periodo": "noite",
+     "nome": "Retirar os carros",
+     "emoji": "🚗",
+     "categoria": "carro",
+     "status": "CONFIRMADO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": "walmart-cagan",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Walmart perto de casa (~5 min) abre até ~23h — água, café da manhã, fraldas",
+     "link": null,
+     "periodo": "noite",
+     "nome": "Mercado rápido no caminho",
+     "emoji": "🛒",
+     "categoria": "compras",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": null,
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Check-in a partir das 16h (autoatendimento). Endereço e instruções no modo família (código).",
+     "link": null,
+     "periodo": "noite",
+     "nome": "Check-in na casa em Clermont",
+     "emoji": "🏡",
+     "categoria": "hospedagem",
+     "status": "CONFIRMADO"
+    }
+   ],
+   "lembretes_do_dia": [
+    "Pousa às 20h: ajuste o relógio (Orlando = Fortaleza − 2h)",
+    "Leve casaco na bagagem de mão: pode estar frio à noite"
+   ],
+   "clima_normal": {
+    "dia": "26/12",
+    "max_media": 22.3,
+    "min_media": 12.5,
+    "max_recorde_10a": 28.4,
+    "min_recorde_10a": 1.5,
+    "chance_chuva_pct": 0,
+    "anos": 11,
+    "ano_passado": {
+     "max": 26.8,
+     "min": 12.5,
+     "chuva_mm": 0
+    }
+   }
+  },
+  {
+   "data": "2026-12-27",
+   "dia_semana": "dom",
+   "titulo": "Supermercado, churrasco + ICE!",
+   "tipo": "casa",
+   "look_do_dia": {
+    "texto": "Livre",
+    "emoji": "👕"
+   },
+   "itens": [
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": null,
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": null,
+     "link": null,
+     "periodo": "manhã",
+     "nome": "Manhã tranquila em casa",
+     "emoji": "😴",
+     "categoria": "casa",
+     "status": "CONFIRMADO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": "walmart-cagan",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Opções: Walmart (~5 min), Publix (~5 min) ou Target (~12 min)",
+     "link": null,
+     "periodo": "manhã",
+     "nome": "Supermercado: carne do churrasco e compras da semana",
+     "emoji": "🛒",
+     "categoria": "compras",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": null,
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": null,
+     "link": null,
+     "periodo": "almoço",
+     "nome": "Churrasco em família na casa",
+     "emoji": "🍖",
+     "categoria": "comida",
+     "status": "CONFIRMADO"
+    },
+    {
+     "hora": "16:00",
+     "ingresso": "já tem ingresso",
+     "lugar": "gaylord-palms",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Horário marcado: chegar 15 min antes (~25 min de carro). Lá dentro fica a cerca de −13 °C (9 °F): o local empresta casacos, mas vá de calça, meia grossa e luva. Estacionamento à parte. Clarinha e Matheus não precisam de ingresso.",
+     "link": "https://christmasatgaylordpalms.com",
+     "periodo": "tarde",
+     "nome": "ICE! featuring The Polar Express (Gaylord Palms)",
+     "emoji": "❄️",
+     "categoria": "natal",
+     "status": "CONFIRMADO"
+    },
+    {
+     "hora": null,
+     "ingresso": "grátis",
+     "lugar": "gaylord-palms",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Grátis: átrios com 3 milhões de luzes, árvore de 18 m, Christmas Tree Trail e show #LIT (19h50 e 21h15). Pagos: Snow Flow (US$ 28,22, mín. 1,07 m), kit de gingerbread (desde US$ 13,99). Jantar: Wreckers (mais descontraído pras crianças), Old Hickory, MOOR ou Villa de Flora.",
+     "link": null,
+     "periodo": "fim do dia",
+     "nome": "Passeio de Natal no Gaylord Palms",
+     "emoji": "🎄",
+     "categoria": "natal",
+     "status": "SUGESTÃO"
+    }
+   ],
+   "lembretes_do_dia": [],
+   "clima_normal": {
+    "dia": "27/12",
+    "max_media": 23.4,
+    "min_media": 13.4,
+    "max_recorde_10a": 28.1,
+    "min_recorde_10a": 2.1,
+    "chance_chuva_pct": 18,
+    "anos": 11,
+    "ano_passado": {
+     "max": 25.1,
+     "min": 11.8,
+     "chuva_mm": 0
+    }
+   }
+  },
+  {
+   "data": "2026-12-28",
+   "dia_semana": "seg",
+   "titulo": "Magic Kingdom",
+   "tipo": "parque",
+   "look_do_dia": {
+    "texto": "Todos de mostarda (ou tema Mickey, a fechar)",
+    "emoji": "🟡"
+   },
+   "itens": [
+    {
+     "hora": "08:00",
+     "ingresso": "já tem ingresso",
+     "lugar": "magic-kingdom",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Ingresso Disney + Guia Virtual Memoir (WhatsApp). Parque 8h–23h. Estacionar no TTC e pegar barca/monotrilho.",
+     "link": null,
+     "periodo": "dia todo",
+     "nome": "Magic Kingdom",
+     "emoji": "🏰",
+     "categoria": "parque",
+     "status": "CONFIRMADO"
+    },
+    {
+     "hora": "12:00",
+     "ingresso": "incluído",
+     "lugar": "magic-kingdom",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": null,
+     "link": null,
+     "periodo": "tarde",
+     "nome": "Desfile de Natal (12h e 15h)",
+     "emoji": "🎅",
+     "categoria": "show",
+     "status": "CONFIRMADO"
+    },
+    {
+     "hora": "20:00",
+     "ingresso": "incluído",
+     "lugar": "magic-kingdom",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": null,
+     "link": null,
+     "periodo": "noite",
+     "nome": "Fogos de Natal",
+     "emoji": "🎆",
+     "categoria": "show",
+     "status": "CONFIRMADO"
+    },
+    {
+     "hora": null,
+     "ingresso": "falta comprar",
+     "lugar": null,
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "A Memoir compra ~3 dias antes (~25/12), com cartão cadastrado na conta Disney",
+     "link": null,
+     "periodo": "antes",
+     "nome": "Lightning Lane Multi Pass",
+     "emoji": "⚡",
+     "categoria": "reserva",
+     "status": "PENDENTE"
+    },
+    {
+     "hora": null,
+     "ingresso": "falta reservar",
+     "lugar": null,
+     "quem": [
+      "celina",
+      "bebel",
+      "clarinha"
+     ],
+     "quem_texto": null,
+     "detalhe": "Memoir procurando vaga",
+     "link": null,
+     "periodo": "dia",
+     "nome": "Bibbidi Bobbidi Boutique",
+     "emoji": "👸",
+     "categoria": "reserva",
+     "status": "PENDENTE"
+    }
+   ],
+   "lembretes_do_dia": [
+    "Sair cedo: estacionamento + barca levam 30–45 min",
+    "Noite fria: casaco, touca pros pequenos"
+   ],
+   "clima_normal": {
+    "dia": "28/12",
+    "max_media": 23.9,
+    "min_media": 15.1,
+    "max_recorde_10a": 28.4,
+    "min_recorde_10a": 5.6,
+    "chance_chuva_pct": 18,
+    "anos": 11,
+    "ano_passado": {
+     "max": 25,
+     "min": 12.9,
+     "chuva_mm": 0.2
+    }
+   }
+  },
+  {
+   "data": "2026-12-29",
+   "dia_semana": "ter",
+   "titulo": "Descanso + shopping",
+   "tipo": "compras",
+   "look_do_dia": {
+    "texto": "Livre",
+    "emoji": "👕"
+   },
+   "itens": [
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": null,
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": null,
+     "link": null,
+     "periodo": "manhã",
+     "nome": "Dormir até mais tarde e descansar",
+     "emoji": "😴",
+     "categoria": "casa",
+     "status": "CONFIRMADO"
+    },
+    {
+     "hora": "11:00",
+     "ingresso": null,
+     "lugar": "mall-millenia",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Não reserva pra grupo grande (só até 6 pelo app). Chegar na abertura (11h) ou entrar na fila virtual pelo app.",
+     "link": "https://www.thecheesecakefactory.com/locations/orlando-mall-at-millenia",
+     "periodo": "almoço",
+     "nome": "The Cheesecake Factory (Mall at Millenia)",
+     "emoji": "🍰",
+     "categoria": "comida",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": "florida-mall",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Florida Mall ~40 min da casa (~14 min do Millenia). Kipling na suíte 216 do Florida Mall. Apple nos dois.",
+     "link": null,
+     "periodo": "tarde",
+     "nome": "Shopping: The Florida Mall (principal) ou Mall at Millenia",
+     "emoji": "🛍️",
+     "categoria": "compras",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": "falta comprar",
+     "lugar": "florida-mall",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "25+ atividades · US$ 30,99 + taxa (US$ 3 a menos online) · até 2 anos grátis · 10h–20h nesta data · grupo de 15+ tem desconto reservando antes · 3–4 h",
+     "link": "https://www.crayolaexperience.com/orlando/",
+     "periodo": "tarde",
+     "nome": "Crayola Experience (Florida Mall)",
+     "emoji": "🖍️",
+     "categoria": "atracao",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": "falta comprar",
+     "lugar": "florida-mall",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Imersiva, nova (abriu 20/11/2026) · US$ 22 (11+) e US$ 16 (3–10) · horário marcado 10h–19h · meia obrigatória · ~45 min",
+     "link": "https://dopaminelandexperience.com/orlando/",
+     "periodo": "tarde",
+     "nome": "Dopamine Land (Florida Mall)",
+     "emoji": "🌈",
+     "categoria": "atracao",
+     "status": "SUGESTÃO"
+    }
+   ],
+   "lembretes_do_dia": [],
+   "clima_normal": {
+    "dia": "29/12",
+    "max_media": 23.7,
+    "min_media": 14.8,
+    "max_recorde_10a": 29.3,
+    "min_recorde_10a": 7.3,
+    "chance_chuva_pct": 18,
+    "anos": 11,
+    "ano_passado": {
+     "max": 25.5,
+     "min": 12.5,
+     "chuva_mm": 0.2
+    }
+   }
+  },
+  {
+   "data": "2026-12-30",
+   "dia_semana": "qua",
+   "titulo": "Epcot",
+   "tipo": "parque",
+   "look_do_dia": {
+    "texto": "Livre",
+    "emoji": "👕"
+   },
+   "itens": [
+    {
+     "hora": "09:00",
+     "ingresso": "já tem ingresso",
+     "lugar": "epcot",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Ingresso Disney + Guia Virtual Memoir. Parque 9h–21h. Último dia do Festival of the Holidays.",
+     "link": null,
+     "periodo": "dia todo",
+     "nome": "Epcot",
+     "emoji": "🌐",
+     "categoria": "parque",
+     "status": "CONFIRMADO"
+    },
+    {
+     "hora": null,
+     "ingresso": "falta reservar",
+     "lugar": "epcot",
+     "quem": [
+      "marina",
+      "gama",
+      "malu",
+      "mila",
+      "celina",
+      "thais",
+      "raul",
+      "bebel",
+      "clarinha"
+     ],
+     "quem_texto": "famílias da Thaís e da Marina (avós a decidir)",
+     "detalhe": "Memoir buscando reserva",
+     "link": null,
+     "periodo": "almoço",
+     "nome": "Almoço com princesas no Akershus",
+     "emoji": "👑",
+     "categoria": "reserva",
+     "status": "PENDENTE"
+    },
+    {
+     "hora": "21:15",
+     "ingresso": "incluído",
+     "lugar": "epcot",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": null,
+     "link": null,
+     "periodo": "noite",
+     "nome": "Show Luminous",
+     "emoji": "🎆",
+     "categoria": "show",
+     "status": "CONFIRMADO"
+    },
+    {
+     "hora": null,
+     "ingresso": "falta comprar",
+     "lugar": null,
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Memoir compra ~3 dias antes (~27/12)",
+     "link": null,
+     "periodo": "antes",
+     "nome": "Lightning Lane Multi Pass",
+     "emoji": "⚡",
+     "categoria": "reserva",
+     "status": "PENDENTE"
+    }
+   ],
+   "lembretes_do_dia": [
+    "Ano passado, neste dia, a mínima foi 6 °C: casaco pra noite do Luminous"
+   ],
+   "clima_normal": {
+    "dia": "30/12",
+    "max_media": 22.4,
+    "min_media": 13.7,
+    "max_recorde_10a": 29.1,
+    "min_recorde_10a": 5.9,
+    "chance_chuva_pct": 27,
+    "anos": 11,
+    "ano_passado": {
+     "max": 15.2,
+     "min": 5.9,
+     "chuva_mm": 0
+    }
+   }
+  },
+  {
+   "data": "2026-12-31",
+   "dia_semana": "qui",
+   "titulo": "Compras + lanternas e Réveillon",
+   "tipo": "evento",
+   "look_do_dia": {
+    "texto": "Livre",
+    "emoji": "👕"
+   },
+   "itens": [
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": "walmart-cagan",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Walmart (~5 min) · Five Below Flamingo Crossings (~15 min) · Ulta: unidade a confirmar",
+     "link": null,
+     "periodo": "manhã",
+     "nome": "Compras perto de casa e no caminho",
+     "emoji": "🛒",
+     "categoria": "compras",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": "vineland-outlets",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Hoje abre 10h–18h · tem Kipling · outlet → casa ~28 min",
+     "link": null,
+     "periodo": "manhã",
+     "nome": "Orlando Vineland Premium Outlets",
+     "emoji": "🏷️",
+     "categoria": "compras",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": "13:30",
+     "ingresso": null,
+     "lugar": null,
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": null,
+     "link": null,
+     "periodo": "tarde",
+     "nome": "Voltar pra casa: almoço e descanso",
+     "emoji": "🏡",
+     "categoria": "casa",
+     "status": "CONFIRMADO"
+    },
+    {
+     "hora": "14:15",
+     "ingresso": null,
+     "lugar": "lights-fest",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "~1h20 sem trânsito; contar 1h30–1h45 no Réveillon",
+     "link": null,
+     "periodo": "tarde",
+     "nome": "Sair pra Dade City (entre 14h15 e 15h)",
+     "emoji": "🚗",
+     "categoria": "carro",
+     "status": "CONFIRMADO"
+    },
+    {
+     "hora": "16:00",
+     "ingresso": "já tem ingresso",
+     "lugar": "lights-fest",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Portões às 16h · soltar as lanternas quando escurecer · estacionamento US$ 30 por carro na chegada. Há um pedido à organização aguardando resposta: conferir com a Marina.",
+     "link": null,
+     "periodo": "noite",
+     "nome": "The Lights Fest — lanternas na água",
+     "emoji": "🏮",
+     "categoria": "evento",
+     "status": "CONFIRMADO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": null,
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": null,
+     "link": null,
+     "periodo": "noite",
+     "nome": "Voltar pra virada em casa",
+     "emoji": "🥂",
+     "categoria": "casa",
+     "status": "CONFIRMADO"
+    }
+   ],
+   "lembretes_do_dia": [
+    "Ano passado, neste dia, a mínima foi 2 °C: casaco, touca e luva pro evento ao ar livre",
+    "Lojas fecham mais cedo no dia 31"
+   ],
+   "clima_normal": {
+    "dia": "31/12",
+    "max_media": 22.8,
+    "min_media": 13.2,
+    "max_recorde_10a": 28.2,
+    "min_recorde_10a": 2,
+    "chance_chuva_pct": 9,
+    "anos": 11,
+    "ano_passado": {
+     "max": 13.5,
+     "min": 2,
+     "chuva_mm": 0
+    }
+   }
+  },
+  {
+   "data": "2027-01-01",
+   "dia_semana": "sex",
+   "titulo": "Churrasco + Dazzling Nights",
+   "tipo": "casa",
+   "look_do_dia": {
+    "texto": "Livre",
+    "emoji": "👕"
+   },
+   "itens": [
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": null,
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Piscina aquecida é opcional (pedir com 48 h)",
+     "link": null,
+     "periodo": "manhã",
+     "nome": "Piscina e descanso",
+     "emoji": "🏊",
+     "categoria": "casa",
+     "status": "CONFIRMADO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": null,
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": null,
+     "link": null,
+     "periodo": "almoço",
+     "nome": "Churrasco em família na casa",
+     "emoji": "🍖",
+     "categoria": "comida",
+     "status": "CONFIRMADO"
+    },
+    {
+     "hora": "17:30",
+     "ingresso": "falta comprar",
+     "lugar": "leu-gardens",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Noite Value: entrada a cada 15 min das 17h30 às 21h · adulto (13+) US$ 44 / 42 / 35 conforme o horário · criança 4–12 US$ 42 / 40 / 33 · até 3 anos grátis · só online",
+     "link": "https://www.dazzlingorlando.com/tickets",
+     "periodo": "fim do dia",
+     "nome": "Dazzling Nights no Leu Gardens",
+     "emoji": "✨",
+     "categoria": "natal",
+     "status": "A COMPRAR"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": null,
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": null,
+     "link": null,
+     "periodo": "noite",
+     "nome": "Dormir cedo: dois dias de parque seguidos",
+     "emoji": "🛌",
+     "categoria": "casa",
+     "status": "CONFIRMADO"
+    }
+   ],
+   "lembretes_do_dia": [
+    "Comprar o Dazzling Nights antes (só online)"
+   ],
+   "clima_normal": {
+    "dia": "01/01",
+    "max_media": 23.2,
+    "min_media": 12.8,
+    "max_recorde_10a": 28.6,
+    "min_recorde_10a": 3.2,
+    "chance_chuva_pct": 9,
+    "anos": 11,
+    "ano_passado": {
+     "max": 17.9,
+     "min": 3.2,
+     "chuva_mm": 0
+    }
+   }
+  },
+  {
+   "data": "2027-01-02",
+   "dia_semana": "sáb",
+   "titulo": "Islands of Adventure",
+   "tipo": "parque",
+   "look_do_dia": {
+    "texto": "Todo mundo de verde (Grinch)",
+    "emoji": "💚"
+   },
+   "itens": [
+    {
+     "hora": null,
+     "ingresso": "falta pagar",
+     "lugar": "universal",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Todos querem · ~US$ 65 por adulto e US$ 39 por criança + taxas · a Memoir avisou que horários estão esgotando · falta pagar",
+     "link": null,
+     "periodo": "manhã",
+     "nome": "Café da manhã com o Grinch (Circus McGurkus)",
+     "emoji": "💚",
+     "categoria": "comida",
+     "status": "PENDENTE"
+    },
+    {
+     "hora": "09:00",
+     "ingresso": "já tem ingresso",
+     "lugar": "universal",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Ingresso Universal + Express + Guia Virtual Memoir · parque 9h–22h · Grinchmas no Seuss Landing e Natal em Hogsmeade",
+     "link": null,
+     "periodo": "dia todo",
+     "nome": "Islands of Adventure",
+     "emoji": "🦖",
+     "categoria": "parque",
+     "status": "CONFIRMADO"
+    }
+   ],
+   "lembretes_do_dia": [
+    "Dia do verde Grinch 💚"
+   ],
+   "clima_normal": {
+    "dia": "02/01",
+    "max_media": 22.5,
+    "min_media": 13.1,
+    "max_recorde_10a": 29.6,
+    "min_recorde_10a": 3.7,
+    "chance_chuva_pct": 18,
+    "anos": 11,
+    "ano_passado": {
+     "max": 21.1,
+     "min": 6.3,
+     "chuva_mm": 0
+    }
+   }
+  },
+  {
+   "data": "2027-01-03",
+   "dia_semana": "dom",
+   "titulo": "Universal Studios",
+   "tipo": "parque",
+   "look_do_dia": {
+    "texto": "Todo mundo de amarelo (Minions)",
+    "emoji": "💛"
+   },
+   "itens": [
+    {
+     "hora": "09:00",
+     "ingresso": "já tem ingresso",
+     "lugar": "universal",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Ingresso Universal + Express + Guia Virtual Memoir · parque 9h–22h · Natal no Diagon Alley · último dia do Natal da Universal",
+     "link": null,
+     "periodo": "dia todo",
+     "nome": "Universal Studios Florida",
+     "emoji": "🎬",
+     "categoria": "parque",
+     "status": "CONFIRMADO"
+    },
+    {
+     "hora": "17:30",
+     "ingresso": "incluído",
+     "lugar": "universal",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": null,
+     "link": null,
+     "periodo": "fim da tarde",
+     "nome": "Desfile de Natal da Macy's",
+     "emoji": "🎈",
+     "categoria": "show",
+     "status": "CONFIRMADO"
+    }
+   ],
+   "lembretes_do_dia": [
+    "Nas normais, 03/01 é o dia com mais chance de chuva: leve capa"
+   ],
+   "clima_normal": {
+    "dia": "03/01",
+    "max_media": 22,
+    "min_media": 12.6,
+    "max_recorde_10a": 29.8,
+    "min_recorde_10a": 1.3,
+    "chance_chuva_pct": 64,
+    "anos": 11,
+    "ano_passado": {
+     "max": 24.2,
+     "min": 12.4,
+     "chuva_mm": 3.3
+    }
+   }
+  },
+  {
+   "data": "2027-01-04",
+   "dia_semana": "seg",
+   "titulo": "Aniversário da Thaís 🎂",
+   "tipo": "casa",
+   "look_do_dia": {
+    "texto": "Livre",
+    "emoji": "👕"
+   },
+   "itens": [
+    {
+     "hora": "07:30",
+     "ingresso": "falta reservar",
+     "lugar": "topolinos",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "US$ 59 adulto / US$ 39 criança (3–9) · ~US$ 746 pro grupo + imposto e gorjeta · 2 reservas (ex.: 8 + 7) · 7h30–12h15 · estacionamento grátis com a reserva",
+     "link": "https://disneyworld.disney.go.com/dining/riviera-resort/topolinos-terrace/",
+     "periodo": "manhã",
+     "nome": "Café da manhã no Topolino's Terrace com a turma do Mickey",
+     "emoji": "🥐",
+     "categoria": "comida",
+     "status": "A RESERVAR"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": null,
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": null,
+     "link": null,
+     "periodo": "manhã",
+     "nome": "Volta pra casa: piscina e descanso",
+     "emoji": "🏡",
+     "categoria": "casa",
+     "status": "CONFIRMADO"
+    },
+    {
+     "hora": null,
+     "ingresso": "grátis",
+     "lugar": "horizon-west-park",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "O mais perto (~26 min) · parquinho inclusivo novo · 8h–18h · tirolesa não confirmada",
+     "link": null,
+     "periodo": "tarde",
+     "nome": "Parquinho ao ar livre: Horizon West Regional Park",
+     "emoji": "🛝",
+     "categoria": "parquinho",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": "grátis",
+     "lugar": "dr-phillips-park",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Dr. P. Phillips (~31 min) · com tirolesa: Laureate Park, Lake Nona (~44 min) ou Cannery Park, St. Cloud (~52 min) · parquinho indicado pela Mara: nome a confirmar",
+     "link": null,
+     "periodo": "tarde",
+     "nome": "Alternativas de parquinho",
+     "emoji": "🛝",
+     "categoria": "parquinho",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": null,
+     "quem": [
+      "thais",
+      "raul",
+      "bebel",
+      "clarinha"
+     ],
+     "quem_texto": null,
+     "detalhe": "Passagens ainda não emitidas nos arquivos: conferir voo e horário",
+     "link": null,
+     "periodo": "fim do dia",
+     "nome": "Família da Thaís volta pro Brasil",
+     "emoji": "✈️",
+     "categoria": "voo",
+     "status": "PENDENTE"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": null,
+     "quem": [
+      "marina",
+      "gama",
+      "malu",
+      "mila",
+      "celina",
+      "bia",
+      "jeff",
+      "gustavo",
+      "matheus",
+      "tio-gama",
+      "tia-valeria"
+     ],
+     "quem_texto": null,
+     "detalhe": null,
+     "link": null,
+     "periodo": "tarde",
+     "nome": "Resto do pessoal: outlet, compras e churrasco em casa",
+     "emoji": "🍖",
+     "categoria": "casa",
+     "status": "SUGESTÃO"
+    }
+   ],
+   "lembretes_do_dia": [
+    "Parabéns, Thaís! 🎂",
+    "Mínima média de 11 °C: casaco no café da manhã"
+   ],
+   "clima_normal": {
+    "dia": "04/01",
+    "max_media": 20.5,
+    "min_media": 11.2,
+    "max_recorde_10a": 27.1,
+    "min_recorde_10a": 0.2,
+    "chance_chuva_pct": 36,
+    "anos": 11,
+    "ano_passado": {
+     "max": 19.6,
+     "min": 12.7,
+     "chuva_mm": 0
+    }
+   }
+  },
+  {
+   "data": "2027-01-05",
+   "dia_semana": "ter",
+   "titulo": "Crayola + Jollywood Nights",
+   "tipo": "parque",
+   "look_do_dia": {
+    "texto": "Todos de Toy Story",
+    "emoji": "🤠"
+   },
+   "itens": [
+    {
+     "hora": "10:00",
+     "ingresso": "falta comprar",
+     "lugar": "florida-mall",
+     "quem": [
+      "marina",
+      "gama",
+      "malu",
+      "mila",
+      "celina",
+      "bia",
+      "jeff",
+      "gustavo",
+      "matheus",
+      "tio-gama",
+      "tia-valeria"
+     ],
+     "quem_texto": null,
+     "detalhe": "Abre 10h (hoje 10h–18h) · 2–3 h · US$ 30,99 + taxa (US$ 3 a menos online) · até 2 anos grátis",
+     "link": "https://www.crayolaexperience.com/orlando/",
+     "periodo": "manhã",
+     "nome": "Crayola Experience (Florida Mall)",
+     "emoji": "🖍️",
+     "categoria": "atracao",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": null,
+     "quem": [
+      "marina",
+      "gama",
+      "malu",
+      "mila",
+      "celina",
+      "bia",
+      "jeff",
+      "gustavo",
+      "matheus",
+      "tio-gama",
+      "tia-valeria"
+     ],
+     "quem_texto": null,
+     "detalhe": "Florida Mall → Hollywood Studios ~27 min · casa → Hollywood Studios ~23 min",
+     "link": null,
+     "periodo": "almoço",
+     "nome": "Almoçar no shopping e descansar em casa",
+     "emoji": "🍔",
+     "categoria": "comida",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": "16:30",
+     "ingresso": null,
+     "lugar": "hollywood-studios",
+     "quem": [
+      "marina",
+      "gama",
+      "malu",
+      "mila",
+      "celina",
+      "bia",
+      "jeff",
+      "gustavo",
+      "matheus",
+      "tio-gama",
+      "tia-valeria"
+     ],
+     "quem_texto": null,
+     "detalhe": "O parque fecha pro público comum às 19h (Fantasmic! 18h30); a entrada da festa é a partir das 17h30",
+     "link": null,
+     "periodo": "tarde",
+     "nome": "Chegar ao Hollywood Studios (16h30–17h)",
+     "emoji": "🎬",
+     "categoria": "parque",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": "19:30",
+     "ingresso": "já tem ingresso",
+     "lugar": "hollywood-studios",
+     "quem": [
+      "marina",
+      "gama",
+      "malu",
+      "mila",
+      "celina",
+      "bia",
+      "jeff",
+      "gustavo",
+      "matheus",
+      "tio-gama",
+      "tia-valeria"
+     ],
+     "quem_texto": "8 adultos + 2 crianças com ingresso (Matheus não paga); sem guia, sem fura-fila",
+     "detalhe": "Festa 19h30–0h30 · entrada a partir das 17h30",
+     "link": null,
+     "periodo": "noite",
+     "nome": "Jollywood Nights (festa de Natal)",
+     "emoji": "🎄",
+     "categoria": "parque",
+     "status": "CONFIRMADO"
+    }
+   ],
+   "lembretes_do_dia": [
+    "Noite longa e fria: casaco, touca e luva; levar lanchinho"
+   ],
+   "clima_normal": {
+    "dia": "05/01",
+    "max_media": 20.1,
+    "min_media": 9.7,
+    "max_recorde_10a": 24.5,
+    "min_recorde_10a": 0.4,
+    "chance_chuva_pct": 9,
+    "anos": 11,
+    "ano_passado": {
+     "max": 22.6,
+     "min": 12.8,
+     "chuva_mm": 0
+    }
+   }
+  },
+  {
+   "data": "2027-01-06",
+   "dia_semana": "qua",
+   "titulo": "Compras + jantar de despedida",
+   "tipo": "compras",
+   "look_do_dia": {
+    "texto": "Livre",
+    "emoji": "👕"
+   },
+   "itens": [
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": "target-rolling-oaks",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": null,
+     "link": null,
+     "periodo": "dia",
+     "nome": "Target, Walmart, Florida Mall e arrumar as malas",
+     "emoji": "🧳",
+     "categoria": "compras",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": "falta comprar",
+     "lugar": "busch-gardens",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "~1h20 da casa · 10h–18h · só se tiver energia depois da Jollywood",
+     "link": null,
+     "periodo": "dia",
+     "nome": "Opcional: Busch Gardens Tampa",
+     "emoji": "🎢",
+     "categoria": "parque",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": "legoland",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Fechado às quartas de janeiro, inclusive 06/01",
+     "link": null,
+     "periodo": "dia",
+     "nome": "Legoland: FECHADO nesta quarta",
+     "emoji": "🧱",
+     "categoria": "parque",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": "falta reservar",
+     "lugar": "grand-floridian",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Narcoossee's ou 1900 Park Fare · janela de 60 dias passou: só por cancelamento · fogos às 20h",
+     "link": null,
+     "periodo": "noite",
+     "nome": "Jantar no Grand Floridian vendo os fogos do Magic Kingdom",
+     "emoji": "🎆",
+     "categoria": "comida",
+     "status": "A RESERVAR"
+    }
+   ],
+   "lembretes_do_dia": [],
+   "clima_normal": {
+    "dia": "06/01",
+    "max_media": 21,
+    "min_media": 9.9,
+    "max_recorde_10a": 26.8,
+    "min_recorde_10a": 2.9,
+    "chance_chuva_pct": 18,
+    "anos": 11,
+    "ano_passado": {
+     "max": 26.3,
+     "min": 11.3,
+     "chuva_mm": 0
+    }
+   },
+   "quem_padrao": [
+    "marina",
+    "gama",
+    "malu",
+    "mila",
+    "celina",
+    "bia",
+    "jeff",
+    "gustavo",
+    "matheus",
+    "tio-gama",
+    "tia-valeria"
+   ]
+  },
+  {
+   "data": "2027-01-07",
+   "dia_semana": "qui",
+   "titulo": "Volta pra casa",
+   "tipo": "viagem",
+   "look_do_dia": {
+    "texto": "Todos de preto",
+    "emoji": "🖤"
+   },
+   "itens": [
+    {
+     "hora": "10:00",
+     "ingresso": null,
+     "lugar": null,
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Combinar onde ficar com as malas",
+     "link": null,
+     "periodo": "manhã",
+     "nome": "Checkout da casa (até 10h)",
+     "emoji": "🏡",
+     "categoria": "hospedagem",
+     "status": "CONFIRMADO"
+    },
+    {
+     "hora": "12:00",
+     "ingresso": null,
+     "lugar": "disney-springs",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Opções: Maria & Enzo's (Disney Springs, almoço 11h30–15h30, grupos de 15+ com reserva) · Rainforest Cafe (Disney Springs, abre 11h, ligar pra 15 pessoas) · Texas de Brazil (I-Drive, almoço 11h30–15h)",
+     "link": null,
+     "periodo": "almoço",
+     "nome": "Almoço de despedida (12h–13h30)",
+     "emoji": "🍝",
+     "categoria": "comida",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": null,
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Dados da locadora não estão nos arquivos",
+     "link": null,
+     "periodo": "tarde",
+     "nome": "Últimas compras e devolver os carros com folga",
+     "emoji": "🚗",
+     "categoria": "carro",
+     "status": "PENDENTE"
+    },
+    {
+     "hora": "19:00",
+     "ingresso": null,
+     "lugar": "mco",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Voo internacional: ~3 h antes",
+     "link": null,
+     "periodo": "noite",
+     "nome": "Chegar ao aeroporto (até ~19h)",
+     "emoji": "🛫",
+     "categoria": "viagem",
+     "status": "CONFIRMADO"
+    },
+    {
+     "hora": "22:00",
+     "ingresso": "já tem passagem",
+     "lugar": "mco",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Chega em Campinas 08h55 do dia 08/01 · conexão AD2798 13h35 → Fortaleza 17h05",
+     "link": null,
+     "periodo": "noite",
+     "nome": "Voo Orlando → Campinas (Azul AD8709)",
+     "emoji": "✈️",
+     "categoria": "voo",
+     "status": "CONFIRMADO"
+    }
+   ],
+   "lembretes_do_dia": [],
+   "clima_normal": {
+    "dia": "07/01",
+    "max_media": 20.5,
+    "min_media": 9.1,
+    "max_recorde_10a": 25.6,
+    "min_recorde_10a": 3.8,
+    "chance_chuva_pct": 27,
+    "anos": 11,
+    "ano_passado": {
+     "max": 25.6,
+     "min": 14.6,
+     "chuva_mm": 0.1
+    }
+   },
+   "quem_padrao": [
+    "marina",
+    "gama",
+    "malu",
+    "mila",
+    "celina",
+    "bia",
+    "jeff",
+    "gustavo",
+    "matheus",
+    "tio-gama",
+    "tia-valeria"
+   ]
+  }
+ ],
+ "lugares": [
+  {
+   "id": "mco",
+   "nome": "Aeroporto de Orlando (MCO)",
+   "emoji": "✈️",
+   "categoria": "viagem",
+   "endereco": "1 Jeff Fuqua Blvd, Orlando, FL 32827",
+   "lat": 28.4129,
+   "lng": -81.30944,
+   "da_casa": {
+    "km": 50.3,
+    "min": 49,
+    "texto": "~49 min (50.3 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.4129,-81.30944&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.4129,-81.30944&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.4129,-81.30944&dirflg=d"
+   },
+   "site": "https://flymco.com",
+   "telefone_publico": null,
+   "horarios": {
+    "2026-12-26": {
+     "abre": null,
+     "fecha": null,
+     "obs": "Azul AD8710 pousa às 20h00",
+     "status": "confirmado"
+    },
+    "2027-01-07": {
+     "abre": null,
+     "fecha": null,
+     "obs": "Azul AD8709 sai às 22h00 — chegar até ~19h",
+     "status": "confirmado"
+    }
+   },
+   "obs": null
+  },
+  {
+   "id": "walmart-cagan",
+   "nome": "Walmart Supercenter (Cagan Crossings)",
+   "emoji": "🛒",
+   "categoria": "compras",
+   "endereco": "550 Cagan Crossings Blvd, Clermont, FL 34714",
+   "lat": 28.35512,
+   "lng": -81.67254,
+   "da_casa": {
+    "km": 2.5,
+    "min": 5,
+    "texto": "~5 min (2.5 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.35512,-81.67254&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.35512,-81.67254&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.35512,-81.67254&dirflg=d"
+   },
+   "site": "https://www.walmart.com/store/5299-clermont-fl",
+   "telefone_publico": null,
+   "horarios": {
+    "2026-12-26": {
+     "abre": "06:00",
+     "fecha": "23:00",
+     "status": "a confirmar"
+    },
+    "2026-12-27": {
+     "abre": "06:00",
+     "fecha": "23:00",
+     "status": "a confirmar"
+    },
+    "2026-12-31": {
+     "abre": "06:00",
+     "fecha": null,
+     "obs": "véspera de Ano Novo: fechamento a confirmar",
+     "status": "a confirmar"
+    },
+    "2027-01-06": {
+     "abre": "06:00",
+     "fecha": "23:00",
+     "status": "a confirmar"
+    }
+   },
+   "obs": "Horário típico de Supercenter 6h–23h; feriados podem mudar"
+  },
+  {
+   "id": "publix-arran",
+   "nome": "Publix (Cagan Crossings)",
+   "emoji": "🛒",
+   "categoria": "compras",
+   "endereco": "2430 Arran Ct, Clermont, FL 34714",
+   "lat": 28.38227,
+   "lng": -81.68678,
+   "da_casa": {
+    "km": 3.4,
+    "min": 5,
+    "texto": "~5 min (3.4 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.38227,-81.68678&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.38227,-81.68678&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.38227,-81.68678&dirflg=d"
+   },
+   "site": "https://www.publix.com/locations",
+   "telefone_publico": null,
+   "horarios": {
+    "2026-12-27": {
+     "abre": "07:00",
+     "fecha": "22:00",
+     "obs": "horário típico do Publix",
+     "status": "a confirmar"
+    }
+   },
+   "obs": null
+  },
+  {
+   "id": "target-rolling-oaks",
+   "nome": "Target (Rolling Oaks)",
+   "emoji": "🎯",
+   "categoria": "compras",
+   "endereco": "3200 Rolling Oaks Blvd, Kissimmee, FL 34747",
+   "lat": 28.34409,
+   "lng": -81.61435,
+   "da_casa": {
+    "km": 10,
+    "min": 12,
+    "texto": "~12 min (10 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.34409,-81.61435&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.34409,-81.61435&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.34409,-81.61435&dirflg=d"
+   },
+   "site": "https://www.target.com/store-locator/find-stores",
+   "telefone_publico": null,
+   "horarios": {
+    "2026-12-27": {
+     "abre": "08:00",
+     "fecha": "22:00",
+     "obs": "horário típico do Target",
+     "status": "a confirmar"
+    },
+    "2027-01-06": {
+     "abre": "08:00",
+     "fecha": "22:00",
+     "status": "a confirmar"
+    }
+   },
+   "obs": null
+  },
+  {
+   "id": "gaylord-palms",
+   "nome": "Gaylord Palms Resort — ICE! e Natal",
+   "emoji": "🎄",
+   "categoria": "natal",
+   "endereco": "6000 W Osceola Pkwy, Kissimmee, FL 34746",
+   "lat": 28.3425,
+   "lng": -81.52793,
+   "da_casa": {
+    "km": 21,
+    "min": 25,
+    "texto": "~25 min (21 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.3425,-81.52793&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.3425,-81.52793&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.3425,-81.52793&dirflg=d"
+   },
+   "site": "https://christmasatgaylordpalms.com",
+   "telefone_publico": null,
+   "horarios": {
+    "2026-12-27": {
+     "abre": null,
+     "fecha": null,
+     "obs": "ICE! às 16h (horário marcado, chegar 15 min antes) · show #LIT às 19h50 e 21h15 (guia de out/2026) · Old Hickory dom 17h–22h · MOOR dom 17h–21h30",
+     "status": "confirmado"
+    }
+   },
+   "obs": "Estacionamento pago à parte (pré-pago ~US$ 30,40 por carro). Grupos de 10+ pra restaurantes: PalmsRestaurantSales@GaylordHotels.com"
+  },
+  {
+   "id": "magic-kingdom",
+   "nome": "Magic Kingdom (estacionamento: Transportation & Ticket Center)",
+   "emoji": "🏰",
+   "categoria": "parque",
+   "endereco": "3111 World Dr, Lake Buena Vista, FL 32830",
+   "lat": 28.40609,
+   "lng": -81.5805,
+   "da_casa": {
+    "km": 24.6,
+    "min": 28,
+    "texto": "~28 min (24.6 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.40609,-81.5805&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.40609,-81.5805&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.40609,-81.5805&dirflg=d"
+   },
+   "site": "https://disneyworld.disney.go.com/destinations/magic-kingdom/",
+   "telefone_publico": null,
+   "horarios": {
+    "2026-12-28": {
+     "abre": "08:00",
+     "fecha": "23:00",
+     "obs": "Early Entry 7h30 só pra hóspedes Disney · desfile de Natal 12h e 15h · fogos de Natal 20h (roteiro)",
+     "fonte": "ropedropnews.com (calendário de horários oficiais da Disney), lido em 13/12/2026",
+     "status": "confirmado"
+    }
+   },
+   "obs": "Do estacionamento (TTC) ao parque: barca ou monotrilho, contar ~30–45 min"
+  },
+  {
+   "id": "epcot",
+   "nome": "Epcot",
+   "emoji": "🌐",
+   "categoria": "parque",
+   "endereco": "200 Epcot Center Dr, Orlando, FL 32821",
+   "lat": 28.37141,
+   "lng": -81.54896,
+   "da_casa": {
+    "km": 22,
+    "min": 25,
+    "texto": "~25 min (22 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.37141,-81.54896&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.37141,-81.54896&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.37141,-81.54896&dirflg=d"
+   },
+   "site": "https://disneyworld.disney.go.com/destinations/epcot/",
+   "telefone_publico": null,
+   "horarios": {
+    "2026-12-30": {
+     "abre": "09:00",
+     "fecha": "21:00",
+     "obs": "Early Entry 8h30 só pra hóspedes Disney · Luminous às 21h15 (roteiro) · último dia do Festival of the Holidays",
+     "fonte": "ropedropnews.com (calendário de horários oficiais da Disney), lido em 13/12/2026",
+     "status": "confirmado"
+    }
+   },
+   "obs": null
+  },
+  {
+   "id": "hollywood-studios",
+   "nome": "Disney's Hollywood Studios",
+   "emoji": "🎬",
+   "categoria": "parque",
+   "endereco": "351 S Studio Dr, Lake Buena Vista, FL 32830",
+   "lat": 28.35725,
+   "lng": -81.56062,
+   "da_casa": {
+    "km": 19.8,
+    "min": 23,
+    "texto": "~23 min (19.8 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.35725,-81.56062&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.35725,-81.56062&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.35725,-81.56062&dirflg=d"
+   },
+   "site": "https://disneyworld.disney.go.com/events-tours/hollywood-studios/jollywood-nights/",
+   "telefone_publico": null,
+   "horarios": {
+    "2027-01-05": {
+     "abre": "09:00",
+     "fecha": "19:00",
+     "obs": "Parque fecha pro público comum às 19h · Jollywood Nights: entrada a partir das 17h30, festa 19h30–0h30 · Fantasmic! 18h30 (roteiro)",
+     "fonte": "ropedropnews.com (calendário de horários oficiais da Disney), lido em 13/12/2026",
+     "status": "confirmado"
+    }
+   },
+   "obs": null
+  },
+  {
+   "id": "universal",
+   "nome": "Universal Orlando — Islands of Adventure e Universal Studios (estacionamento único)",
+   "emoji": "🌍",
+   "categoria": "parque",
+   "endereco": "6000 Universal Blvd, Orlando, FL 32819",
+   "lat": 28.47571,
+   "lng": -81.46851,
+   "da_casa": {
+    "km": 36.2,
+    "min": 37,
+    "texto": "~37 min (36.2 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.47571,-81.46851&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.47571,-81.46851&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.47571,-81.46851&dirflg=d"
+   },
+   "site": "https://www.universalorlando.com/web/en/us/plan-your-visit/hours-information",
+   "telefone_publico": null,
+   "horarios": {
+    "2027-01-02": {
+     "abre": "09:00",
+     "fecha": "22:00",
+     "obs": "Islands of Adventure · Early Park Admission às 8h só pra hóspedes de hotel Universal elegíveis · Grinchmas no Seuss Landing",
+     "fonte": "Orlando Citizen, lendo o calendário oficial da Universal em 12/12/2026",
+     "status": "confirmado"
+    },
+    "2027-01-03": {
+     "abre": "09:00",
+     "fecha": "22:00",
+     "obs": "Universal Studios · Early Park Admission às 8h (hóspedes elegíveis) · desfile da Macy's 17h30 (roteiro) · último dia do Natal",
+     "fonte": "Orlando Citizen, lendo o calendário oficial da Universal em 12/12/2026",
+     "status": "confirmado"
+    }
+   },
+   "obs": "Do estacionamento até os parques: ~15–20 min a pé (CityWalk)"
+  },
+  {
+   "id": "florida-mall",
+   "nome": "The Florida Mall (Crayola, Dopamine Land, Kipling, Apple)",
+   "emoji": "🛍️",
+   "categoria": "compras",
+   "endereco": "8001 S Orange Blossom Trl, Orlando, FL 32809",
+   "lat": 28.44689,
+   "lng": -81.3937,
+   "da_casa": {
+    "km": 39.6,
+    "min": 39,
+    "texto": "~39 min (39.6 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.44689,-81.3937&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.44689,-81.3937&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.44689,-81.3937&dirflg=d"
+   },
+   "site": "https://www.simon.com/mall/the-florida-mall",
+   "telefone_publico": null,
+   "horarios": {
+    "2026-12-29": {
+     "abre": "10:00",
+     "fecha": "21:00",
+     "obs": "horário regular típico; feriado a confirmar no site da Simon · Crayola 10h–20h (site oficial) · Dopamine Land 10h–19h conforme o dia",
+     "status": "a confirmar"
+    },
+    "2027-01-05": {
+     "abre": "10:00",
+     "fecha": null,
+     "obs": "Crayola Experience 10h–18h (site oficial, horário regular de ter)",
+     "status": "confirmado"
+    },
+    "2027-01-06": {
+     "abre": "10:00",
+     "fecha": "21:00",
+     "status": "a confirmar"
+    }
+   },
+   "obs": null
+  },
+  {
+   "id": "mall-millenia",
+   "nome": "The Mall at Millenia (Cheesecake Factory, Apple)",
+   "emoji": "🛍️",
+   "categoria": "compras",
+   "endereco": "4200 Conroy Rd, Orlando, FL 32839",
+   "lat": 28.48498,
+   "lng": -81.43094,
+   "da_casa": {
+    "km": 39.9,
+    "min": 38,
+    "texto": "~38 min (39.9 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.48498,-81.43094&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.48498,-81.43094&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.48498,-81.43094&dirflg=d"
+   },
+   "site": "https://www.mallatmillenia.com/hours/",
+   "telefone_publico": null,
+   "horarios": {
+    "2026-12-29": {
+     "abre": "11:00",
+     "fecha": "21:00",
+     "obs": "horário regular de seg–sex (site do shopping); Cheesecake Factory: chegar na abertura, 11h, sem reserva pra grupo grande",
+     "fonte": "mallatmillenia.com",
+     "status": "confirmado"
+    }
+   },
+   "obs": null
+  },
+  {
+   "id": "five-below-flamingo",
+   "nome": "Five Below (Flamingo Crossings)",
+   "emoji": "🧸",
+   "categoria": "compras",
+   "endereco": "102 Ruby Red Pl, Winter Garden, FL 34787",
+   "lat": 28.3825,
+   "lng": -81.61813,
+   "da_casa": {
+    "km": 12.9,
+    "min": 15,
+    "texto": "~15 min (12.9 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.3825,-81.61813&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.3825,-81.61813&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.3825,-81.61813&dirflg=d"
+   },
+   "site": "https://locations.fivebelow.com",
+   "telefone_publico": null,
+   "horarios": {
+    "2026-12-31": {
+     "abre": "09:00",
+     "fecha": null,
+     "obs": "fechamento de 31/12 a confirmar",
+     "status": "a confirmar"
+    }
+   },
+   "obs": "Coordenada aproximada (centro do Flamingo Crossings Town Center)"
+  },
+  {
+   "id": "vineland-outlets",
+   "nome": "Orlando Vineland Premium Outlets",
+   "emoji": "🏷️",
+   "categoria": "compras",
+   "endereco": "8200 Vineland Ave, Orlando, FL 32821",
+   "lat": 28.38729,
+   "lng": -81.49228,
+   "da_casa": {
+    "km": 25.2,
+    "min": 27,
+    "texto": "~27 min (25.2 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.38729,-81.49228&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.38729,-81.49228&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.38729,-81.49228&dirflg=d"
+   },
+   "site": "https://www.premiumoutlets.com/outlet/orlando-vineland",
+   "telefone_publico": null,
+   "horarios": {
+    "2026-12-31": {
+     "abre": "10:00",
+     "fecha": "18:00",
+     "obs": "horário de véspera de Ano Novo das páginas da Simon",
+     "fonte": "Orlando Local Today, citando as páginas de horário da Simon",
+     "status": "confirmado"
+    }
+   },
+   "obs": null
+  },
+  {
+   "id": "lights-fest",
+   "nome": "The Lights Fest — Little Everglades Ranch (lanternas na água)",
+   "emoji": "🏮",
+   "categoria": "evento",
+   "endereco": "17951 Hamilton Rd, Dade City, FL 33523",
+   "lat": 28.4199,
+   "lng": -82.1791,
+   "da_casa": {
+    "km": 81.3,
+    "min": 77,
+    "texto": "~1h17 (81.3 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.4199,-82.1791&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.4199,-82.1791&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.4199,-82.1791&dirflg=d"
+   },
+   "site": "https://thelightsfest.com/tampa-water-lantern-festival/",
+   "telefone_publico": null,
+   "horarios": {
+    "2026-12-31": {
+     "abre": "16:00",
+     "fecha": null,
+     "obs": "portões 16h · soltura quando escurecer (em 2025 foi ~20h) · fogos à meia-noite anunciados · horário de 2026 chega por e-mail ~1 semana antes",
+     "status": "a confirmar"
+    }
+   },
+   "obs": "Estacionamento US$ 30 por carro, pago na chegada. Evento ao ar livre: chuva pode adiar (aviso por e-mail/SMS)"
+  },
+  {
+   "id": "leu-gardens",
+   "nome": "Harry P. Leu Gardens — Dazzling Nights",
+   "emoji": "✨",
+   "categoria": "natal",
+   "endereco": "1920 N Forest Ave, Orlando, FL 32803",
+   "lat": 28.56788,
+   "lng": -81.35748,
+   "da_casa": {
+    "km": 52.7,
+    "min": 49,
+    "texto": "~49 min (52.7 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.56788,-81.35748&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.56788,-81.35748&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.56788,-81.35748&dirflg=d"
+   },
+   "site": "https://www.dazzlingorlando.com/tickets",
+   "telefone_publico": null,
+   "horarios": {
+    "2027-01-01": {
+     "abre": "17:30",
+     "fecha": null,
+     "obs": "noite Value: entradas a cada 15 min das 17h30 às 21h (última entrada); ingresso só online",
+     "status": "confirmado"
+    }
+   },
+   "obs": null
+  },
+  {
+   "id": "topolinos",
+   "nome": "Topolino's Terrace — Disney's Riviera Resort",
+   "emoji": "🥐",
+   "categoria": "comida",
+   "endereco": "1080 Esplanade Ave, Lake Buena Vista, FL 32830",
+   "lat": 28.36573,
+   "lng": -81.54153,
+   "da_casa": {
+    "km": 21.5,
+    "min": 25,
+    "texto": "~25 min (21.5 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.36573,-81.54153&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.36573,-81.54153&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.36573,-81.54153&dirflg=d"
+   },
+   "site": "https://disneyworld.disney.go.com/dining/riviera-resort/topolinos-terrace/",
+   "telefone_publico": "(407) 939-3463 (407-WDW-DINE)",
+   "horarios": {
+    "2027-01-04": {
+     "abre": "07:30",
+     "fecha": "12:15",
+     "obs": "café da manhã com personagens",
+     "fonte": "site da Disney",
+     "status": "confirmado"
+    }
+   },
+   "obs": "Não precisa estar hospedado; estacionamento grátis mostrando a reserva"
+  },
+  {
+   "id": "horizon-west-park",
+   "nome": "Horizon West Regional Park",
+   "emoji": "🛝",
+   "categoria": "parquinho",
+   "endereco": "4715 Hamlin Groves Trl, Winter Garden, FL 34787",
+   "lat": 28.47996,
+   "lng": -81.61997,
+   "da_casa": {
+    "km": 27.1,
+    "min": 26,
+    "texto": "~26 min (27.1 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.47996,-81.61997&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.47996,-81.61997&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.47996,-81.61997&dirflg=d"
+   },
+   "site": "https://www.ocfl.net/tabid/350/default.aspx?d=105&m=dtlvw",
+   "telefone_publico": null,
+   "horarios": {
+    "2027-01-04": {
+     "abre": "08:00",
+     "fecha": "18:00",
+     "obs": "horário de inverno do condado · grátis",
+     "status": "confirmado"
+    }
+   },
+   "obs": null
+  },
+  {
+   "id": "dr-phillips-park",
+   "nome": "Dr. P. Phillips Community Park",
+   "emoji": "🛝",
+   "categoria": "parquinho",
+   "endereco": "8249 Buenavista Woods Blvd, Orlando, FL 32836",
+   "lat": 28.41137,
+   "lng": -81.48937,
+   "da_casa": {
+    "km": 29,
+    "min": 31,
+    "texto": "~31 min (29 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.41137,-81.48937&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.41137,-81.48937&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.41137,-81.48937&dirflg=d"
+   },
+   "site": "https://www.ocfl.net/DesktopModules/OCFL/CountyParks/OCPark.aspx?d=66&m=dtlvw",
+   "telefone_publico": null,
+   "horarios": {
+    "2027-01-04": {
+     "abre": "08:00",
+     "fecha": "18:00",
+     "obs": "horário de inverno típico dos parques do condado; splash pad pode estar fechado no frio",
+     "status": "a confirmar"
+    }
+   },
+   "obs": null
+  },
+  {
+   "id": "laureate-zipline",
+   "nome": "Laureate Park Zipline Playground (Lake Nona)",
+   "emoji": "🛝",
+   "categoria": "parquinho",
+   "endereco": "Sperry St, Orlando, FL 32832",
+   "lat": 28.37988,
+   "lng": -81.25612,
+   "da_casa": {
+    "km": 49.2,
+    "min": 45,
+    "texto": "~45 min (49.2 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.37988,-81.25612&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.37988,-81.25612&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.37988,-81.25612&dirflg=d"
+   },
+   "site": "https://lakenonaguide.com/business/laureate-park-zipline-playground",
+   "telefone_publico": null,
+   "horarios": {
+    "2027-01-04": {
+     "abre": "07:00",
+     "fecha": "19:00",
+     "status": "confirmado",
+     "fonte": "lakenonaguide.com"
+    }
+   },
+   "obs": "Coordenada aproximada (Sperry St). Tem tirolesa"
+  },
+  {
+   "id": "cannery-park",
+   "nome": "Cannery Park (St. Cloud)",
+   "emoji": "🛝",
+   "categoria": "parquinho",
+   "endereco": "901 Virginia Ave, St. Cloud, FL 34769",
+   "lat": 28.2496,
+   "lng": -81.27551,
+   "da_casa": {
+    "km": 48.1,
+    "min": 52,
+    "texto": "~52 min (48.1 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.2496,-81.27551&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.2496,-81.27551&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.2496,-81.27551&dirflg=d"
+   },
+   "site": "https://stcloudfl.gov/1671/Cannery-Park",
+   "telefone_publico": null,
+   "horarios": {
+    "2027-01-04": {
+     "abre": "amanhecer",
+     "fecha": "pôr do sol",
+     "status": "confirmado",
+     "fonte": "stcloudfl.gov"
+    }
+   },
+   "obs": "Tem tirolesa; cercado e inclusivo"
+  },
+  {
+   "id": "busch-gardens",
+   "nome": "Busch Gardens Tampa Bay",
+   "emoji": "🎢",
+   "categoria": "parque",
+   "endereco": "10165 McKinley Dr, Tampa, FL 33612",
+   "lat": 28.04165,
+   "lng": -82.4163,
+   "da_casa": {
+    "km": 103.9,
+    "min": 79,
+    "texto": "~1h19 (103.9 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.04165,-82.4163&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.04165,-82.4163&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.04165,-82.4163&dirflg=d"
+   },
+   "site": "https://buschgardens.com/tampa/",
+   "telefone_publico": null,
+   "horarios": {
+    "2027-01-06": {
+     "abre": "10:00",
+     "fecha": "18:00",
+     "fonte": "ropedropnews.com (horário oficial), lido em 13/12/2026",
+     "status": "confirmado"
+    }
+   },
+   "obs": null
+  },
+  {
+   "id": "legoland",
+   "nome": "Legoland Florida (Winter Haven)",
+   "emoji": "🧱",
+   "categoria": "parque",
+   "endereco": "1 Legoland Way, Winter Haven, FL 33884",
+   "lat": 27.98825,
+   "lng": -81.69176,
+   "da_casa": {
+    "km": 52.8,
+    "min": 52,
+    "texto": "~52 min (52.8 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=27.98825,-81.69176&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=27.98825,-81.69176&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=27.98825,-81.69176&dirflg=d"
+   },
+   "site": "https://www.legoland.com/florida/",
+   "telefone_publico": null,
+   "horarios": {
+    "2027-01-06": {
+     "abre": null,
+     "fecha": null,
+     "obs": "FECHADO às quartas de janeiro (inclusive 06/01), segundo o calendário do parque",
+     "status": "confirmado"
+    }
+   },
+   "obs": null
+  },
+  {
+   "id": "grand-floridian",
+   "nome": "Disney's Grand Floridian (Narcoossee's / 1900 Park Fare)",
+   "emoji": "🍽️",
+   "categoria": "comida",
+   "endereco": "4401 Floridian Way, Lake Buena Vista, FL 32830",
+   "lat": 28.41128,
+   "lng": -81.5877,
+   "da_casa": {
+    "km": 24.8,
+    "min": 27,
+    "texto": "~27 min (24.8 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.41128,-81.5877&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.41128,-81.5877&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.41128,-81.5877&dirflg=d"
+   },
+   "site": "https://disneyworld.disney.go.com/dining/grand-floridian-resort-and-spa/narcoossees/",
+   "telefone_publico": "(407) 939-3463 (407-WDW-DINE)",
+   "horarios": {
+    "2027-01-06": {
+     "abre": null,
+     "fecha": null,
+     "obs": "fogos Happily Ever After do Magic Kingdom às 20h (calendário de janeiro, AllEars) · horário do restaurante a confirmar",
+     "status": "a confirmar"
+    }
+   },
+   "obs": null
+  },
+  {
+   "id": "disney-springs",
+   "nome": "Disney Springs (Maria & Enzo's, Rainforest Cafe, Christmas Tree Stroll)",
+   "emoji": "🍝",
+   "categoria": "comida",
+   "endereco": "1486 E Buena Vista Dr, Lake Buena Vista, FL 32830",
+   "lat": 28.37035,
+   "lng": -81.52211,
+   "da_casa": {
+    "km": 23.1,
+    "min": 27,
+    "texto": "~27 min (23.1 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.37035,-81.52211&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.37035,-81.52211&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.37035,-81.52211&dirflg=d"
+   },
+   "site": "https://www.disneysprings.com",
+   "telefone_publico": null,
+   "horarios": {
+    "2027-01-07": {
+     "abre": "11:00",
+     "fecha": null,
+     "obs": "Maria & Enzo's: almoço 11h30–15h30, (407) 560-8466 · Rainforest Cafe abre 11h, (407) 939-3463",
+     "status": "confirmado"
+    }
+   },
+   "obs": "Estacionamento grátis nas garagens Lime e Orange"
+  },
+  {
+   "id": "texas-de-brazil",
+   "nome": "Texas de Brazil (International Drive)",
+   "emoji": "🥩",
+   "categoria": "comida",
+   "endereco": "5259 International Dr, Orlando, FL 32819",
+   "lat": 28.46769,
+   "lng": -81.45108,
+   "da_casa": {
+    "km": 36.9,
+    "min": 36,
+    "texto": "~36 min (36.9 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.46769,-81.45108&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.46769,-81.45108&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.46769,-81.45108&dirflg=d"
+   },
+   "site": "https://texasdebrazil.com/locations/orlando/",
+   "telefone_publico": null,
+   "horarios": {
+    "2027-01-07": {
+     "abre": "11:30",
+     "fecha": "15:00",
+     "obs": "almoço seg–sex 11h30–15h (US$ 44,99); jantar a partir das 17h",
+     "fonte": "texasdebrazil.com",
+     "status": "confirmado"
+    }
+   },
+   "obs": null
+  },
+  {
+   "id": "st-augustine",
+   "nome": "St. Augustine — Old Town Trolley (Nights of Lights)",
+   "emoji": "💡",
+   "categoria": "opcao",
+   "endereco": "167 San Marco Ave, St. Augustine, FL 32084",
+   "lat": 29.90832,
+   "lng": -81.31993,
+   "da_casa": {
+    "km": 214.5,
+    "min": 166,
+    "texto": "~2h46 (214.5 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=29.90832,-81.31993&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=29.90832,-81.31993&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=29.90832,-81.31993&dirflg=d"
+   },
+   "site": "https://www.trolleytours.com/st-augustine/nights-of-lights",
+   "telefone_publico": null,
+   "horarios": {},
+   "obs": null
+  },
+  {
+   "id": "boxi-park",
+   "nome": "Boxi Park — Lake Nona",
+   "emoji": "🍔",
+   "categoria": "opcao",
+   "endereco": "6955 Lake Nona Blvd, Orlando, FL 32827",
+   "lat": 28.37161,
+   "lng": -81.27869,
+   "da_casa": {
+    "km": 47.5,
+    "min": 41,
+    "texto": "~41 min (47.5 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.37161,-81.27869&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.37161,-81.27869&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.37161,-81.27869&dirflg=d"
+   },
+   "site": "https://lakenona.com/community/boxi-park-at-lake-nona/",
+   "telefone_publico": null,
+   "horarios": {},
+   "obs": null
+  },
+  {
+   "id": "winter-garden-main",
+   "nome": "Winter Garden — Main Street Holiday Stroll / Light Show",
+   "emoji": "🎄",
+   "categoria": "opcao",
+   "endereco": "300 W Plant St, Winter Garden, FL 34787",
+   "lat": 28.56457,
+   "lng": -81.58945,
+   "da_casa": {
+    "km": 37.8,
+    "min": 34,
+    "texto": "~34 min (37.8 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.56457,-81.58945&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.56457,-81.58945&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.56457,-81.58945&dirflg=d"
+   },
+   "site": "https://www.wgpd.com/916/Main-Street-Holiday-Stroll-2026",
+   "telefone_publico": null,
+   "horarios": {},
+   "obs": null
+  },
+  {
+   "id": "celebration",
+   "nome": "Celebration — Now Snowing (Market Street)",
+   "emoji": "❄️",
+   "categoria": "opcao",
+   "endereco": "Market St, Celebration, FL 34747",
+   "lat": 28.31844,
+   "lng": -81.54068,
+   "da_casa": {
+    "km": 20.6,
+    "min": 23,
+    "texto": "~23 min (20.6 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.31844,-81.54068&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.31844,-81.54068&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.31844,-81.54068&dirflg=d"
+   },
+   "site": "https://www.experiencekissimmee.com/event/now-snowing-nightly/32042",
+   "telefone_publico": null,
+   "horarios": {},
+   "obs": null
+  },
+  {
+   "id": "grande-lakes",
+   "nome": "Grande Lakes — feirinha de Natal e patinação",
+   "emoji": "⛸️",
+   "categoria": "opcao",
+   "endereco": "4012 Central Florida Pkwy, Orlando, FL 32837",
+   "lat": 28.40516,
+   "lng": -81.42948,
+   "da_casa": {
+    "km": 34.2,
+    "min": 35,
+    "texto": "~35 min (34.2 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.40516,-81.42948&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.40516,-81.42948&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.40516,-81.42948&dirflg=d"
+   },
+   "site": "https://www.grandelakes.com/things-to-do/winter",
+   "telefone_publico": null,
+   "horarios": {},
+   "obs": null
+  },
+  {
+   "id": "lake-eola",
+   "nome": "Lake Eola — Eola Wonderland",
+   "emoji": "🌳",
+   "categoria": "opcao",
+   "endereco": "512 E Washington St, Orlando, FL 32801",
+   "lat": 28.54353,
+   "lng": -81.37035,
+   "da_casa": {
+    "km": 48.6,
+    "min": 45,
+    "texto": "~45 min (48.6 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.54353,-81.37035&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.54353,-81.37035&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.54353,-81.37035&dirflg=d"
+   },
+   "site": "https://www.downtownorlando.com/Fun/Things-to-Do/Downtown-for-the-Holidays",
+   "telefone_publico": null,
+   "horarios": {},
+   "obs": null
+  },
+  {
+   "id": "kennedy",
+   "nome": "Kennedy Space Center — Holidays in Space",
+   "emoji": "🚀",
+   "categoria": "opcao",
+   "endereco": "Space Commerce Way, Merritt Island, FL 32953",
+   "lat": 28.52428,
+   "lng": -80.68186,
+   "da_casa": {
+    "km": 116.9,
+    "min": 100,
+    "texto": "~1h40 (116.9 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.52428,-80.68186&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.52428,-80.68186&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.52428,-80.68186&dirflg=d"
+   },
+   "site": "https://www.kennedyspacecenter.com/event/holidays-in-space-drone-show-spectacular/",
+   "telefone_publico": null,
+   "horarios": {},
+   "obs": null
+  }
+ ],
+ "lembretes": [
+  {
+   "data": "quanto antes",
+   "texto": "Pagar o café da manhã com o Grinch (02/01) com a Memoir: horários esgotando",
+   "status": "PENDENTE",
+   "emoji": "💚"
+  },
+  {
+   "data": "quanto antes",
+   "texto": "Comprar Dazzling Nights (01/01), só online",
+   "status": "A COMPRAR",
+   "emoji": "✨"
+  },
+  {
+   "data": "quanto antes",
+   "texto": "Reservar Topolino's (04/01): 2 reservas pra 15 pessoas",
+   "status": "A RESERVAR",
+   "emoji": "🥐"
+  },
+  {
+   "data": "quanto antes",
+   "texto": "Tentar jantar no Grand Floridian (06/01), só por cancelamento",
+   "status": "A RESERVAR",
+   "emoji": "🎆"
+  },
+  {
+   "data": "quanto antes",
+   "texto": "Bibbidi Bobbidi Boutique (28/12) e Akershus (30/12): Memoir buscando vaga",
+   "status": "PENDENTE",
+   "emoji": "👑"
+  },
+  {
+   "data": "quanto antes",
+   "texto": "Seguro viagem de todos e passagens da família da Thaís",
+   "status": "PENDENTE",
+   "emoji": "🛡️"
+  },
+  {
+   "data": "2026-12-21",
+   "texto": "Vistos: brasileiro entra nos EUA com visto americano válido (não usa ESTA). Conferir o de todos e levar passaporte antigo se o visto estiver nele",
+   "status": "PENDENTE",
+   "emoji": "🛂"
+  },
+  {
+   "data": "2026-12-24",
+   "texto": "Check-in online dos voos de ida (o Gabriel, da Sleep Viagens, faz e manda os cartões)",
+   "status": "PENDENTE",
+   "emoji": "🎫"
+  },
+  {
+   "data": "2026-12-25",
+   "texto": "Lightning Lane Multi Pass do Magic Kingdom (28/12): Memoir compra ~3 dias antes",
+   "status": "PENDENTE",
+   "emoji": "⚡"
+  },
+  {
+   "data": "2026-12-27",
+   "texto": "Lightning Lane Multi Pass do Epcot (30/12): Memoir compra ~3 dias antes",
+   "status": "PENDENTE",
+   "emoji": "⚡"
+  },
+  {
+   "data": "2026-12-27",
+   "texto": "ICE! às 16h: chegar 15 min antes, levar casaco",
+   "status": "CONFIRMADO",
+   "emoji": "❄️"
+  },
+  {
+   "data": "2026-12-29",
+   "texto": "Se for pedir piscina aquecida pro Ano Novo, avisar com 48 h",
+   "status": "SUGESTÃO",
+   "emoji": "🏊"
+  },
+  {
+   "data": "2026-12-31",
+   "texto": "Lights Fest: sair entre 14h15 e 15h; casaco, touca e luva",
+   "status": "CONFIRMADO",
+   "emoji": "🏮"
+  },
+  {
+   "data": "2027-01-03",
+   "texto": "Pedir/encomendar bolo ou cupcake pro aniversário da Thaís (04/01)",
+   "status": "SUGESTÃO",
+   "emoji": "🎂"
+  },
+  {
+   "data": "2027-01-05",
+   "texto": "Check-in online do voo de volta (confirmar com o Gabriel quando abre)",
+   "status": "PENDENTE",
+   "emoji": "🎫"
+  },
+  {
+   "data": "2027-01-06",
+   "texto": "Arrumar as malas; checkout é às 10h do dia 07",
+   "status": "CONFIRMADO",
+   "emoji": "🧳"
+  }
+ ],
+ "mala_frio": {
+  "texto": "No ano passado, nestas mesmas datas, as mínimas chegaram a 2–6 °C entre 30/12 e 02/01. As tardes costumam ser de 20–24 °C.",
+  "itens": [
+   "casaco quente pra cada pessoa (noites de parque e Lights Fest)",
+   "moletom ou casaquinho leve pro dia",
+   "calça comprida pra todos",
+   "touca e luva pros pequenos (e pros friorentos)",
+   "meias grossas",
+   "capa de chuva (Walmart/Target vendem barato)",
+   "roupa de banho (piscina telada; aquecimento opcional)",
+   "pijama do Mickey da família 🖤",
+   "tênis confortável (muito andar nos parques)",
+   "protetor solar e boné (sol forte mesmo no frio)",
+   "carregador portátil (bateria acaba rápido com os apps dos parques)"
+  ],
+  "regra_roupa_por_temperatura": [
+   {
+    "condicao": "máx ≥ 24 °C",
+    "sugestao": "camiseta e bermuda"
+   },
+   {
+    "condicao": "máx 18–23 °C",
+    "sugestao": "camiseta e casaquinho leve"
+   },
+   {
+    "condicao": "máx < 18 °C",
+    "sugestao": "casaco e calça"
+   },
+   {
+    "condicao": "mín < 10 °C",
+    "sugestao": "touca e luva nas noites de parque"
+   },
+   {
+    "condicao": "chuva ≥ 50%",
+    "sugestao": "capa de chuva"
+   }
+  ]
+ },
+ "compras": {
+  "geral": [
+   {
+    "titulo": "Imposto (sales tax)",
+    "emoji": "🧾",
+    "texto": "O preço da etiqueta não tem imposto: soma ~6,5% a 7,5% no caixa, conforme o condado (Orange, onde ficam Disney e Universal: 6,5%). Não há devolução de imposto pra turista."
+   },
+   {
+    "titulo": "Gorjeta",
+    "emoji": "💵",
+    "texto": "Restaurante com garçom: 18–20%. Pra grupos (6+), muitos já incluem 18% na conta (Disney inclui) — confira o recibo pra não pagar duas vezes. Balcão/fast food: opcional. Uber: 10–15%. Manobrista: US$ 3–5."
+   },
+   {
+    "titulo": "Apple sem fila",
+    "emoji": "🍎",
+    "texto": "A fila das lojas Apple é gigante. Peça no apple.com/us com entrega no endereço da casa (frete padrão grátis; não entrega em caixa postal) ou retirada na loja: vá só quando chegar o aviso com QR code, levando documento com foto."
+   },
+   {
+    "titulo": "Cartão",
+    "emoji": "💳",
+    "texto": "No cartão, sempre pague em dólar (USD), não em reais, quando a maquininha perguntar."
+   }
+  ],
+  "lojas": [
+   {
+    "nome": "Walmart",
+    "lugar": "walmart-cagan",
+    "emoji": "🛒",
+    "dicas": [
+     "mercado da semana, fraldas, lanches pros parques",
+     "camisetas e orelhinhas Disney bem mais baratas que nos parques",
+     "capa de chuva, luvas, toucas e garrafinhas"
+    ]
+   },
+   {
+    "nome": "Target",
+    "lugar": "target-rolling-oaks",
+    "emoji": "🎯",
+    "dicas": [
+     "roupa infantil (Cat & Jack) e pijamas",
+     "seção Disney e brinquedos",
+     "boa pra comprar a roupa do look do dia (verde Grinch, amarelo Minions, Toy Story)"
+    ]
+   },
+   {
+    "nome": "Publix",
+    "lugar": "publix-arran",
+    "emoji": "🥖",
+    "dicas": [
+     "padaria e sanduíche 'Pub Sub'",
+     "carnes pro churrasco",
+     "encomendar bolo de aniversário (04/01, Thaís)"
+    ]
+   },
+   {
+    "nome": "Orlando Vineland Premium Outlets",
+    "lugar": "vineland-outlets",
+    "emoji": "🏷️",
+    "dicas": [
+     "cadastre-se grátis no Simon VIP Club pra cupons extras",
+     "tem Kipling, Nike, Adidas, Coach, Tommy, Levi's",
+     "31/12 abre 10h–18h"
+    ]
+   },
+   {
+    "nome": "Five Below",
+    "lugar": "five-below-flamingo",
+    "emoji": "🧸",
+    "dicas": [
+     "quase tudo até US$ 5: brinquedos, slime, lembrancinhas pras crianças"
+    ]
+   },
+   {
+    "nome": "The Florida Mall",
+    "lugar": "florida-mall",
+    "emoji": "🛍️",
+    "dicas": [
+     "Kipling (suíte 216), Apple, Crayola Experience e Dopamine Land no mesmo lugar"
+    ]
+   },
+   {
+    "nome": "The Mall at Millenia",
+    "lugar": "mall-millenia",
+    "emoji": "💎",
+    "dicas": [
+     "lojas de grife, Apple e The Cheesecake Factory",
+     "entrega grátis no mesmo dia em hotéis (não vale pra casa — conferir)"
+    ]
+   }
+  ],
+  "roupa_do_dia": "Pra cada look do dia, compre as camisetas no Walmart/Target logo no 27/12 ou 29/12 (verde Grinch pro dia 02/01, amarelo Minions pro 03/01, Toy Story pro 05/01)."
+ },
+ "opcoes_extras": [
+  {
+   "lugar": "st-augustine",
+   "titulo": "St. Augustine: centro histórico + Nights of Lights",
+   "quando": "luzes até 18/01/2027; bondinho com horário por dia",
+   "preco": "bondinho desde US$ 72,99 por fileira de até 4"
+  },
+  {
+   "lugar": "boxi-park",
+   "titulo": "Lake Nona: Boxi Park e arte pública",
+   "quando": "qualquer dia",
+   "preco": "grátis (consumo à parte)"
+  },
+  {
+   "lugar": "winter-garden-main",
+   "titulo": "Winter Garden: Main Street Holiday Stroll (+ Light Show 26 e 27/12, 18h–21h)",
+   "quando": "até 03/01/2027",
+   "preco": "grátis"
+  },
+  {
+   "lugar": "celebration",
+   "titulo": "Celebration: Now Snowing",
+   "quando": "todas as noites até 31/12, neve às 18h, 19h, 20h e 21h",
+   "preco": "grátis"
+  },
+  {
+   "lugar": "grande-lakes",
+   "titulo": "Grande Lakes: feirinha de Natal e patinação",
+   "quando": "até 02/01/2027; feirinha 17h–21h; patinação 17h30–22h",
+   "preco": "a confirmar"
+  },
+  {
+   "lugar": "disney-springs",
+   "titulo": "Disney Springs: Christmas Tree Stroll (20 árvores temáticas)",
+   "quando": "até 03/01/2027",
+   "preco": "grátis"
+  },
+  {
+   "lugar": "lake-eola",
+   "titulo": "Lake Eola: Eola Wonderland",
+   "quando": "até 06/01/2027; shows 17h45, 18h45, 19h45, 20h45 e 21h45",
+   "preco": "grátis"
+  },
+  {
+   "lugar": "kennedy",
+   "titulo": "Kennedy Space Center: Holidays in Space (drones)",
+   "quando": "26 a 30/12, show às 18h50",
+   "preco": "ingresso do centro espacial"
+  }
+ ],
+ "contatos_publicos": [
+  {
+   "nome": "Emergência (polícia, bombeiros, ambulância)",
+   "telefone": "911"
+  },
+  {
+   "nome": "Reservas de restaurante Disney (407-WDW-DINE)",
+   "telefone": "+1 407 939-3463"
+  },
+  {
+   "nome": "Maria & Enzo's",
+   "telefone": "+1 407 560-8466"
+  }
+ ],
+ "clima": {
+  "normais_por_dia": [
+   {
+    "dia": "26/12",
+    "max_media_c": 22.3,
+    "min_media_c": 12.5,
+    "menor_minima_10_anos_c": 1.5,
+    "maior_maxima_10_anos_c": 28.4,
+    "dias_com_chuva_pct": 0,
+    "ano_passado": {
+     "max": 26.8,
+     "min": 12.5,
+     "chuva_mm": 0
+    }
+   },
+   {
+    "dia": "27/12",
+    "max_media_c": 23.4,
+    "min_media_c": 13.4,
+    "menor_minima_10_anos_c": 2.1,
+    "maior_maxima_10_anos_c": 28.1,
+    "dias_com_chuva_pct": 18,
+    "ano_passado": {
+     "max": 25.1,
+     "min": 11.8,
+     "chuva_mm": 0
+    }
+   },
+   {
+    "dia": "28/12",
+    "max_media_c": 23.9,
+    "min_media_c": 15.1,
+    "menor_minima_10_anos_c": 5.6,
+    "maior_maxima_10_anos_c": 28.4,
+    "dias_com_chuva_pct": 18,
+    "ano_passado": {
+     "max": 25,
+     "min": 12.9,
+     "chuva_mm": 0.2
+    }
+   },
+   {
+    "dia": "29/12",
+    "max_media_c": 23.7,
+    "min_media_c": 14.8,
+    "menor_minima_10_anos_c": 7.3,
+    "maior_maxima_10_anos_c": 29.3,
+    "dias_com_chuva_pct": 18,
+    "ano_passado": {
+     "max": 25.5,
+     "min": 12.5,
+     "chuva_mm": 0.2
+    }
+   },
+   {
+    "dia": "30/12",
+    "max_media_c": 22.4,
+    "min_media_c": 13.7,
+    "menor_minima_10_anos_c": 5.9,
+    "maior_maxima_10_anos_c": 29.1,
+    "dias_com_chuva_pct": 27,
+    "ano_passado": {
+     "max": 15.2,
+     "min": 5.9,
+     "chuva_mm": 0
+    }
+   },
+   {
+    "dia": "31/12",
+    "max_media_c": 22.8,
+    "min_media_c": 13.2,
+    "menor_minima_10_anos_c": 2,
+    "maior_maxima_10_anos_c": 28.2,
+    "dias_com_chuva_pct": 9,
+    "ano_passado": {
+     "max": 13.5,
+     "min": 2,
+     "chuva_mm": 0
+    }
+   },
+   {
+    "dia": "01/01",
+    "max_media_c": 23.2,
+    "min_media_c": 12.8,
+    "menor_minima_10_anos_c": 3.2,
+    "maior_maxima_10_anos_c": 28.6,
+    "dias_com_chuva_pct": 9,
+    "ano_passado": {
+     "max": 17.9,
+     "min": 3.2,
+     "chuva_mm": 0
+    }
+   },
+   {
+    "dia": "02/01",
+    "max_media_c": 22.5,
+    "min_media_c": 13.1,
+    "menor_minima_10_anos_c": 3.7,
+    "maior_maxima_10_anos_c": 29.6,
+    "dias_com_chuva_pct": 18,
+    "ano_passado": {
+     "max": 21.1,
+     "min": 6.3,
+     "chuva_mm": 0
+    }
+   },
+   {
+    "dia": "03/01",
+    "max_media_c": 22,
+    "min_media_c": 12.6,
+    "menor_minima_10_anos_c": 1.3,
+    "maior_maxima_10_anos_c": 29.8,
+    "dias_com_chuva_pct": 64,
+    "ano_passado": {
+     "max": 24.2,
+     "min": 12.4,
+     "chuva_mm": 3.3
+    }
+   },
+   {
+    "dia": "04/01",
+    "max_media_c": 20.5,
+    "min_media_c": 11.2,
+    "menor_minima_10_anos_c": 0.2,
+    "maior_maxima_10_anos_c": 27.1,
+    "dias_com_chuva_pct": 36,
+    "ano_passado": {
+     "max": 19.6,
+     "min": 12.7,
+     "chuva_mm": 0
+    }
+   },
+   {
+    "dia": "05/01",
+    "max_media_c": 20.1,
+    "min_media_c": 9.7,
+    "menor_minima_10_anos_c": 0.4,
+    "maior_maxima_10_anos_c": 24.5,
+    "dias_com_chuva_pct": 9,
+    "ano_passado": {
+     "max": 22.6,
+     "min": 12.8,
+     "chuva_mm": 0
+    }
+   },
+   {
+    "dia": "06/01",
+    "max_media_c": 21,
+    "min_media_c": 9.9,
+    "menor_minima_10_anos_c": 2.9,
+    "maior_maxima_10_anos_c": 26.8,
+    "dias_com_chuva_pct": 18,
+    "ano_passado": {
+     "max": 26.3,
+     "min": 11.3,
+     "chuva_mm": 0
+    }
+   },
+   {
+    "dia": "07/01",
+    "max_media_c": 20.5,
+    "min_media_c": 9.1,
+    "menor_minima_10_anos_c": 3.8,
+    "maior_maxima_10_anos_c": 25.6,
+    "dias_com_chuva_pct": 27,
+    "ano_passado": {
+     "max": 25.6,
+     "min": 14.6,
+     "chuva_mm": 0.1
+    }
+   }
+  ],
+  "fonte_normais": "Open-Meteo Archive (ERA5), média de 2015/16 a 2025/26 (11 anos) pra cada data, no ponto da casa (arredondado)",
+  "previsao_ao_vivo": {
+   "endpoint": "https://api.open-meteo.com/v1/forecast?latitude=28.37&longitude=-81.69&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset&hourly=temperature_2m,precipitation_probability&timezone=America%2FNew_York&forecast_days=16",
+   "observacao": "Previsão de até 16 dias, grátis e sem chave. Cada celular chama direto e guarda em cache por 3 h (pra funcionar offline). Fora da janela de 16 dias, mostrar as normais acima. weather_code segue a tabela WMO."
+  }
+ },
+ "status_legenda": {
+  "CONFIRMADO": "confirmado / ingresso comprado",
+  "A COMPRAR": "falta comprar o ingresso",
+  "A RESERVAR": "falta reservar",
+  "SUGESTÃO": "ideia, não reservado",
+  "PENDENTE": "depende de alguém (Memoir, agência, decisão)"
+ },
+ "fontes": [
+  "programacao/roteiro-claude-13dez.md (roteiro final de 13/12)",
+  "RESUMO.md, hospedagem/LEIA-ME.md, ingressos/ice-gaylord-27dez.md, programacao/lights-fest-31dez.md, programacao/decisoes-grupos-12dez.md",
+  "Geocodificação: Nominatim/OpenStreetMap; rotas: OSRM público (tempo sem trânsito)",
+  "Horários: sites oficiais citados em cada lugar e ropedropnews.com / Orlando Citizen (calendários oficiais lidos em 12–13/12/2026)"
+ ]
+}

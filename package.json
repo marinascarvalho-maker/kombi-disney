@@ -1,0 +1,23 @@
+{
+  "name": "kombi-disney",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build && node scripts/build-sw.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "encrypt": "node scripts/encrypt-privado.mjs",
+    "test": "node scripts/check.mjs"
+  },
+  "dependencies": {
+    "@fontsource/fredoka": "^5.2.7",
+    "@fontsource/nunito": "^5.2.7"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  }
+}

@@ -1,0 +1,847 @@
+{
+ "mickey-silhueta": {
+  "arquivo": "icons/mickey/mickey-silhueta.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "brilho": {
+  "arquivo": "icons/mickey/brilho.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "laco-minnie-vermelho": {
+  "arquivo": "icons/mickey/laco-minnie-vermelho.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "mickey-oculos-de-sol": {
+  "arquivo": "icons/mickey/mickey-oculos-de-sol.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "coracao-vermelho": {
+  "arquivo": "icons/mickey/coracao-vermelho.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "mickey-bone-piscadinha": {
+  "arquivo": "icons/mickey/mickey-bone-piscadinha.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "mickey-olhos-de-coracao": {
+  "arquivo": "icons/mickey/mickey-olhos-de-coracao.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "coracao-amarelo": {
+  "arquivo": "icons/mickey/coracao-amarelo.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "minnie-feliz": {
+  "arquivo": "icons/mickey/minnie-feliz.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "mickey-surpreso": {
+  "arquivo": "icons/mickey/mickey-surpreso.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "mickey-fofo-maos": {
+  "arquivo": "icons/mickey/mickey-fofo-maos.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "mickey-sorriso": {
+  "arquivo": "icons/mickey/mickey-sorriso.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "mickey-sonolento": {
+  "arquivo": "icons/mickey/mickey-sonolento.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "luva-joinha": {
+  "arquivo": "icons/mickey/luva-joinha.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "mickey-bone-vermelho": {
+  "arquivo": "icons/mickey/mickey-bone-vermelho.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "luva-paz": {
+  "arquivo": "icons/mickey/luva-paz.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "mickey-lingua": {
+  "arquivo": "icons/mickey/mickey-lingua.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "mickey-coroa-olhos-estrela": {
+  "arquivo": "icons/mickey/mickey-coroa-olhos-estrela.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "mickey-rindo": {
+  "arquivo": "icons/mickey/mickey-rindo.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "zzz": {
+  "arquivo": "icons/mickey/zzz.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "laco-amarelo": {
+  "arquivo": "icons/mickey/laco-amarelo.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "mickey-feliz": {
+  "arquivo": "icons/mickey/mickey-feliz.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "estrela-amarela": {
+  "arquivo": "icons/mickey/estrela-amarela.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "shorts-mickey": {
+  "arquivo": "icons/mickey/shorts-mickey.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "mickey-oculos-coracao": {
+  "arquivo": "icons/mickey/mickey-oculos-coracao.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "mickey-piscadinha": {
+  "arquivo": "icons/mickey/mickey-piscadinha.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "interrogacao": {
+  "arquivo": "icons/mickey/interrogacao.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "estrela-grande": {
+  "arquivo": "icons/mickey/estrela-grande.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "mickey-coroa": {
+  "arquivo": "icons/mickey/mickey-coroa.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "minnie-silhueta-laco": {
+  "arquivo": "icons/mickey/minnie-silhueta-laco.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "mickey-pensativo": {
+  "arquivo": "icons/mickey/mickey-pensativo.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "laco-minnie-bolinhas": {
+  "arquivo": "icons/mickey/laco-minnie-bolinhas.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "coracao-vermelho-2": {
+  "arquivo": "icons/mickey/coracao-vermelho-2.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "mickey-bone-oculos": {
+  "arquivo": "icons/mickey/mickey-bone-oculos.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "estrela-amarela-2": {
+  "arquivo": "icons/mickey/estrela-amarela-2.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "exclamacao": {
+  "arquivo": "icons/mickey/exclamacao.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "mickey-alegre": {
+  "arquivo": "icons/mickey/mickey-alegre.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "mickey-beijo": {
+  "arquivo": "icons/mickey/mickey-beijo.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "mickey-timido": {
+  "arquivo": "icons/mickey/mickey-timido.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "mickey-contente": {
+  "arquivo": "icons/mickey/mickey-contente.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "mickey-gargalhada": {
+  "arquivo": "icons/mickey/mickey-gargalhada.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "mickey-sorridente": {
+  "arquivo": "icons/mickey/mickey-sorridente.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "luva-acenando": {
+  "arquivo": "icons/mickey/luva-acenando.png",
+  "origem": "emojis-mickey.png",
+  "tipo": "mickey"
+ },
+ "abominable-snowman": {
+  "arquivo": "icons/personagens/abominable-snowman.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Abominable Snowman"
+ },
+ "aladdin": {
+  "arquivo": "icons/personagens/aladdin.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Aladdin"
+ },
+ "alice": {
+  "arquivo": "icons/personagens/alice.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Alice"
+ },
+ "alien": {
+  "arquivo": "icons/personagens/alien.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Alien"
+ },
+ "ariel": {
+  "arquivo": "icons/personagens/ariel.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Ariel"
+ },
+ "anna": {
+  "arquivo": "icons/personagens/anna.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Anna"
+ },
+ "aurora": {
+  "arquivo": "icons/personagens/aurora.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Aurora"
+ },
+ "bambi": {
+  "arquivo": "icons/personagens/bambi.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Bambi"
+ },
+ "bb-8": {
+  "arquivo": "icons/personagens/bb-8.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "BB-8"
+ },
+ "baloo": {
+  "arquivo": "icons/personagens/baloo.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Baloo"
+ },
+ "barbossa": {
+  "arquivo": "icons/personagens/barbossa.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Barbossa"
+ },
+ "fera": {
+  "arquivo": "icons/personagens/fera.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Fera"
+ },
+ "bela": {
+  "arquivo": "icons/personagens/bela.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Bela"
+ },
+ "the-bride": {
+  "arquivo": "icons/personagens/the-bride.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "The Bride"
+ },
+ "buzz-lightyear": {
+  "arquivo": "icons/personagens/buzz-lightyear.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Buzz Lightyear"
+ },
+ "capitao-gancho": {
+  "arquivo": "icons/personagens/capitao-gancho.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Capitao Gancho"
+ },
+ "jack-sparrow": {
+  "arquivo": "icons/personagens/jack-sparrow.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Jack Sparrow"
+ },
+ "gato-de-cheshire": {
+  "arquivo": "icons/personagens/gato-de-cheshire.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Gato de Cheshire"
+ },
+ "chip": {
+  "arquivo": "icons/personagens/chip.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Chip"
+ },
+ "cinderela": {
+  "arquivo": "icons/personagens/cinderela.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Cinderela"
+ },
+ "cogsworth": {
+  "arquivo": "icons/personagens/cogsworth.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Cogsworth"
+ },
+ "cruella": {
+  "arquivo": "icons/personagens/cruella.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Cruella"
+ },
+ "cruz-ramirez": {
+  "arquivo": "icons/personagens/cruz-ramirez.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Cruz Ramirez"
+ },
+ "margarida": {
+  "arquivo": "icons/personagens/margarida.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Margarida"
+ },
+ "darkwing-duck": {
+  "arquivo": "icons/personagens/darkwing-duck.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Darkwing Duck"
+ },
+ "davy-jones": {
+  "arquivo": "icons/personagens/davy-jones.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Davy Jones"
+ },
+ "pato-donald": {
+  "arquivo": "icons/personagens/pato-donald.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Pato Donald"
+ },
+ "dory": {
+  "arquivo": "icons/personagens/dory.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Dory"
+ },
+ "dug": {
+  "arquivo": "icons/personagens/dug.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Dug"
+ },
+ "dumbo": {
+  "arquivo": "icons/personagens/dumbo.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Dumbo"
+ },
+ "eve": {
+  "arquivo": "icons/personagens/eve.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "EVE"
+ },
+ "bisonho": {
+  "arquivo": "icons/personagens/bisonho.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Bisonho"
+ },
+ "elsa": {
+  "arquivo": "icons/personagens/elsa.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Elsa"
+ },
+ "finn": {
+  "arquivo": "icons/personagens/finn.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Finn"
+ },
+ "linguado": {
+  "arquivo": "icons/personagens/linguado.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Linguado"
+ },
+ "fozzie": {
+  "arquivo": "icons/personagens/fozzie.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Fozzie"
+ },
+ "genio": {
+  "arquivo": "icons/personagens/genio.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Genio"
+ },
+ "pateta": {
+  "arquivo": "icons/personagens/pateta.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Pateta"
+ },
+ "hank": {
+  "arquivo": "icons/personagens/hank.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Hank"
+ },
+ "hatbox-ghost": {
+  "arquivo": "icons/personagens/hatbox-ghost.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Hatbox Ghost"
+ },
+ "jack-skellington": {
+  "arquivo": "icons/personagens/jack-skellington.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Jack Skellington"
+ },
+ "jackson-storm": {
+  "arquivo": "icons/personagens/jackson-storm.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Jackson Storm"
+ },
+ "jafar": {
+  "arquivo": "icons/personagens/jafar.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Jafar"
+ },
+ "jasmine": {
+  "arquivo": "icons/personagens/jasmine.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Jasmine"
+ },
+ "grilo-falante": {
+  "arquivo": "icons/personagens/grilo-falante.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Grilo Falante"
+ },
+ "alegria": {
+  "arquivo": "icons/personagens/alegria.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Alegria"
+ },
+ "judy-hopps": {
+  "arquivo": "icons/personagens/judy-hopps.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Judy Hopps"
+ },
+ "kaa": {
+  "arquivo": "icons/personagens/kaa.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Kaa"
+ },
+ "caco": {
+  "arquivo": "icons/personagens/caco.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Caco"
+ },
+ "rei-louie": {
+  "arquivo": "icons/personagens/rei-louie.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Rei Louie"
+ },
+ "rei-tritao": {
+  "arquivo": "icons/personagens/rei-tritao.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Rei Tritao"
+ },
+ "kylo-ren": {
+  "arquivo": "icons/personagens/kylo-ren.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Kylo Ren"
+ },
+ "launchpad": {
+  "arquivo": "icons/personagens/launchpad.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Launchpad"
+ },
+ "relampago-mcqueen": {
+  "arquivo": "icons/personagens/relampago-mcqueen.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Relampago McQueen"
+ },
+ "lumiere": {
+  "arquivo": "icons/personagens/lumiere.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Lumiere"
+ },
+ "madame-leota": {
+  "arquivo": "icons/personagens/madame-leota.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Madame Leota"
+ },
+ "mal": {
+  "arquivo": "icons/personagens/mal.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Mal"
+ },
+ "malevola": {
+  "arquivo": "icons/personagens/malevola.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Malevola"
+ },
+ "marie": {
+  "arquivo": "icons/personagens/marie.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Marie"
+ },
+ "maui": {
+  "arquivo": "icons/personagens/maui.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Maui"
+ },
+ "mickey": {
+  "arquivo": "icons/personagens/mickey.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Mickey"
+ },
+ "mickey-8-bit": {
+  "arquivo": "icons/personagens/mickey-8-bit.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Mickey 8-bit"
+ },
+ "mickey-feiticeiro": {
+  "arquivo": "icons/personagens/mickey-feiticeiro.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Mickey Feiticeiro"
+ },
+ "mickey-natal": {
+  "arquivo": "icons/personagens/mickey-natal.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Mickey Natal"
+ },
+ "steamboat-willie": {
+  "arquivo": "icons/personagens/steamboat-willie.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Steamboat Willie"
+ },
+ "mike-wazowski": {
+  "arquivo": "icons/personagens/mike-wazowski.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Mike Wazowski"
+ },
+ "minnie": {
+  "arquivo": "icons/personagens/minnie.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Minnie"
+ },
+ "minnie-retro": {
+  "arquivo": "icons/personagens/minnie-retro.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Minnie Retro"
+ },
+ "moana": {
+  "arquivo": "icons/personagens/moana.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Moana"
+ },
+ "madame-samovar": {
+  "arquivo": "icons/personagens/madame-samovar.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Madame Samovar"
+ },
+ "mulan": {
+  "arquivo": "icons/personagens/mulan.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Mulan"
+ },
+ "mushu": {
+  "arquivo": "icons/personagens/mushu.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Mushu"
+ },
+ "nemo": {
+  "arquivo": "icons/personagens/nemo.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Nemo"
+ },
+ "nick-wilde": {
+  "arquivo": "icons/personagens/nick-wilde.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Nick Wilde"
+ },
+ "olaf": {
+  "arquivo": "icons/personagens/olaf.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Olaf"
+ },
+ "oswald": {
+  "arquivo": "icons/personagens/oswald.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Oswald"
+ },
+ "pascal": {
+  "arquivo": "icons/personagens/pascal.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Pascal"
+ },
+ "peter-pan": {
+  "arquivo": "icons/personagens/peter-pan.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Peter Pan"
+ },
+ "principe-filipe": {
+  "arquivo": "icons/personagens/principe-filipe.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Principe Filipe"
+ },
+ "leitao": {
+  "arquivo": "icons/personagens/leitao.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Leitao"
+ },
+ "pluto": {
+  "arquivo": "icons/personagens/pluto.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Pluto"
+ },
+ "pooh": {
+  "arquivo": "icons/personagens/pooh.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Pooh"
+ },
+ "pua": {
+  "arquivo": "icons/personagens/pua.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Pua"
+ },
+ "pumbaa": {
+  "arquivo": "icons/personagens/pumbaa.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Pumbaa"
+ },
+ "rafiki": {
+  "arquivo": "icons/personagens/rafiki.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Rafiki"
+ },
+ "randall": {
+  "arquivo": "icons/personagens/randall.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Randall"
+ },
+ "rapunzel": {
+  "arquivo": "icons/personagens/rapunzel.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Rapunzel"
+ },
+ "rey": {
+  "arquivo": "icons/personagens/rey.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Rey"
+ },
+ "tristeza": {
+  "arquivo": "icons/personagens/tristeza.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Tristeza"
+ },
+ "sally": {
+  "arquivo": "icons/personagens/sally.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Sally"
+ },
+ "scar": {
+  "arquivo": "icons/personagens/scar.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Scar"
+ },
+ "tio-patinhas": {
+  "arquivo": "icons/personagens/tio-patinhas.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Tio Patinhas"
+ },
+ "sebastiao": {
+  "arquivo": "icons/personagens/sebastiao.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Sebastiao"
+ },
+ "simba": {
+  "arquivo": "icons/personagens/simba.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Simba"
+ },
+ "stitch": {
+  "arquivo": "icons/personagens/stitch.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Stitch"
+ },
+ "sulley": {
+  "arquivo": "icons/personagens/sulley.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Sulley"
+ },
+ "sven": {
+  "arquivo": "icons/personagens/sven.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Sven"
+ },
+ "tigrao": {
+  "arquivo": "icons/personagens/tigrao.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Tigrao"
+ },
+ "timao": {
+  "arquivo": "icons/personagens/timao.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Timao"
+ },
+ "sininho": {
+  "arquivo": "icons/personagens/sininho.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Sininho"
+ },
+ "ursula": {
+  "arquivo": "icons/personagens/ursula.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Ursula"
+ },
+ "wall-e": {
+  "arquivo": "icons/personagens/wall-e.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "WALL-E"
+ },
+ "coelho-branco": {
+  "arquivo": "icons/personagens/coelho-branco.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Coelho Branco"
+ },
+ "woody": {
+  "arquivo": "icons/personagens/woody.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Woody"
+ },
+ "yen-sid": {
+  "arquivo": "icons/personagens/yen-sid.png",
+  "origem": "emojis-personagens.png",
+  "tipo": "personagem",
+  "nome": "Yen Sid"
+ }
+}

@@ -1,0 +1,116 @@
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { clothingAdvice } from '../src/lib/clothes.js'
+import { decryptJson } from '../src/lib/crypto.js'
+import { currentItemIndex, nextItemIndex, openState } from '../src/lib/hours.js'
+import { buildIcs } from '../src/lib/ics.js'
+import { attendance, findIconFile } from '../src/lib/people.js'
+import { fillRoute } from '../src/lib/text.js'
+import { countdownLabel, fortalezaNow, orlandoNow, orlandoWallToDate, tripPhase } from '../src/lib/time.js'
+
+const viagem = JSON.parse(readFileSync('public/viagem.json', 'utf8'))
+const icons = JSON.parse(readFileSync('public/icons/icons.json', 'utf8'))
+const enc = JSON.parse(readFileSync('public/privado.enc.json', 'utf8'))
+const code = process.env.FAMILY_CODE || ''
+const inicio = viagem.viagem.inicio
+const fim = viagem.viagem.fim
+
+assert.equal(viagem.dias.length, 13)
+assert.equal(viagem.participantes.length, 15)
+assert.equal(viagem.lugares.length, 32)
+assert.equal(inicio, '2026-12-26')
+assert.equal(fim, '2027-01-07')
+
+const antes = tripPhase('2026-12-20', inicio, fim)
+assert.equal(antes.phase, 'antes')
+assert.equal(antes.faltam, 6)
+assert.equal(countdownLabel(6), 'Faltam 6 dias')
+assert.equal(countdownLabel(1), 'Falta 1 dia')
+assert.equal(tripPhase('2026-12-25', inicio, fim).faltam, 1)
+
+const durante = tripPhase('2026-12-28', inicio, fim)
+assert.equal(durante.phase, 'durante')
+assert.equal(durante.dia, 3)
+assert.equal(durante.total, 13)
+assert.equal(tripPhase('2026-12-26', inicio, fim).dia, 1)
+assert.equal(tripPhase('2027-01-05', inicio, fim).dia, 11)
+assert.equal(tripPhase('2027-01-07', inicio, fim).dia, 13)
+assert.equal(tripPhase('2027-01-08', inicio, fim).phase, 'depois')
+assert.equal(tripPhase('2027-01-10', inicio, fim).phase, 'depois')
+
+const wall = orlandoWallToDate('2026-12-28T10:00')
+assert.equal(orlandoNow(wall).iso, '2026-12-28')
+assert.equal(orlandoNow(wall).hhmm, '10:00')
+assert.equal(fortalezaNow(wall).hhmm, '12:00')
+assert.equal(orlandoNow(orlandoWallToDate('2027-01-05T16:00')).hhmm, '16:00')
+assert.equal(orlandoNow(orlandoWallToDate('2027-01-10T09:00')).iso, '2027-01-10')
+
+const mk = viagem.dias.find((day) => day.data === '2026-12-28')
+const nextMk = nextItemIndex(mk.itens, 10 * 60)
+assert.ok(mk.itens[nextMk].nome.includes('Desfile'))
+assert.equal(currentItemIndex(mk.itens, 10 * 60), -1)
+assert.equal(mk.itens[currentItemIndex(mk.itens, 8 * 60 + 30)].hora, '08:00')
+
+const jan5 = viagem.dias.find((day) => day.data === '2027-01-05')
+const nextJan = nextItemIndex(jan5.itens, 16 * 60)
+assert.equal(jan5.itens[nextJan].hora, '16:30')
+
+const aberto = openState({ abre: '08:00', fecha: '23:00', status: 'confirmado' }, 10 * 60, true)
+assert.match(aberto.text, /Aberto agora/)
+assert.match(aberto.text, /fecha em/)
+const typico = openState({ abre: '06:00', fecha: '23:00', status: 'a confirmar' }, 10 * 60, true)
+assert.equal(typico.text.includes('Aberto agora'), false)
+assert.match(typico.text, /a confirmar/)
+assert.equal(openState(null, 10 * 60, true).text, 'Horário a confirmar')
+assert.equal(openState({ abre: null, fecha: null, status: 'confirmado' }, 10 * 60, true).text, 'Horário a confirmar')
+assert.match(openState({ abre: 'amanhecer', fecha: 'pôr do sol', status: 'confirmado' }, 10 * 60, true).text, /amanhecer/)
+assert.equal(openState({ abre: 'amanhecer', fecha: 'pôr do sol', status: 'confirmado' }, 10 * 60, true).text.includes('Aberto agora'), false)
+
+const rules = viagem.mala_frio.regra_roupa_por_temperatura
+assert.deepEqual(clothingAdvice(rules, { max: 24, min: 15, rainPct: null }), ['camiseta e bermuda'])
+assert.deepEqual(clothingAdvice(rules, { max: 23.4, min: 12, rainPct: null }), ['camiseta e casaquinho leve'])
+assert.deepEqual(clothingAdvice(rules, { max: 18, min: 12, rainPct: null }), ['camiseta e casaquinho leve'])
+assert.ok(clothingAdvice(rules, { max: 17.9, min: 8, rainPct: null }).includes('casaco e calça'))
+assert.ok(clothingAdvice(rules, { max: 22, min: 9, rainPct: null }).includes('touca e luva nas noites de parque'))
+assert.equal(clothingAdvice(rules, { max: 22, min: 10, rainPct: 49 }).includes('capa de chuva'), false)
+assert.ok(clothingAdvice(rules, { max: 22, min: 12, rainPct: 50 }).includes('capa de chuva'))
+
+const day6 = viagem.dias.find((day) => day.data === '2027-01-06')
+const itemTodos = day6.itens[0]
+assert.equal(attendance(itemTodos, day6, 'thais'), 'out')
+assert.equal(attendance(itemTodos, day6, 'marina'), 'in')
+assert.equal(attendance(mk.itens[0], mk, 'marina'), 'all')
+const boutique = mk.itens.find((item) => item.nome.includes('Bibbidi'))
+assert.equal(attendance(boutique, mk, 'celina'), 'in')
+assert.equal(attendance(boutique, mk, 'marina'), 'out')
+
+assert.equal(findIconFile({ personagem_favorito: '', icone_personagem: null }, icons), null)
+assert.match(findIconFile({ personagem_favorito: 'Stitch', icone_personagem: null }, icons), /stitch\.png$/)
+assert.match(findIconFile({ personagem_favorito: 'Pato Donald', icone_personagem: null }, icons), /pato-donald\.png$/)
+assert.match(findIconFile({ personagem_favorito: '', icone_personagem: 'olaf' }, icons), /olaf\.png$/)
+
+const href = fillRoute('https://maps.example/?destination={lat},{lng}', 28.1, -81.2)
+assert.equal(href, 'https://maps.example/?destination=28.1,-81.2')
+assert.equal(fillRoute('javascript:alert(1)', 1, 2), '')
+
+const ics = buildIcs([{ date: '2026-12-28', time: '10:00', summary: 'Teste da Kombi', description: 'sem endereço' }])
+assert.match(ics, /DTSTART:20261228T150000Z/)
+assert.match(ics, /SUMMARY:Teste da Kombi/)
+assert.equal(ics.includes('rotas_ate_casa'), false)
+
+assert.equal(enc.alg, 'AES-GCM')
+assert.equal(enc.kdf, 'PBKDF2')
+assert.ok(enc.iterations >= 100000)
+assert.equal(enc.casa, undefined)
+assert.equal(JSON.stringify(viagem).includes('rotas_ate_casa'), false)
+assert.equal(JSON.stringify(viagem).includes('lembretes_privados'), false)
+
+const abertoPrivado = await decryptJson(enc, code)
+assert.equal(typeof abertoPrivado.casa.endereco, 'string')
+assert.ok(abertoPrivado.casa.endereco.length > 8)
+assert.equal(typeof abertoPrivado.casa.lat, 'number')
+assert.ok(Array.isArray(abertoPrivado.contatos))
+assert.ok(abertoPrivado.casa.rotas_ate_casa.google.startsWith('https://'))
+await assert.rejects(() => decryptJson(enc, `${code}-errado`))
+
+console.log('ok: datas, clima, figurinhas, calendário e cofre')

@@ -1,0 +1,13 @@
+node_modules
+dist
+.DS_Store
+.env
+.env.*
+privado.json
+kombi-privado.json
+*.privado.json
+secrets/
+playwright-report
+test-results
+*.log
+.vite
