@@ -43,19 +43,16 @@ O personagem favorito de cada pessoa fica em `participantes[].personagem_favorit
 
 ## Trocar o código da família
 
-O arquivo publicado `public/privado.enc.json` está cifrado. O app **não** guarda o código no site: ele só abre o arquivo no celular, com AES-GCM. A chave sai do código por PBKDF2-SHA-256 (150.000 voltas) e um sal novo a cada geração.
-
-O arquivo que veio neste repositório abre com o código combinado ``. Troque antes de divulgar o link.
+O arquivo publicado `public/privado.enc.json` está cifrado. O app **não** guarda o código no site: ele só abre o arquivo no celular, com AES-GCM. A chave sai do código por PBKDF2-SHA-256 (150.000 voltas) e um sal novo a cada geração. O código não fica em nenhum arquivo do repositório.
 
 1. Mantenha o JSON sensível **fora** desta pasta. O Git ignora `privado.json` e `kombi-privado.json`. O script recusa um arquivo que esteja dentro do repositório.
-2. Gere de novo:
+2. Gere de novo, com o código só na variável de ambiente:
 
 ```bash
 FAMILY_CODE="um-codigo-mais-longo" node scripts/encrypt-privado.mjs /caminho/fora/do/repo/privado.json
 ```
 
-3. Atualize a mesma frase em `scripts/check.mjs` (a linha `process.env.FAMILY_CODE || '...'`), para o teste continuar provando que o arquivo abre.
-4. Rode `npm test` e `npm run build`.
+3. Rode `FAMILY_CODE="um-codigo-mais-longo" npm test` e `npm run build`. Sem `FAMILY_CODE`, o teste segue e pula só a abertura do cofre.
 
 Quem tinha o código antigo salvo no celular vai precisar digitar o novo. “Sair e esquecer o código” apaga a cópia daquele aparelho.
 
@@ -69,7 +66,7 @@ O site usa caminhos relativos, então funciona tanto na raiz quanto num subcamin
 
 No celular: no iPhone, Compartilhar → Adicionar à Tela de Início. No Android, menu do Chrome → Instalar app. As mesmas instruções estão na aba Úteis.
 
-O repositório Git precisa continuar **privado**. O README e o teste citam o código da família. A pasta publicada (`dist`) não contém esse código nem o endereço da casa: só o arquivo cifrado. Mesmo assim, troque `` por um código que não esteja escrito em lugar nenhum público.
+O código da família não está neste repositório: ele só existe com quem for cifrar de novo, na variável `FAMILY_CODE`. A pasta publicada (`dist`) também não tem o endereço da casa, só o arquivo cifrado.
 
 ## Privacidade
 

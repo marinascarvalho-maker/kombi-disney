@@ -105,12 +105,15 @@ assert.equal(enc.casa, undefined)
 assert.equal(JSON.stringify(viagem).includes('rotas_ate_casa'), false)
 assert.equal(JSON.stringify(viagem).includes('lembretes_privados'), false)
 
-const abertoPrivado = await decryptJson(enc, code)
-assert.equal(typeof abertoPrivado.casa.endereco, 'string')
-assert.ok(abertoPrivado.casa.endereco.length > 8)
-assert.equal(typeof abertoPrivado.casa.lat, 'number')
-assert.ok(Array.isArray(abertoPrivado.contatos))
-assert.ok(abertoPrivado.casa.rotas_ate_casa.google.startsWith('https://'))
-await assert.rejects(() => decryptJson(enc, `${code}-errado`))
-
-console.log('ok: datas, clima, figurinhas, calendário e cofre')
+if (code) {
+  const abertoPrivado = await decryptJson(enc, code)
+  assert.equal(typeof abertoPrivado.casa.endereco, 'string')
+  assert.ok(abertoPrivado.casa.endereco.length > 8)
+  assert.equal(typeof abertoPrivado.casa.lat, 'number')
+  assert.ok(Array.isArray(abertoPrivado.contatos))
+  assert.ok(abertoPrivado.casa.rotas_ate_casa.google.startsWith('https://'))
+  await assert.rejects(() => decryptJson(enc, `${code}-errado`))
+  console.log('ok: datas, clima, figurinhas, calendário e cofre')
+} else {
+  console.log('ok: datas, clima, figurinhas e calendário (cofre pulado: defina FAMILY_CODE para testar a abertura)')
+}
