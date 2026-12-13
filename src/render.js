@@ -1,9 +1,11 @@
 import { clothingAdvice } from './lib/clothes.js'
 import { distanceLine, fmtClock, nextItemIndex, currentItemIndex, openState } from './lib/hours.js'
 import { attendance, findIconFile } from './lib/people.js'
-import { asset, cap, esc, fillRoute, joinNames, safeIcon, safeTel, safeUrl, stableId, statusClass } from './lib/text.js'
+import { asset, cap, esc, fillRoute, ingressoLabel, joinNames, safeIcon, safeTel, safeUrl, stableId, statusClass, statusLabel, titleCasePt } from './lib/text.js'
 import { countdownLabel, formatLong, formatTemp, fortalezaNow, orlandoNow, reminderUrgency, tripPhase, URGENCY_LABEL } from './lib/time.js'
 import { wmo } from './lib/weather.js'
+
+const LOGO = 'logo/logo-kombi-disney-v1-transparente.png'
 
 const STICK = {
   feliz: 'icons/mickey/mickey-feliz.png',
@@ -112,10 +114,10 @@ export function pageTitle(state) {
   const c = ctx(state)
   if (state.view === 'lugares') return 'Lugares · Kombi Disney'
   if (state.view === 'lembretes') return 'Lembretes · Kombi Disney'
-  if (state.view === 'pessoas') return 'A turma · Kombi Disney'
-  if (state.view === 'casa') return 'Modo família · Kombi Disney'
-  if (c.phase.phase === 'antes') return `${countdownLabel(c.phase.faltam)} · Kombi Disney`
-  if (c.phase.phase === 'depois') return 'Viagem concluída · Kombi Disney'
+  if (state.view === 'pessoas') return 'A Turma · Kombi Disney'
+  if (state.view === 'casa') return 'Modo Família · Kombi Disney'
+  if (c.phase.phase === 'antes') return `${titleCasePt(countdownLabel(c.phase.faltam))} · Kombi Disney`
+  if (c.phase.phase === 'depois') return 'Viagem Concluída · Kombi Disney'
   return `Dia ${c.diaNum} de ${c.total} · Kombi Disney`
 }
 
@@ -221,12 +223,12 @@ function renderChecks(items, attr) {
 }
 
 function renderTop(state, c) {
-  const who = c.person ? `Olá, ${c.person.apelido}` : 'Quem é você?'
+  const who = c.person ? `Olá, ${c.person.apelido}` : 'Quem É Você?'
   const sim = state.simulated
     ? `<p class="sim">Data simulada: ${esc(simText(state.simulated))}. <a href="${esc(clearSim())}">Ver hoje de verdade</a></p>`
     : ''
   return `<header class="top">
-    <img class="logo" src="${esc(asset('logo/logo-kombi-disney-v1-transparente.png'))}" alt="Kombi Disney" width="92" height="92" />
+    <img class="logo" src="${esc(asset(LOGO))}" alt="Kombi Disney" width="92" height="92" />
     <div class="top-text">
       <p class="clock" data-clock>${esc(clockText(c))}</p>
       <button type="button" class="who" data-nav="pessoas">${esc(who)}</button>
@@ -258,7 +260,7 @@ function renderDayChips(state, c) {
       const today = day.data === c.todayISO
       const label = `${today ? 'Hoje, ' : ''}${day.dia_semana}, ${formatLong(day.data, { year: false, weekday: false })}, ${day.titulo}`
       return `<button type="button" class="day-chip${today ? ' is-today' : ''}" data-day="${i}" aria-pressed="${on ? 'true' : 'false'}" aria-label="${esc(label)}">
-        <span class="dow">${esc(day.dia_semana)}</span>
+          <span class="dow">${esc(cap(day.dia_semana))}</span>
         <span class="dn">${Number(day.data.slice(8))}</span>
       </button>`
     })
@@ -275,9 +277,9 @@ function renderWeather(day, state) {
   const min = live && typeof live.min === 'number' ? live.min : normal.min_media
   const rainPct = live && typeof live.rain === 'number' ? live.rain : null
   const tips = clothingAdvice(state.data.mala_frio?.regra_roupa_por_temperatura, { max, min, rainPct })
-  let kicker = 'Média de 11 anos'
-  if (live && fresh) kicker = 'Previsão ao vivo'
-  else if (live) kicker = 'Previsão salva neste celular'
+  let kicker = 'Média de 11 Anos'
+  if (live && fresh) kicker = 'Previsão ao Vivo'
+  else if (live) kicker = 'Previsão Salva Neste Celular'
   const sky = live ? wmo(live.code) : null
   const ano = normal.ano_passado
   const sun = [clockFromIso(live?.sunrise), clockFromIso(live?.sunset)].filter(Boolean)
@@ -317,7 +319,7 @@ function renderPlaceBits(place, day, state, c, { dated = true } = {}) {
       : { text: 'Horário a confirmar', kind: 'unknown' }
     : null
   const house = routesFromHouse(state.privado, place)
-  const publicLabel = house ? 'Da onde você está' : ''
+  const publicLabel = house ? 'Da Onde Você Está' : ''
   const dist = distanceLine(place.da_casa)
   const tel = safeTel(place.telefone_publico)
   const site = safeUrl(place.site)
@@ -327,8 +329,8 @@ function renderPlaceBits(place, day, state, c, { dated = true } = {}) {
     ${tel ? `<p><a href="${esc(tel)}">${esc(place.telefone_publico)}</a></p>` : ''}
     ${site ? `<p><a class="text-link" href="${esc(site)}" target="_blank" rel="noopener noreferrer">Site</a></p>` : ''}
     ${mapButtons(place.rotas, publicLabel)}
-    ${house ? mapButtons(house, 'Saindo da casa') : ''}
-    ${horas?.fonte ? `<details class="fonte"><summary>Fonte do horário</summary><p class="fine">${esc(horas.fonte)}</p></details>` : ''}`
+    ${house ? mapButtons(house, 'Saindo da Casa') : ''}
+    ${horas?.fonte ? `<details class="fonte"><summary>Fonte do Horário</summary><p class="fine">${esc(horas.fonte)}</p></details>` : ''}`
 }
 
 function renderItem(item, index, day, state, c, marks) {
@@ -339,23 +341,23 @@ function renderItem(item, index, day, state, c, marks) {
     .filter(Boolean)
     .join(' ')
   const ribbon =
-    mark === 'next' ? '<p class="ribbon">A seguir</p>' : mark === 'now' ? '<p class="ribbon">Agora</p>' : ''
+    mark === 'next' ? '<p class="ribbon">A Seguir</p>' : mark === 'now' ? '<p class="ribbon">Agora</p>' : ''
   const when = item.hora ? fmtClock(item.hora) : PERIODO[item.periodo] || '—'
   const leg = state.data.status_legenda?.[item.status] || item.status
   const names = whoNames(item, state.data)
   const link = safeUrl(item.link)
-  const pastChip = mark === 'past' ? '<span class="chip chip-soft">Já passou</span>' : ''
+  const pastChip = mark === 'past' ? '<span class="chip chip-soft">Já Passou</span>' : ''
   const youChip =
-    who === 'in' ? '<span class="chip chip-you">Você vai</span>' : who === 'out' ? '<span class="chip chip-out">Sem você</span>' : ''
+    who === 'in' ? '<span class="chip chip-you">Você Vai</span>' : who === 'out' ? '<span class="chip chip-out">Sem Você</span>' : ''
   return `<article class="${classes}">
     ${ribbon}
     <div class="item-grid">
       <time class="when" datetime="${esc(item.hora || '')}">${esc(when)}</time>
       <div>
-        <h3><span class="emo">${esc(item.emoji || '')}</span>${esc(item.nome)}</h3>
+        <h3><span class="emo">${esc(item.emoji || '')}</span>${esc(titleCasePt(item.nome))}</h3>
         <div class="chips">
-          ${item.status ? `<span class="chip ${statusClass(item.status)}" title="${esc(leg)}">${esc(item.status)}</span>` : ''}
-          ${item.ingresso ? `<span class="chip ${ingressoClass(item.ingresso)}">${esc(item.ingresso)}</span>` : ''}
+          ${item.status ? `<span class="chip ${statusClass(item.status)}" title="${esc(titleCasePt(leg))}">${esc(statusLabel(item.status))}</span>` : ''}
+          ${item.ingresso ? `<span class="chip ${ingressoClass(item.ingresso)}">${esc(ingressoLabel(item.ingresso))}</span>` : ''}
           ${pastChip}
           ${youChip}
         </div>
@@ -399,14 +401,14 @@ function nextBanner(day, c) {
     const anyTimed = day.itens.some((item) => item.hora)
     if (!anyTimed) return { html: '', name: '' }
     return {
-      html: '<p class="next-banner"><span>Hoje</span><strong>Os horários de hoje já passaram</strong></p>',
+      html: '<p class="next-banner"><span>Hoje</span><strong>Os Horários de Hoje Já Passaram</strong></p>',
       name: '',
     }
   }
   const item = day.itens[idx]
   const when = item.hora ? fmtClock(item.hora) : ''
   return {
-    html: `<p class="next-banner" data-next-name="${esc(item.nome)}"><span>A seguir${when ? ` · ${esc(when)}` : ''}</span><strong>${esc(item.emoji || '')} ${esc(item.nome)}</strong></p>`,
+    html: `<p class="next-banner" data-next-name="${esc(item.nome)}"><span>A Seguir${when ? ` · ${esc(when)}` : ''}</span><strong>${esc(item.emoji || '')} ${esc(titleCasePt(item.nome))}</strong></p>`,
     name: item.nome,
   }
 }
@@ -416,11 +418,11 @@ function renderSchedule(day, state, c) {
   const marks = itemMarks(day, c)
   const notes = (day.lembretes_do_dia || []).map((text) => `<li>${esc(text)}</li>`).join('')
   const you = c.person
-    ? `<p class="you-line">Roteiro de <strong>${esc(c.person.apelido)}</strong>. Itens com “Sem você” não incluem essa pessoa. <button type="button" class="text-btn" data-nav="pessoas">Trocar</button></p>`
+    ? `<p class="you-line">Roteiro de <strong>${esc(c.person.apelido)}</strong>. Itens com “Sem Você” não incluem essa pessoa. <button type="button" class="text-btn" data-nav="pessoas">Trocar</button></p>`
     : ''
   const items = day.itens.map((item, i) => renderItem(item, i, day, state, c, marks)).join('')
   const last = state.data.dias.length - 1
-  return `${look ? `<p class="look"><span>Look do dia</span>${esc(look.emoji || '')} ${esc(look.texto || '')}</p>` : ''}
+  return `${look ? `<p class="look"><span>Look do Dia</span>${esc(look.emoji || '')} ${esc(titleCasePt(look.texto || ''))}</p>` : ''}
     ${renderWeather(day, state)}
     ${renderDayChips(state, c)}
     ${you}
@@ -428,17 +430,17 @@ function renderSchedule(day, state, c) {
     ${items}
     <p class="fine peak">${esc(PEAK)}</p>
     <div class="day-nav">
-      <button type="button" data-delta="-1" ${state.dayIndex === 0 ? 'disabled' : ''}>Dia anterior</button>
-      <button type="button" data-delta="1" ${state.dayIndex === last ? 'disabled' : ''}>Próximo dia</button>
+      <button type="button" data-delta="-1" ${state.dayIndex === 0 ? 'disabled' : ''}>Dia Anterior</button>
+      <button type="button" data-delta="1" ${state.dayIndex === last ? 'disabled' : ''}>Próximo Dia</button>
     </div>
-    <button type="button" class="text-btn" data-ics="dia">Adicionar este dia ao calendário</button>
-    <button type="button" class="text-btn" data-nav="lembretes" data-lem="uteis">Como instalar no celular</button>`
+    <button type="button" class="text-btn" data-ics="dia">Adicionar Este Dia ao Calendário</button>
+    <button type="button" class="text-btn" data-nav="lembretes" data-lem="uteis">Como Instalar no Celular</button>`
 }
 
 function backLabel(phase) {
-  if (phase.phase === 'antes') return 'Voltar para a contagem'
-  if (phase.phase === 'depois') return 'Voltar para o fim da viagem'
-  return 'Voltar para hoje'
+  if (phase.phase === 'antes') return 'Voltar para a Contagem'
+  if (phase.phase === 'depois') return 'Voltar para o Fim da Viagem'
+  return 'Voltar para Hoje'
 }
 
 function renderHoje(state, c) {
@@ -447,29 +449,29 @@ function renderHoje(state, c) {
   const banner = nextBanner(day, c)
   const phaseLine =
     c.phase.phase === 'antes'
-      ? countdownLabel(c.phase.faltam)
+      ? titleCasePt(countdownLabel(c.phase.faltam))
       : c.phase.phase === 'depois'
-        ? 'Viagem concluída'
+        ? 'Viagem Concluída'
         : `Dia ${c.diaNum} de ${c.total}`
   const dates = `${cap(formatLong(state.data.viagem.inicio))} a ${cap(formatLong(state.data.viagem.fim))}`
 
   let hero = ''
   if (c.phase.phase === 'antes' && onFocus) {
     hero = `<section class="hero hero-home">
-      <p class="kicker">A viagem começa em</p>
+      <p class="kicker">A Viagem Começa em</p>
       <div class="count-row">
         ${img(STICK.laco)}
         <p class="num" aria-hidden="true">${c.phase.faltam}</p>
         ${img(STICK.estrela)}
       </div>
-      <h1>${esc(countdownLabel(c.phase.faltam))}</h1>
+      <h1>${esc(titleCasePt(countdownLabel(c.phase.faltam)))}</h1>
       <p class="lede">${esc(dates)}</p>
       <p class="lede">${esc(String(state.data.viagem.total_pessoas))} pessoas · Orlando</p>
     </section>`
   } else if (c.phase.phase === 'depois' && onFocus) {
     hero = `<section class="hero hero-done">
       <div class="count-row">${img(STICK.coracao)}${img(STICK.feliz)}${img(STICK.laco)}</div>
-      <h1>Viagem concluída</h1>
+      <h1>Viagem Concluída</h1>
       <p class="lede">Foram ${c.total} dias em Orlando, com ${esc(String(state.data.viagem.total_pessoas))} pessoas. O roteiro continua aqui.</p>
     </section>`
   } else if (c.phase.phase === 'durante' && onFocus) {
@@ -477,13 +479,13 @@ function renderHoje(state, c) {
       <p class="kicker">Hoje</p>
       <h1>Dia ${c.diaNum} de ${c.total}</h1>
       <p class="lede">${esc(cap(formatLong(day.data, { year: false })))}</p>
-      <p class="day-name">${esc(day.titulo)}</p>
+      <p class="day-name">${esc(titleCasePt(day.titulo))}</p>
       ${banner.html}
     </section>`
   } else {
     hero = `<section class="hero hero-day">
       <p class="kicker">${esc(phaseLine)}</p>
-      <h1>${esc(day.titulo)}</h1>
+      <h1>${esc(titleCasePt(day.titulo))}</h1>
       <p class="lede">${esc(cap(formatLong(day.data, { year: false })))}</p>
       ${day.data === c.todayISO ? banner.html : ''}
     </section>`
@@ -495,10 +497,10 @@ function renderHoje(state, c) {
 
   const upcoming =
     c.phase.phase === 'antes' && onFocus
-      ? `<section class="card"><h2>Enquanto a Kombi não sai</h2>${renderChecks(reminderModels(state.data, c.todayISO, state.done).filter((item) => !item.done).slice(0, 4), 'data-done')}<button type="button" class="text-btn" data-nav="lembretes">Ver todos os lembretes</button></section>${renderInstall(state, false)}<h2 class="day-name">Primeiro dia · ${esc(day.titulo)}</h2>`
+      ? `<section class="card"><h2>Enquanto a Kombi Não Sai</h2>${renderChecks(reminderModels(state.data, c.todayISO, state.done).filter((item) => !item.done).slice(0, 4), 'data-done')}<button type="button" class="text-btn" data-nav="lembretes">Ver Todos os Lembretes</button></section>${renderInstall(state, false)}<h2 class="day-name">Primeiro Dia · ${esc(titleCasePt(day.titulo))}</h2>`
       : ''
 
-  const revisit = c.phase.phase === 'depois' && onFocus ? `<h2 class="day-name">Último dia · ${esc(day.titulo)}</h2>` : ''
+  const revisit = c.phase.phase === 'depois' && onFocus ? `<h2 class="day-name">Último Dia · ${esc(titleCasePt(day.titulo))}</h2>` : ''
 
   return `${hero}${slim}${upcoming}${revisit}${renderSchedule(day, state, c)}`
 }
@@ -536,12 +538,12 @@ function renderPlaces(state, c) {
         const prefix = date === c.todayISO ? '' : `${shortDate(date)} · `
         hours = `<p class="hours ${hoursClass(st.kind)}">${esc(prefix + st.text)}</p>`
         if (horas.obs) obs = `<p class="fine">${esc(horas.obs)}</p>`
-        if (horas.fonte) fonte = `<details class="fonte"><summary>Fonte do horário</summary><p class="fine">${esc(horas.fonte)}</p></details>`
+        if (horas.fonte) fonte = `<details class="fonte"><summary>Fonte do Horário</summary><p class="fine">${esc(horas.fonte)}</p></details>`
       }
       const house = routesFromHouse(state.privado, place)
       return `<article class="card ${catClass(place.categoria)}" id="place-${esc(place.id)}">
         <p class="kicker">${esc(CAT[place.categoria] || place.categoria)} ${esc(place.emoji || '')}</p>
-        <h2>${esc(place.nome)}</h2>
+        <h2>${esc(titleCasePt(place.nome))}</h2>
         <p class="fine">${esc(distanceLine(place.da_casa))}</p>
         ${place.endereco ? `<p>${esc(place.endereco)}</p>` : ''}
         ${hours}
@@ -549,8 +551,8 @@ function renderPlaces(state, c) {
         ${extra?.quando ? `<p><strong>Quando:</strong> ${esc(extra.quando)}</p>` : ''}
         ${extra?.preco ? `<p><strong>Preço:</strong> ${esc(extra.preco)}</p>` : ''}
         ${place.obs ? `<p class="fine">${esc(place.obs)}</p>` : ''}
-        ${mapButtons(place.rotas, house ? 'Da onde você está' : '')}
-        ${house ? mapButtons(house, 'Saindo da casa') : ''}
+        ${mapButtons(place.rotas, house ? 'Da Onde Você Está' : '')}
+        ${house ? mapButtons(house, 'Saindo da Casa') : ''}
         ${safeUrl(place.site) ? `<p><a href="${esc(safeUrl(place.site))}" target="_blank" rel="noopener noreferrer">Site</a></p>` : ''}
         ${fonte}
       </article>`
@@ -566,10 +568,10 @@ function renderPlaces(state, c) {
 function renderInstall(state, force) {
   if (state.standalone) return ''
   if (!force && state.installHidden) return ''
-  const button = state.installEvent ? '<button type="button" class="btn-red" data-install>Instalar o app</button>' : ''
-  const dismiss = force ? '' : '<button type="button" class="btn-ghost" data-dismiss-install>Agora não</button>'
+  const button = state.installEvent ? '<button type="button" class="btn-red" data-install>Instalar o App</button>' : ''
+  const dismiss = force ? '' : '<button type="button" class="btn-ghost" data-dismiss-install>Agora Não</button>'
   return `<section class="card install">
-    <h2>Instalar o Kombi</h2>
+    <h2>Como Instalar</h2>
     <p>Funciona offline depois de abrir uma vez com internet.</p>
     ${button}
     <p><strong>iPhone:</strong> toque em Compartilhar e depois em Adicionar à Tela de Início.</p>
@@ -582,8 +584,8 @@ function renderLembretes(state, c) {
   const tab = state.lemTab || 'lembretes'
   const tabs = [
     ['lembretes', 'Lembretes'],
-    ['mala', 'Mala'],
-    ['compras', 'Compras'],
+    ['mala', 'Mala de Frio'],
+    ['compras', 'Dicas de Compras'],
     ['uteis', 'Úteis'],
   ]
     .map(([id, label]) => `<button type="button" data-lem="${id}" role="tab" aria-selected="${tab === id ? 'true' : 'false'}">${label}</button>`)
@@ -600,7 +602,7 @@ function renderReminderTab(state, c) {
   const items = reminderModels(state.data, c.todayISO, state.done)
   const done = items.filter((item) => item.done).length
   return `<p>${done} de ${items.length} marcados neste celular.</p>
-    <button type="button" class="btn-red" data-ics="lembretes">Adicionar ao calendário</button>
+    <button type="button" class="btn-red" data-ics="lembretes">Adicionar ao Calendário</button>
     <p class="fine">O arquivo .ics leva só os lembretes com data. Os de “quanto antes” ficam de fora.</p>
     ${renderChecks(items, 'data-done')}`
 }
@@ -615,28 +617,29 @@ function renderMala(state) {
   const rules = (mala.regra_roupa_por_temperatura || [])
     .map((rule) => `<li><strong>${esc(rule.condicao)}</strong> — ${esc(rule.sugestao)}</li>`)
     .join('')
-  return `<p>${esc(mala.texto || '')}</p>
+  return `<h2>Mala de Frio</h2>
+    <p>${esc(mala.texto || '')}</p>
     <p>${done} de ${items.length} na mala, neste celular.</p>
     ${renderChecks(items, 'data-mala')}
-    ${rules ? `<section class="card"><h2>Roupa pela temperatura</h2><ul class="rules">${rules}</ul></section>` : ''}`
+    ${rules ? `<section class="card"><h2>Roupa pela Temperatura</h2><ul class="rules">${rules}</ul></section>` : ''}`
 }
 
 function renderCompras(state) {
   const compras = state.data.compras || {}
   const geral = (compras.geral || [])
-    .map((item) => `<section class="card"><h2>${esc(item.emoji || '')} ${esc(item.titulo)}</h2><p>${esc(item.texto)}</p></section>`)
+    .map((item) => `<section class="card"><h2>${esc(item.emoji || '')} ${esc(titleCasePt(item.titulo))}</h2><p>${esc(item.texto)}</p></section>`)
     .join('')
   const lojas = (compras.lojas || [])
     .map((loja) => {
       const dicas = (loja.dicas || []).map((tip) => `<li>${esc(tip)}</li>`).join('')
       const jump = loja.lugar
-        ? `<button type="button" class="text-btn" data-focus-place="${esc(loja.lugar)}">Ver nos lugares</button>`
+        ? `<button type="button" class="text-btn" data-focus-place="${esc(loja.lugar)}">Ver nos Lugares</button>`
         : ''
-      return `<section class="card"><h2>${esc(loja.emoji || '')} ${esc(loja.nome)}</h2><ul>${dicas}</ul>${jump}</section>`
+      return `<section class="card"><h2>${esc(loja.emoji || '')} ${esc(titleCasePt(loja.nome))}</h2><ul>${dicas}</ul>${jump}</section>`
     })
     .join('')
-  const look = compras.roupa_do_dia ? `<section class="card callout"><h2>Roupa do dia</h2><p>${esc(compras.roupa_do_dia)}</p></section>` : ''
-  return `${geral}${look}${lojas}`
+  const look = compras.roupa_do_dia ? `<section class="card callout"><h2>Roupa do Dia</h2><p>${esc(compras.roupa_do_dia)}</p></section>` : ''
+  return `<h2>Dicas de Compras</h2>${geral}${look}${lojas}`
 }
 
 function renderFlight(flight) {
@@ -671,7 +674,7 @@ function renderUteis(state, c) {
       <p>Agora: ${esc(clockText(c))}.</p>
     </section>
     <section class="card">
-      <h2>Voos de ida</h2>
+      <h2>Voos de Ida</h2>
       <p class="fine">${esc(voos.observacao || '')}</p>
       <ul class="flights">${(voos.ida || []).map(renderFlight).join('')}</ul>
       <h2>Volta</h2>
@@ -680,7 +683,7 @@ function renderUteis(state, c) {
       ${voos.bagagem ? `<p>${esc(voos.bagagem)}</p>` : ''}
     </section>
     <section class="card">
-      <h2>${esc(casa.nome || 'A casa')}</h2>
+      <h2>${esc(titleCasePt(casa.nome || 'A Casa'))}</h2>
       <p>O endereço fica no modo família.</p>
       <p><strong>Check-in:</strong> ${esc(casa.check_in || '')}</p>
       <p><strong>Check-out:</strong> ${esc(casa.check_out || '')}</p>
@@ -688,9 +691,9 @@ function renderUteis(state, c) {
       ${casa.estacionamento ? `<p><strong>Estacionamento:</strong> ${esc(casa.estacionamento)}</p>` : ''}
       ${destaques ? `<ul>${destaques}</ul>` : ''}
     </section>
-    <section class="card"><h2>Telefones úteis</h2><ul>${contatos}</ul></section>
+    <section class="card"><h2>Telefones Úteis</h2><ul>${contatos}</ul></section>
     ${renderInstall(state, true)}
-    <button type="button" class="btn-ghost" data-xl>${state.xl ? 'Letras normais' : 'Letras maiores'}</button>
+    <button type="button" class="btn-ghost" data-xl>${state.xl ? 'Letras Normais' : 'Letras Maiores'}</button>
     ${fontes ? `<details class="card fonte"><summary>De onde vêm os dados</summary><ul>${fontes}</ul></details>` : ''}
     <p class="fine">Dados atualizados em ${esc(updatedBr)}. ${esc(state.data.viagem?.nota_privacidade || '')}</p>`
 }
@@ -732,14 +735,14 @@ function renderPeople(state, c) {
           </button>`
         })
         .join('')
-      return `<h2 class="group-label"><span class="dot" style="background:${DOTS[gi % DOTS.length]}"></span>${esc(group.nome)}</h2>${people}`
+      return `<h2 class="group-label"><span class="dot" style="background:${DOTS[gi % DOTS.length]}"></span>${esc(titleCasePt(group.nome))}</h2>${people}`
     })
     .join('')
   const hello = c.person
     ? `<p class="you-line">Este celular está como <strong>${esc(c.person.apelido)}</strong>. No roteiro, o que for dessa pessoa ganha uma faixa amarela.</p>
-       <button type="button" class="btn-ghost" data-person="">Não marcar ninguém</button>`
+       <button type="button" class="btn-ghost" data-person="">Não Marcar Ninguém</button>`
     : '<p>Toque no seu nome. O roteiro passa a mostrar o que é seu.</p>'
-  return `<div class="title-row">${img(STICK.coracao)}<h1>A turma</h1></div>
+  return `<div class="title-row">${img(STICK.coracao)}<h1>A Turma</h1></div>
     <p>${esc(String(state.data.participantes.length))} pessoas. Quem é você?</p>
     ${hello}
     ${blocks}`
@@ -747,10 +750,10 @@ function renderPeople(state, c) {
 
 function renderCasa(state) {
   if (state.unlocking && !state.privado) {
-    return `<div class="title-row">${img(STICK.luva)}<h1>Modo família</h1></div><p class="opening" role="status">Abrindo o cofre…</p>`
+    return `<div class="title-row">${img(STICK.luva)}<h1>Modo Família</h1></div><p class="opening" role="status">Abrindo o Cofre…</p>`
   }
   if (!state.privado) {
-    return `<div class="title-row">${img(STICK.luva)}<h1>Modo família</h1></div>
+    return `<div class="title-row">${img(STICK.luva)}<h1>Modo Família</h1></div>
       <p>O endereço da casa, os telefones e os lembretes particulares ficam trancados neste arquivo cifrado. Digite o código da família.</p>
       <form id="unlock-form" method="post" action="#" onsubmit="event.preventDefault()">
         <label class="field" for="codigo">Código da família
@@ -759,7 +762,7 @@ function renderCasa(state) {
             <button type="button" class="show-code" data-show-code>Mostrar</button>
           </span>
         </label>
-        <label class="checkline"><input type="checkbox" name="lembrar" /> Lembrar neste celular</label>
+        <label class="checkline"><input type="checkbox" name="lembrar" /> Lembrar Neste Celular</label>
         <button type="button" class="btn-red" data-unlock ${state.unlocking ? 'disabled' : ''}>Entrar</button>
         <p class="error" role="alert">${esc(state.unlockError || '')}</p>
         <p class="fine">O código não vai para nenhum servidor. O site é só um arquivo. Se você pedir para lembrar, ele fica guardado neste aparelho.</p>
@@ -796,23 +799,23 @@ function renderCasa(state) {
       emoji: '🔒',
     }
   })
-  return `<div class="title-row">${img(STICK.luva)}<h1>Modo família</h1></div>
-    <button type="button" class="btn-ghost" data-lock>Sair e esquecer o código</button>
+  return `<div class="title-row">${img(STICK.luva)}<h1>Modo Família</h1></div>
+    <button type="button" class="btn-ghost" data-lock>Sair e Esquecer o Código</button>
     <section class="card">
-      <h2>${esc(casa.nome || 'A casa')}</h2>
+      <h2>${esc(titleCasePt(casa.nome || 'A Casa'))}</h2>
       <p class="addr">${esc(casa.endereco || '')}</p>
-      <button type="button" class="btn-red" data-copy>Copiar endereço</button>
+      <button type="button" class="btn-red" data-copy>Copiar Endereço</button>
       ${copied}
       ${casa.anfitriao ? `<p><strong>Anfitrião:</strong> ${esc(casa.anfitriao)}</p>` : ''}
       ${obs ? `<ul>${obs}</ul>` : ''}
     </section>
     <section class="card">
-      <h2>Voltar pra casa</h2>
+      <h2>Voltar pra Casa</h2>
       ${mapButtons(casa.rotas_ate_casa, '')}
     </section>
     <section class="card">
-      <h2>Saindo da casa</h2>
-      <label class="field" for="destino-casa">Para onde?
+      <h2>Saindo da Casa</h2>
+      <label class="field" for="destino-casa">Para Onde?
         <select id="destino-casa" name="destino-casa">${options}</select>
       </label>
       ${place ? mapButtons(routesFromHouse(state.privado, place), '') : ''}
@@ -820,8 +823,8 @@ function renderCasa(state) {
     </section>
     <section class="card"><h2>Contatos</h2><ul>${contatos}</ul></section>
     <section class="card">
-      <h2>Lembretes particulares</h2>
-      <button type="button" class="btn-ghost" data-ics="priv">Adicionar ao calendário</button>
+      <h2>Lembretes Particulares</h2>
+      <button type="button" class="btn-ghost" data-ics="priv">Adicionar ao Calendário</button>
       ${renderChecks(privItems, 'data-pdone')}
     </section>`
 }
@@ -850,9 +853,9 @@ export function renderFatal(message) {
   return `<div class="app-shell">
     <main class="content"><div class="sheet">
       <div class="card">
-        <h1>Não achei o roteiro</h1>
+        <h1>Não Achei o Roteiro</h1>
         <p>${esc(message)}</p>
-        <button type="button" class="btn-red" data-reload>Tentar de novo</button>
+        <button type="button" class="btn-red" data-reload>Tentar de Novo</button>
       </div>
     </div></main>
   </div>`

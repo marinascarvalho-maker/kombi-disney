@@ -23,6 +23,46 @@ export function cap(value) {
   return s.charAt(0).toLocaleUpperCase('pt-BR') + s.slice(1)
 }
 
+const SMALL_WORDS = new Set([
+  'de', 'da', 'do', 'das', 'dos', 'e', 'em', 'no', 'na', 'nos', 'nas',
+  'com', 'a', 'o', 'os', 'as', 'ao', 'aos', 'à', 'às', 'pra', 'para', 'por',
+  'um', 'uma', 'num', 'numa', 'pelo', 'pela', 'pelos', 'pelas', 'ou',
+  'of', 'the', 'and',
+])
+
+/** Title Case em português: cada palavra começa maiúscula, conectivos curtos ficam minúsculos. */
+export function titleCasePt(value) {
+  let index = 0
+  return String(value ?? '').replace(/[\p{L}\p{N}]+(?:['’][\p{L}\p{N}]+)*/gu, (word) => {
+    const first = index === 0
+    index += 1
+    const lower = word.toLocaleLowerCase('pt-BR')
+    if (!first && SMALL_WORDS.has(lower)) return lower
+    if (/^[A-Z0-9]{2,}$/.test(word) && (word.length <= 6 || /\d/.test(word))) return word
+    return lower.charAt(0).toLocaleUpperCase('pt-BR') + lower.slice(1)
+  })
+}
+
+const STATUS_LABEL = {
+  CONFIRMADO: 'Confirmado',
+  'A COMPRAR': 'A Comprar',
+  'A RESERVAR': 'A Reservar',
+  SUGESTÃO: 'Sugestão',
+  PENDENTE: 'Pendente',
+}
+
+export function statusLabel(status) {
+  if (STATUS_LABEL[status]) return STATUS_LABEL[status]
+  return titleCasePt(status || '')
+}
+
+export function ingressoLabel(text) {
+  const value = String(text || '').trim().toLocaleLowerCase('pt-BR')
+  if (value === 'já tem ingresso') return 'Ingresso Comprado'
+  if (value === 'já tem passagem') return 'Passagem Comprada'
+  return titleCasePt(text)
+}
+
 export function safeUrl(value) {
   try {
     const url = new URL(String(value))

@@ -13,7 +13,7 @@
    "branco": "#FFFFFF",
    "azul_kombi": "#2F8FE0"
   },
-  "logo": "logo/logo-kombi-disney-v1-sticker.png",
+  "logo": "logo/logo-kombi-disney-v1-transparente.png",
   "padrao_fundo": "padrao-pijama.svg",
   "icones": "icons/icons.json"
  },
@@ -219,7 +219,7 @@
    "titulo": "Chegada",
    "tipo": "viagem",
    "look_do_dia": {
-    "texto": "Todos de preto",
+    "texto": "Todos de Preto",
     "emoji": "🖤"
    },
    "itens": [
@@ -330,7 +330,7 @@
   {
    "data": "2026-12-27",
    "dia_semana": "dom",
-   "titulo": "Supermercado, churrasco + ICE!",
+   "titulo": "Supermercado, Churrasco + ICE!",
    "tipo": "casa",
    "look_do_dia": {
     "texto": "Livre",
@@ -430,7 +430,7 @@
    "titulo": "Magic Kingdom",
    "tipo": "parque",
    "look_do_dia": {
-    "texto": "Todos de mostarda (ou tema Mickey, a fechar)",
+    "texto": "Todos de Mostarda (ou Tema Mickey, a Fechar)",
     "emoji": "🟡"
    },
    "itens": [
@@ -531,7 +531,7 @@
   {
    "data": "2026-12-29",
    "dia_semana": "ter",
-   "titulo": "Descanso + shopping",
+   "titulo": "Descanso + Shopping",
    "tipo": "compras",
    "look_do_dia": {
     "texto": "Livre",
@@ -723,7 +723,7 @@
   {
    "data": "2026-12-31",
    "dia_semana": "qui",
-   "titulo": "Compras + lanternas e Réveillon",
+   "titulo": "Compras + Lanternas e Réveillon",
    "tipo": "evento",
    "look_do_dia": {
     "texto": "Livre",
@@ -925,7 +925,7 @@
    "titulo": "Islands of Adventure",
    "tipo": "parque",
    "look_do_dia": {
-    "texto": "Todo mundo de verde (Grinch)",
+    "texto": "Todo Mundo de Verde (Grinch)",
     "emoji": "💚"
    },
    "itens": [
@@ -982,7 +982,7 @@
    "titulo": "Universal Studios",
    "tipo": "parque",
    "look_do_dia": {
-    "texto": "Todo mundo de amarelo (Minions)",
+    "texto": "Todo Mundo de Amarelo (Minions)",
     "emoji": "💛"
    },
    "itens": [
@@ -1300,7 +1300,7 @@
   {
    "data": "2027-01-06",
    "dia_semana": "qua",
-   "titulo": "Compras + jantar de despedida",
+   "titulo": "Compras + Jantar de Despedida",
    "tipo": "compras",
    "look_do_dia": {
     "texto": "Livre",
@@ -1396,10 +1396,10 @@
   {
    "data": "2027-01-07",
    "dia_semana": "qui",
-   "titulo": "Volta pra casa",
+   "titulo": "Volta pra Casa",
    "tipo": "viagem",
    "look_do_dia": {
-    "texto": "Todos de preto",
+    "texto": "Todos de Preto",
     "emoji": "🖤"
    },
    "itens": [
@@ -2608,7 +2608,7 @@
  "compras": {
   "geral": [
    {
-    "titulo": "Imposto (sales tax)",
+    "titulo": "Imposto (Sales Tax)",
     "emoji": "🧾",
     "texto": "O preço da etiqueta não tem imposto: soma ~6,5% a 7,5% no caixa, conforme o condado (Orange, onde ficam Disney e Universal: 6,5%). Não há devolução de imposto pra turista."
    },
@@ -2618,7 +2618,7 @@
     "texto": "Restaurante com garçom: 18–20%. Pra grupos (6+), muitos já incluem 18% na conta (Disney inclui) — confira o recibo pra não pagar duas vezes. Balcão/fast food: opcional. Uber: 10–15%. Manobrista: US$ 3–5."
    },
    {
-    "titulo": "Apple sem fila",
+    "titulo": "Apple Sem Fila",
     "emoji": "🍎",
     "texto": "A fila das lojas Apple é gigante. Peça no apple.com/us com entrega no endereço da casa (frete padrão grátis; não entrega em caixa postal) ou retirada na loja: vá só quando chegar o aviso com QR code, levando documento com foto."
    },

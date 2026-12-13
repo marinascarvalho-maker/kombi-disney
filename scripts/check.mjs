@@ -5,7 +5,7 @@ import { decryptJson } from '../src/lib/crypto.js'
 import { currentItemIndex, nextItemIndex, openState } from '../src/lib/hours.js'
 import { buildIcs } from '../src/lib/ics.js'
 import { attendance, findIconFile } from '../src/lib/people.js'
-import { fillRoute } from '../src/lib/text.js'
+import { fillRoute, ingressoLabel, statusLabel, titleCasePt } from '../src/lib/text.js'
 import { countdownLabel, fortalezaNow, orlandoNow, orlandoWallToDate, tripPhase } from '../src/lib/time.js'
 
 const viagem = JSON.parse(readFileSync('public/viagem.json', 'utf8'))
@@ -97,6 +97,23 @@ const ics = buildIcs([{ date: '2026-12-28', time: '10:00', summary: 'Teste da Ko
 assert.match(ics, /DTSTART:20261228T150000Z/)
 assert.match(ics, /SUMMARY:Teste da Kombi/)
 assert.equal(ics.includes('rotas_ate_casa'), false)
+
+assert.equal(titleCasePt('Modo família'), 'Modo Família')
+assert.equal(titleCasePt('Dicas de compras'), 'Dicas de Compras')
+assert.equal(titleCasePt('Mala de frio'), 'Mala de Frio')
+assert.equal(titleCasePt('Como instalar'), 'Como Instalar')
+assert.equal(titleCasePt('A turma'), 'A Turma')
+assert.equal(titleCasePt('Dia 3 de 13'), 'Dia 3 de 13')
+assert.equal(titleCasePt('Supermercado, churrasco + ICE!'), 'Supermercado, Churrasco + ICE!')
+assert.equal(titleCasePt('Compras + jantar de despedida'), 'Compras + Jantar de Despedida')
+assert.equal(titleCasePt('Volta pra casa'), 'Volta pra Casa')
+assert.equal(titleCasePt('Aniversário da Thaís'), 'Aniversário da Thaís')
+assert.equal(statusLabel('A RESERVAR'), 'A Reservar')
+assert.equal(statusLabel('CONFIRMADO'), 'Confirmado')
+assert.equal(ingressoLabel('já tem ingresso'), 'Ingresso Comprado')
+for (const day of viagem.dias) {
+  assert.equal(day.titulo, titleCasePt(day.titulo), day.data)
+}
 
 assert.equal(enc.alg, 'AES-GCM')
 assert.equal(enc.kdf, 'PBKDF2')
