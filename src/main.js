@@ -11,9 +11,13 @@ import { orlandoNow, orlandoWallToDate, tripPhase } from './lib/time.js'
 import { METEO_TTL, parseForecast, readMeteoCache, writeMeteoCache } from './lib/weather.js'
 import { clockLabel, pageTitle, renderApp, renderFatal } from './render.js'
 
-const VIEWS = ['hoje', 'lugares', 'lembretes', 'pessoas', 'casa']
+const VIEWS = ['hoje', 'lugares', 'chegar', 'lembretes', 'pessoas', 'casa']
 const state = {
   data: null,
+  chegar: null,
+  chegarFilter: 'todas',
+  chegarQuery: '',
+  chegarCopied: '',
   icons: {},
   view: 'hoje',
   lemTab: 'lembretes',
@@ -124,7 +128,11 @@ function render({ force = false } = {}) {
     return
   }
   state.deferred = false
-  const key = [state.view, state.dayIndex, state.lemTab, state.filter, state.personId, state.privado ? 1 : 0].join('|')
+  const search = document.getElementById('busca-chegar')
+  const searchFocused = document.activeElement?.id === 'busca-chegar'
+  const selStart = searchFocused ? search.selectionStart : null
+  const selEnd = searchFocused ? search.selectionEnd : null
+  const key = [state.view, state.dayIndex, state.lemTab, state.filter, state.chegarFilter, state.personId, state.privado ? 1 : 0].join('|')
   const scroller = document.querySelector('.content')
   const keep = key === renderKey && scroller
   const y = keep ? scroller.scrollTop : 0
@@ -132,6 +140,13 @@ function render({ force = false } = {}) {
   renderKey = key
   const next = document.querySelector('.content')
   if (keep && next) next.scrollTop = y
+  if (searchFocused) {
+    const nextSearch = document.getElementById('busca-chegar')
+    if (nextSearch) {
+      nextSearch.focus()
+      if (selStart != null) nextSearch.setSelectionRange(selStart, selEnd)
+    }
+  }
   if (!keep) {
     const chip = document.querySelector('.days [aria-pressed="true"]')
     const row = chip?.parentElement
@@ -236,12 +251,11 @@ function lock() {
   render({ force: true })
 }
 
-async function copyAddress() {
-  const text = state.privado?.casa?.endereco || ''
+async function copyText(text, onDone) {
   if (!text) return
   try {
     await navigator.clipboard.writeText(text)
-    state.copied = 'copiado'
+    onDone('copiado')
   } catch {
     const el = document.querySelector('.addr')
     if (el) {
@@ -251,9 +265,21 @@ async function copyAddress() {
       sel.removeAllRanges()
       sel.addRange(range)
     }
-    state.copied = 'selecionado'
+    onDone('selecionado')
   }
   render({ force: true })
+}
+
+async function copyAddress() {
+  await copyText(state.privado?.casa?.endereco || '', (result) => {
+    state.copied = result
+  })
+}
+
+async function copyChegar(text) {
+  await copyText(text, () => {
+    state.chegarCopied = text
+  })
 }
 
 function onClick(event) {
@@ -261,7 +287,7 @@ function onClick(event) {
     event.preventDefault()
     return
   }
-  const target = event.target.closest('[data-nav], [data-day], [data-delta], [data-filter], [data-person], [data-done], [data-mala], [data-pdone], [data-lem], [data-ics], [data-lock], [data-install], [data-dismiss-install], [data-reload], [data-xl], [data-copy], [data-focus-place], [data-show-code], [data-unlock]')
+  const target = event.target.closest('[data-nav], [data-day], [data-delta], [data-filter], [data-chegar-filter], [data-person], [data-done], [data-mala], [data-pdone], [data-lem], [data-ics], [data-lock], [data-install], [data-dismiss-install], [data-reload], [data-xl], [data-copy], [data-copy-endereco], [data-focus-place], [data-show-code], [data-unlock]')
   if (!target || !state.data) {
     if (target?.hasAttribute('data-reload')) location.reload()
     return
@@ -303,6 +329,12 @@ function onClick(event) {
     render({ force: true })
     return
   }
+  if (target.dataset.chegarFilter) {
+    state.chegarFilter = target.dataset.chegarFilter
+    state.view = 'chegar'
+    render({ force: true })
+    return
+  }
   if (target.hasAttribute('data-person')) {
     const id = target.dataset.person
     state.personId = id && state.data.participantes.some((p) => p.id === id) ? id : ''
@@ -341,6 +373,10 @@ function onClick(event) {
   }
   if (target.hasAttribute('data-copy')) {
     copyAddress()
+    return
+  }
+  if (target.hasAttribute('data-copy-endereco')) {
+    copyChegar(target.getAttribute('data-copy-endereco') || '')
     return
   }
   if (target.hasAttribute('data-xl')) {
@@ -487,6 +523,12 @@ function bind() {
   root.addEventListener('click', onClick)
   root.addEventListener('submit', onSubmit)
   root.addEventListener('change', onChange)
+  root.addEventListener('input', (event) => {
+    if (event.target?.id !== 'busca-chegar') return
+    state.chegarQuery = event.target.value
+    state.chegarCopied = ''
+    render({ force: true })
+  })
   root.addEventListener('touchstart', onTouchStart, { passive: true })
   root.addEventListener('touchend', onTouchEnd, { passive: true })
   root.addEventListener('focusout', () => {
@@ -536,14 +578,16 @@ async function boot() {
   bind()
   registerSw()
   try {
-    const [viagemRes, iconsRes] = await Promise.all([
+    const [viagemRes, iconsRes, chegarRes] = await Promise.all([
       fetch(asset('viagem.json')),
       fetch(asset('icons/icons.json')),
+      fetch(asset('como-chegar.json')),
     ])
     if (!viagemRes.ok) throw new Error('roteiro')
     state.data = await viagemRes.json()
     if (!state.data?.dias?.length || !state.data.viagem?.inicio) throw new Error('formato')
     state.icons = iconsRes.ok ? await iconsRes.json() : {}
+    state.chegar = chegarRes.ok ? await chegarRes.json() : null
     if (state.personId && !state.data.participantes.some((p) => p.id === state.personId)) state.personId = ''
     const params = new URLSearchParams(location.search)
     const agora = params.get('agora')

@@ -95,7 +95,7 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return
   const url = new URL(request.url)
   if (url.protocol !== 'http:' && url.protocol !== 'https:') return
-  if (url.hostname === 'api.open-meteo.com' || url.pathname.endsWith('viagem.json')) {
+  if (url.hostname === 'api.open-meteo.com' || url.pathname.endsWith('viagem.json') || url.pathname.endsWith('como-chegar.json')) {
     event.respondWith(networkFirst(request))
     return
   }

@@ -23,7 +23,7 @@
   "fim": "2027-01-07",
   "cidade_base": "Clermont, FL (Windsor Cay)",
   "total_pessoas": 15,
-  "nota_privacidade": "Endereço da casa, telefones da família e da agência e lembretes ligados a documentos ficam em privado.json (atrás do código da família)."
+  "nota_privacidade": "Telefones da família e da agência e lembretes ligados a documentos ficam no modo família. O endereço da casa e as rotas estão em Como Chegar."
  },
  "grupos": {
   "familia-marina": "Família da Marina",

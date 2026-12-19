@@ -9,6 +9,7 @@ import { fillRoute, ingressoLabel, statusLabel, titleCasePt } from '../src/lib/t
 import { countdownLabel, fortalezaNow, orlandoNow, orlandoWallToDate, tripPhase } from '../src/lib/time.js'
 
 const viagem = JSON.parse(readFileSync('public/viagem.json', 'utf8'))
+const chegar = JSON.parse(readFileSync('public/como-chegar.json', 'utf8'))
 const icons = JSON.parse(readFileSync('public/icons/icons.json', 'utf8'))
 const enc = JSON.parse(readFileSync('public/privado.enc.json', 'utf8'))
 const code = process.env.FAMILY_CODE || ''
@@ -121,6 +122,36 @@ assert.ok(enc.iterations >= 100000)
 assert.equal(enc.casa, undefined)
 assert.equal(JSON.stringify(viagem).includes('rotas_ate_casa'), false)
 assert.equal(JSON.stringify(viagem).includes('lembretes_privados'), false)
+
+assert.equal(chegar.titulo, 'Como Chegar')
+assert.equal(chegar.categorias.length, 6)
+assert.deepEqual(
+  chegar.categorias.map((cat) => cat.categoria),
+  [
+    'Nossa Casa e Aeroporto',
+    'Parques da Disney',
+    'Parques da Universal',
+    'Mercados e Conveniência Mais Perto',
+    'Lojas Mais Perto',
+    'Outros Locais da Viagem',
+  ],
+)
+const locaisChegar = chegar.categorias.flatMap((cat) => cat.locais)
+assert.equal(locaisChegar.length, 46)
+for (const local of locaisChegar) {
+  assert.equal(typeof local.nome, 'string')
+  assert.ok(local.nome.length > 1)
+  assert.equal(typeof local.subtitulo, 'string')
+  assert.equal(typeof local.endereco, 'string')
+  assert.ok(local.endereco.length > 8)
+  assert.equal(typeof local.distancia_km, 'number')
+  assert.equal(typeof local.distancia_mi, 'number')
+  assert.equal(typeof local.tempo_carro, 'string')
+  assert.match(local.google_maps_url, /^https:\/\/www\.google\.com\/maps\//)
+  assert.match(local.waze_url, /^https:\/\/waze\.com\/ul\?/)
+}
+assert.equal(chegar.origem.endereco.includes('16284 St Martin St'), true)
+assert.equal(JSON.stringify(chegar).includes('FAMILY_CODE'), false)
 
 if (code) {
   const abertoPrivado = await decryptJson(enc, code)

@@ -28,6 +28,7 @@ const FALLBACK = [
 const TABS = [
   ['hoje', 'Hoje', STICK.feliz],
   ['lugares', 'Lugares', STICK.estrela],
+  ['chegar', 'Como Chegar', 'icons/mickey/mickey-bone-oculos.png'],
   ['lembretes', 'Lembretes', STICK.laco],
   ['pessoas', 'Turma', STICK.coracao],
   ['casa', 'Casa', STICK.luva],
@@ -113,6 +114,7 @@ export function pageTitle(state) {
   if (!state.data) return 'Kombi Disney'
   const c = ctx(state)
   if (state.view === 'lugares') return 'Lugares · Kombi Disney'
+  if (state.view === 'chegar') return 'Como Chegar · Kombi Disney'
   if (state.view === 'lembretes') return 'Lembretes · Kombi Disney'
   if (state.view === 'pessoas') return 'A Turma · Kombi Disney'
   if (state.view === 'casa') return 'Modo Família · Kombi Disney'
@@ -829,8 +831,88 @@ function renderCasa(state) {
     </section>`
 }
 
+function fold(value) {
+  return String(value || '')
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .toLocaleLowerCase('pt-BR')
+}
+
+function formatDist(km, mi) {
+  const fmt = (n) => Number(n).toLocaleString('pt-BR', { maximumFractionDigits: 1, minimumFractionDigits: 0 })
+  return `${fmt(km)} km · ${fmt(mi)} mi`
+}
+
+function chegarMatches(local, query) {
+  if (!query) return true
+  const hay = fold(`${local.nome} ${local.subtitulo} ${local.endereco} ${local.observacao || ''}`)
+  return hay.includes(query)
+}
+
+function renderChegarCard(local, state) {
+  const google = safeUrl(local.google_maps_url)
+  const waze = safeUrl(local.waze_url)
+  const copied = state.chegarCopied === local.endereco
+  return `<article class="card cat-viagem">
+    <p class="kicker">${esc(local.subtitulo || '')}</p>
+    <h3>${esc(local.nome)}</h3>
+    <p class="addr">${esc(local.endereco)}</p>
+    <p class="chegar-meta"><strong>${esc(formatDist(local.distancia_km, local.distancia_mi))}</strong> · ${esc(local.tempo_carro)}</p>
+    ${local.observacao ? `<p class="fine">${esc(local.observacao)}</p>` : ''}
+    <div class="chegar-actions">
+      <button type="button" class="btn-red" data-copy-endereco="${esc(local.endereco)}">${copied ? 'Endereço Copiado' : 'Copiar Endereço'}</button>
+      <div class="map-row">
+        ${google ? `<a class="map-btn google" href="${esc(google)}" target="_blank" rel="noopener noreferrer" aria-label="Abrir no Google Maps">Google Maps</a>` : ''}
+        ${waze ? `<a class="map-btn waze" href="${esc(waze)}" target="_blank" rel="noopener noreferrer" aria-label="Abrir no Waze">Waze</a>` : ''}
+      </div>
+    </div>
+  </article>`
+}
+
+function renderChegar(state) {
+  const data = state.chegar
+  if (!data?.categorias?.length) {
+    return `<div class="title-row">${img('icons/mickey/mickey-bone-oculos.png')}<h1>Como Chegar</h1></div>
+      <p class="card">Não consegui abrir os endereços. Conecta na internet e tenta de novo.</p>`
+  }
+  const query = fold(state.chegarQuery).trim()
+  const filter = state.chegarFilter || 'todas'
+  const total = data.categorias.reduce((sum, cat) => sum + cat.locais.length, 0)
+  const chips = [
+    `<button type="button" class="filter" data-chegar-filter="todas" aria-pressed="${filter === 'todas' ? 'true' : 'false'}">Todas ${total}</button>`,
+    ...data.categorias.map((cat) => {
+      const id = cat.categoria
+      const on = filter === id
+      return `<button type="button" class="filter" data-chegar-filter="${esc(id)}" aria-pressed="${on ? 'true' : 'false'}">${esc(titleCasePt(cat.categoria))} ${cat.locais.length}</button>`
+    }),
+  ].join('')
+  const groups = data.categorias
+    .filter((cat) => filter === 'todas' || cat.categoria === filter)
+    .map((cat) => {
+      const locais = cat.locais.filter((local) => chegarMatches(local, query))
+      if (!locais.length) return ''
+      return `<h2 class="chegar-cat">${esc(titleCasePt(cat.categoria))}</h2>${locais.map((local) => renderChegarCard(local, state)).join('')}`
+    })
+    .join('')
+  const empty = groups ? groups : '<p class="card">Nenhum local encontrado.</p>'
+  return `<div class="title-row">${img('icons/mickey/mickey-bone-oculos.png')}<h1>Como Chegar</h1></div>
+    <section class="card callout chegar-base">
+      <h2>Partindo da Nossa Casa — Windsor Cay Resort, 16284 St Martin St, Clermont, FL 34714</h2>
+      <p>Os tempos são estimativas de carro sem trânsito.</p>
+      <p class="fine">${esc(data.nota_distancias || '')}</p>
+      <p class="fine">${esc(data.nota_links || '')}</p>
+      <p class="fine">${esc(data.viagem || '')} · Atualizado em ${esc(data.atualizado_em || '')}</p>
+    </section>
+    <label class="busca-chegar" for="busca-chegar">Buscar por Nome ou Endereço
+      <input id="busca-chegar" type="search" value="${esc(state.chegarQuery || '')}" placeholder="Nome ou endereço" autocomplete="off" />
+    </label>
+    <div class="filters" aria-label="Filtros de Categoria">${chips}</div>
+    ${empty}`
+}
+
 function renderView(state, c) {
   if (state.view === 'lugares') return renderPlaces(state, c)
+  if (state.view === 'chegar') return renderChegar(state)
   if (state.view === 'lembretes') return renderLembretes(state, c)
   if (state.view === 'pessoas') return renderPeople(state, c)
   if (state.view === 'casa') return renderCasa(state)

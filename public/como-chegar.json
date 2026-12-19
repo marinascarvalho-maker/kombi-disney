@@ -1,0 +1,549 @@
+{
+  "titulo": "Como Chegar",
+  "origem": {
+    "nome": "Nossa Casa (Windsor Cay Resort)",
+    "endereco": "16284 St Martin St, Clermont, FL 34714, USA"
+  },
+  "viagem": "Orlando 2026/2027 · 26/12/2026 a 07/01/2027",
+  "atualizado_em": "19/12/2026",
+  "nota_distancias": "Distâncias e tempos de carro calculados pela rota de carro mais rápida (OpenStreetMap/OSRM), sem considerar trânsito. Em horários de pico, feriados e fins de semana, conte mais tempo.",
+  "nota_links": "Os links do Google Maps abrem a rota de carro da casa até o local; os do Waze abrem a navegação até o ponto do local.",
+  "categorias": [
+    {
+      "categoria": "Nossa Casa e Aeroporto",
+      "locais": [
+        {
+          "nome": "Nossa Casa (Windsor Cay Resort)",
+          "subtitulo": "Base da Família em Clermont",
+          "endereco": "16284 St Martin St, Clermont, FL 34714, USA",
+          "distancia_km": 0,
+          "distancia_mi": 0,
+          "tempo_carro": "Ponto de Partida",
+          "observacao": "Airbnb da família, de 26/12/2026 a 07/01/2027. Check-in a partir das 16h no dia 26 e checkout até as 10h no dia 07. Todas as distâncias desta seção saem daqui.",
+          "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16284+St+Martin+St%2C+Clermont%2C+FL+34714",
+          "waze_url": "https://waze.com/ul?ll=28.3650215,-81.6852104&navigate=yes"
+        },
+        {
+          "nome": "Aeroporto Internacional de Orlando (MCO)",
+          "subtitulo": "Chegada em 26/12 e Volta em 07/01",
+          "endereco": "1 Jeff Fuqua Blvd, Orlando, FL 32827, USA",
+          "distancia_km": 48.7,
+          "distancia_mi": 30.2,
+          "tempo_carro": "~45 min",
+          "observacao": "Chegada: Azul AD8710 pousa às 20h do dia 26/12. Volta: Azul AD8709 sai às 22h do dia 07/01; chegar ao aeroporto por volta das 19h.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Orlando+International+Airport+%28MCO%29%2C+1+Jeff+Fuqua+Blvd%2C+Orlando%2C+FL+32827&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.424442199999998,-81.3104595&navigate=yes"
+        },
+        {
+          "nome": "Casa da Mara",
+          "subtitulo": "Casa da Irmã da Marina, em Minneola",
+          "endereco": "1660 Pyramid Hills Street, Minneola, FL 34715, USA",
+          "distancia_km": 31.0,
+          "distancia_mi": 19.2,
+          "tempo_carro": "~32 min",
+          "observacao": "Endereço como a Marina passou no WhatsApp em 26/11/2026. Nos mapas a rua aparece como \"Pyramid Hill Street\" (sem o \"s\"), e o número 1660 foi localizado nesse nome.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=1660+Pyramid+Hill+St%2C+Minneola%2C+FL+34715&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.6013097,-81.714361&navigate=yes"
+        }
+      ]
+    },
+    {
+      "categoria": "Parques da Disney",
+      "locais": [
+        {
+          "nome": "Magic Kingdom",
+          "subtitulo": "Estacionamento no TTC (dia 28/12)",
+          "endereco": "1180 Seven Seas Drive, Lake Buena Vista, FL 32830, USA",
+          "distancia_km": 24.6,
+          "distancia_mi": 15.3,
+          "tempo_carro": "~28 min",
+          "observacao": "Quem vai de carro estaciona no TTC e segue de monotrilho ou barco até o parque. Dia de parque confirmado: 28/12.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Magic+Kingdom+Park%2C+1180+Seven+Seas+Drive%2C+Lake+Buena+Vista%2C+FL+32830&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.4060892,-81.5804985&navigate=yes"
+        },
+        {
+          "nome": "EPCOT",
+          "subtitulo": "Dia de Parque (30/12)",
+          "endereco": "200 Epcot Center Drive, Lake Buena Vista, FL 32821, USA",
+          "distancia_km": 22.3,
+          "distancia_mi": 13.9,
+          "tempo_carro": "~28 min",
+          "observacao": "Dia de parque confirmado: 30/12. Último dia do Festival of the Holidays.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=EPCOT%2C+200+Epcot+Center+Drive%2C+Lake+Buena+Vista%2C+FL+32821&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.3764687,-81.5494034&navigate=yes"
+        },
+        {
+          "nome": "Disney's Hollywood Studios",
+          "subtitulo": "Jollywood Nights (05/01)",
+          "endereco": "351 South Studio Drive, Lake Buena Vista, FL 32830, USA",
+          "distancia_km": 20.4,
+          "distancia_mi": 12.7,
+          "tempo_carro": "~28 min",
+          "observacao": "Festa Jollywood Nights em 05/01, com entrada a partir das 17h30.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Disney%27s+Hollywood+Studios%2C+351+South+Studio+Drive%2C+Lake+Buena+Vista%2C+FL+32830&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.3580628,-81.5590975&navigate=yes"
+        },
+        {
+          "nome": "Disney's Animal Kingdom",
+          "subtitulo": "Opção em Aberto (01/01)",
+          "endereco": "2901 Osceola Parkway, Lake Buena Vista, FL 32830, USA",
+          "distancia_km": 15.3,
+          "distancia_mi": 9.5,
+          "tempo_carro": "~19 min",
+          "observacao": "Opção em aberto para 01/01 (ingresso à parte). Esse endereço também é usado pelo Animal Kingdom Lodge; no GPS, escolha o parque temático.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Disney%27s+Animal+Kingdom+Theme+Park&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.3574423,-81.5905788&navigate=yes"
+        },
+        {
+          "nome": "Disney Springs",
+          "subtitulo": "Compras, Restaurantes e Natal",
+          "endereco": "1486 Buena Vista Drive, Lake Buena Vista, FL 32830, USA",
+          "distancia_km": 24.6,
+          "distancia_mi": 15.3,
+          "tempo_carro": "~28 min",
+          "observacao": "Opções: Christmas Tree Stroll (até 03/01) e almoço de despedida em 07/01 (Maria & Enzo's ou Rainforest Cafe). Estacionamento nas garagens do Disney Springs.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Disney+Springs%2C+1486+Buena+Vista+Dr%2C+Lake+Buena+Vista%2C+FL+32830&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.3705684,-81.5193588&navigate=yes"
+        }
+      ]
+    },
+    {
+      "categoria": "Parques da Universal",
+      "locais": [
+        {
+          "nome": "Universal Studios Florida",
+          "subtitulo": "Dia de Parque (03/01)",
+          "endereco": "6000 Universal Blvd, Orlando, FL 32819, USA",
+          "distancia_km": 39.5,
+          "distancia_mi": 24.6,
+          "tempo_carro": "~40 min",
+          "observacao": "Dia de parque confirmado: 03/01. O estacionamento é nas garagens do Universal Orlando Resort, ao lado do CityWalk.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Universal+Studios+Florida%2C+6000+Universal+Blvd%2C+Orlando%2C+FL+32819&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.4749822,-81.4665043&navigate=yes"
+        },
+        {
+          "nome": "Universal Islands of Adventure",
+          "subtitulo": "Dia de Parque (02/01)",
+          "endereco": "6000 Universal Blvd, Orlando, FL 32819, USA",
+          "distancia_km": 36.2,
+          "distancia_mi": 22.5,
+          "tempo_carro": "~38 min",
+          "observacao": "Dia de parque confirmado: 02/01, com café da manhã com o Grinch. Mesmo estacionamento do Universal Studios Florida.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Islands+of+Adventure%2C+6000+Universal+Blvd%2C+Orlando%2C+FL+32819&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.4716879,-81.4701971&navigate=yes"
+        },
+        {
+          "nome": "Universal CityWalk",
+          "subtitulo": "Restaurantes e Lojas entre os Parques",
+          "endereco": "6000 Universal Blvd, Orlando, FL 32819, USA",
+          "distancia_km": 35.3,
+          "distancia_mi": 21.9,
+          "tempo_carro": "~34 min",
+          "observacao": "Fica entre o Universal Studios Florida e o Islands of Adventure, depois das catracas do estacionamento.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Universal+CityWalk%2C+6000+Universal+Blvd%2C+Orlando%2C+FL+32819&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.4729899,-81.4658868&navigate=yes"
+        },
+        {
+          "nome": "Universal Epic Universe",
+          "subtitulo": "Parque Mais Novo da Universal",
+          "endereco": "1001 Epic Blvd, Orlando, FL 32819, USA",
+          "distancia_km": 38.6,
+          "distancia_mi": 24.0,
+          "tempo_carro": "~38 min",
+          "observacao": "Não está no roteiro atual; incluído como referência. Tem estacionamento próprio, separado do complexo principal.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Universal%27s+Epic+Universe%2C+1001+Epic+Blvd%2C+Orlando%2C+FL+32819&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.4408276,-81.4479087&navigate=yes"
+        }
+      ]
+    },
+    {
+      "categoria": "Mercados e Conveniência Mais Perto",
+      "locais": [
+        {
+          "nome": "Costco Wholesale",
+          "subtitulo": "Costco Mais Perto da Casa",
+          "endereco": "4600 Collina Terrace, Clermont, FL 34711, USA",
+          "distancia_km": 28.6,
+          "distancia_mi": 17.8,
+          "tempo_carro": "~29 min",
+          "observacao": "Fica no norte de Clermont. Tem posto de gasolina e centro de pneus do próprio Costco.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Costco+Wholesale%2C+4600+Collina+Ter%2C+Clermont%2C+FL+34711&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.5486621,-81.6667853&navigate=yes"
+        },
+        {
+          "nome": "Walmart Supercenter",
+          "subtitulo": "Walmart Mais Perto da Casa",
+          "endereco": "550 Cagan Crossings Blvd, Clermont, FL 34714, USA",
+          "distancia_km": 2.5,
+          "distancia_mi": 1.6,
+          "tempo_carro": "~5 min",
+          "observacao": "No Google Maps aparece como 550 US-27. Está no roteiro para as compras de 27/12 e 31/12.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Walmart+Supercenter%2C+550+Cagan+Crossings+Blvd%2C+Clermont%2C+FL+34714&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.3549595,-81.6725048&navigate=yes"
+        },
+        {
+          "nome": "Target (Rolling Oaks)",
+          "subtitulo": "Target Mais Perto da Casa, por Tempo de Carro",
+          "endereco": "3200 Rolling Oaks Blvd, Kissimmee, FL 34747, USA",
+          "distancia_km": 10.0,
+          "distancia_mi": 6.2,
+          "tempo_carro": "~12 min",
+          "observacao": "É o Target citado no roteiro (27/12). Fica no mesmo centro comercial da TJ Maxx e da Ross.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Target%2C+3200+Rolling+Oaks+Blvd%2C+Kissimmee%2C+FL+34747&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.3436748,-81.6138884&navigate=yes"
+        },
+        {
+          "nome": "Target (Flamingo Crossings)",
+          "subtitulo": "Outra Opção de Target",
+          "endereco": "204 Ruby Red Pl, Winter Garden, FL 34787, USA",
+          "distancia_km": 12.8,
+          "distancia_mi": 8.0,
+          "tempo_carro": "~15 min",
+          "observacao": "Um pouco mais longe que o de Rolling Oaks. Fica ao lado da Five Below de Flamingo Crossings.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Target%2C+204+Ruby+Red+Pl%2C+Winter+Garden%2C+FL+34787&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.3801031,-81.6167485&navigate=yes"
+        },
+        {
+          "nome": "Publix (Golden Eagle Village)",
+          "subtitulo": "Publix Mais Perto da Casa",
+          "endereco": "2430 Arran Ct, Clermont, FL 34714, USA",
+          "distancia_km": 3.4,
+          "distancia_mi": 2.1,
+          "tempo_carro": "~5 min",
+          "observacao": "No Google Maps aparece como 2430 US-27. Está no roteiro para as compras de 27/12. Tem farmácia e padaria.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Publix+Super+Market+at+Golden+Eagle+Village%2C+Clermont%2C+FL+34714&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.3822097,-81.68662&navigate=yes"
+        },
+        {
+          "nome": "Publix (Summer Bay)",
+          "subtitulo": "Segunda Opção de Publix",
+          "endereco": "17445 Town Center Blvd, Clermont, FL 34714, USA",
+          "distancia_km": 4.7,
+          "distancia_mi": 2.9,
+          "tempo_carro": "~7 min",
+          "observacao": "No Google Maps aparece como 17445 US-192.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Publix+Super+Market+at+Summer+Bay%2C+17445+US-192%2C+Clermont%2C+FL+34714&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.3485315,-81.6657937&navigate=yes"
+        },
+        {
+          "nome": "7-Eleven (US-27)",
+          "subtitulo": "7-Eleven Mais Perto da Casa",
+          "endereco": "1635 US-27, Clermont, FL 34714, USA",
+          "distancia_km": 2.2,
+          "distancia_mi": 1.3,
+          "tempo_carro": "~4 min",
+          "observacao": "Loja de conveniência com posto de combustível, na US-27 logo ao norte da casa.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=7-Eleven%2C+1635+US-27%2C+Clermont%2C+FL+34714&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.3706841,-81.6844953&navigate=yes"
+        },
+        {
+          "nome": "7-Eleven (US-192)",
+          "subtitulo": "Segunda Opção de 7-Eleven",
+          "endereco": "17931 US-192, Clermont (Four Corners), FL 34714, USA",
+          "distancia_km": 5.2,
+          "distancia_mi": 3.2,
+          "tempo_carro": "~7 min",
+          "observacao": "Em Four Corners, na US-192.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=7-Eleven%2C+17931+US-192%2C+Clermont%2C+FL+34714&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.3477307,-81.6576755&navigate=yes"
+        }
+      ]
+    },
+    {
+      "categoria": "Lojas Mais Perto",
+      "locais": [
+        {
+          "nome": "T.J. Maxx (Rolling Oaks)",
+          "subtitulo": "TJ Maxx Mais Perto da Casa",
+          "endereco": "3219 Rolling Oaks Blvd, Kissimmee, FL 34747, USA",
+          "distancia_km": 9.9,
+          "distancia_mi": 6.2,
+          "tempo_carro": "~12 min",
+          "observacao": "No mesmo centro comercial do Target de Rolling Oaks e da Ross.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=T.J.+Maxx%2C+3219+Rolling+Oaks+Blvd%2C+Kissimmee%2C+FL+34747&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.343727,-81.610999&navigate=yes"
+        },
+        {
+          "nome": "Ross Dress for Less (Rolling Oaks)",
+          "subtitulo": "Ross Mais Perto da Casa",
+          "endereco": "3205 Rolling Oaks Blvd, Kissimmee, FL 34747, USA",
+          "distancia_km": 9.9,
+          "distancia_mi": 6.1,
+          "tempo_carro": "~12 min",
+          "observacao": "No mesmo centro comercial do Target de Rolling Oaks e da T.J. Maxx.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Ross+Dress+for+Less%2C+3205+Rolling+Oaks+Blvd%2C+Kissimmee%2C+FL+34747&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.3437679,-81.6115999&navigate=yes"
+        },
+        {
+          "nome": "Five Below (Flamingo Crossings)",
+          "subtitulo": "Loja de Variedades (31/12)",
+          "endereco": "102 Ruby Red Pl, Winter Garden, FL 34787, USA",
+          "distancia_km": 12.7,
+          "distancia_mi": 7.9,
+          "tempo_carro": "~15 min",
+          "observacao": "No roteiro de compras de 31/12.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Five+Below%2C+102+Ruby+Red+Pl%2C+Winter+Garden%2C+FL+34787&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.3800011,-81.6183214&navigate=yes"
+        }
+      ]
+    },
+    {
+      "categoria": "Outros Locais da Viagem",
+      "locais": [
+        {
+          "nome": "Gaylord Palms Resort (ICE!)",
+          "subtitulo": "ICE! em 27/12, às 16h",
+          "endereco": "6000 W Osceola Parkway, Kissimmee, FL 34746, USA",
+          "distancia_km": 20.1,
+          "distancia_mi": 12.5,
+          "tempo_carro": "~22 min",
+          "observacao": "Ingressos comprados (pedidos 837758 e 837760). O estacionamento é cobrado à parte; chegar 15 min antes.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Gaylord+Palms+Resort%2C+6000+W+Osceola+Pkwy%2C+Kissimmee%2C+FL+34746&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.343152,-81.5260135&navigate=yes"
+        },
+        {
+          "nome": "Little Everglades Ranch (The Lights Fest)",
+          "subtitulo": "Réveillon das Lanternas (31/12)",
+          "endereco": "17951 Hamilton Rd, Dade City, FL 33523, USA",
+          "distancia_km": 81.3,
+          "distancia_mi": 50.5,
+          "tempo_carro": "~1h17",
+          "observacao": "Portões às 16h. O roteiro sugere sair de casa entre 14h15 e 15h e contar 1h30 a 1h45 com trânsito.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Little+Everglades+Ranch%2C+17951+Hamilton+Rd%2C+Dade+City%2C+FL+33523&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.4198616,-82.1791258&navigate=yes"
+        },
+        {
+          "nome": "Cherry Lake Park",
+          "subtitulo": "Parquinho Indicado pela Marina (04/01)",
+          "endereco": "131 Wilson Lake Pkwy, Groveland, FL 34736, USA",
+          "distancia_km": 33.7,
+          "distancia_mi": 20.9,
+          "tempo_carro": "~35 min",
+          "observacao": "Parquinho da tirolesa para levar o Gutinho, o Matheus e a turminha no dia em que a Thaís vai embora (04/01). Parque municipal de Groveland, com parquinho grande, pavilhão e banheiros.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Cherry+Lake+Park%2C+131+Wilson+Lake+Pkwy%2C+Groveland%2C+FL+34736&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.6039884,-81.7944812&navigate=yes"
+        },
+        {
+          "nome": "The Florida Mall",
+          "subtitulo": "Shopping e Crayola Experience (29/12 e 05/01)",
+          "endereco": "8001 S Orange Blossom Trail, Orlando, FL 32809, USA",
+          "distancia_km": 39.0,
+          "distancia_mi": 24.3,
+          "tempo_carro": "~39 min",
+          "observacao": "Shopping principal do dia 29/12. Tem Crayola Experience, Dopamine Land, Kipling e Apple.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=The+Florida+Mall%2C+8001+S+Orange+Blossom+Trl%2C+Orlando%2C+FL+32809&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.445924,-81.395509&navigate=yes"
+        },
+        {
+          "nome": "The Mall at Millenia",
+          "subtitulo": "Shopping Alternativo (29/12)",
+          "endereco": "4200 Conroy Rd, Orlando, FL 32839, USA",
+          "distancia_km": 39.9,
+          "distancia_mi": 24.8,
+          "tempo_carro": "~38 min",
+          "observacao": "Tem o The Cheesecake Factory, sugestão de almoço do dia 29/12.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=The+Mall+at+Millenia%2C+4200+Conroy+Rd%2C+Orlando%2C+FL+32839&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.4859448,-81.4310557&navigate=yes"
+        },
+        {
+          "nome": "Orlando Vineland Premium Outlets",
+          "subtitulo": "Outlet Mais Perto (31/12)",
+          "endereco": "8200 Vineland Ave, Orlando, FL 32821, USA",
+          "distancia_km": 25.3,
+          "distancia_mi": 15.7,
+          "tempo_carro": "~27 min",
+          "observacao": "No roteiro de compras de 31/12. Também tem Kipling.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Orlando+Vineland+Premium+Outlets%2C+8200+Vineland+Ave%2C+Orlando%2C+FL+32821&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.3871744,-81.4923639&navigate=yes"
+        },
+        {
+          "nome": "Harry P. Leu Gardens (Dazzling Nights)",
+          "subtitulo": "Luzes de Natal (01/01)",
+          "endereco": "1920 N Forest Ave, Orlando, FL 32803, USA",
+          "distancia_km": 52.7,
+          "distancia_mi": 32.7,
+          "tempo_carro": "~49 min",
+          "observacao": "Dazzling Nights em 01/01, ingresso ainda a comprar, só online.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Harry+P+Leu+Gardens%2C+1920+N+Forest+Ave%2C+Orlando%2C+FL+32803&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.5677682,-81.3572455&navigate=yes"
+        },
+        {
+          "nome": "Disney's Riviera Resort (Topolino's Terrace)",
+          "subtitulo": "Café da Manhã de Aniversário da Thaís (04/01)",
+          "endereco": "1080 Esplanade Ave, Lake Buena Vista, FL 32830, USA",
+          "distancia_km": 21.1,
+          "distancia_mi": 13.1,
+          "tempo_carro": "~23 min",
+          "observacao": "Sugestão ainda a reservar. Estacionamento do hotel grátis para quem tem reserva de restaurante.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Disney%27s+Riviera+Resort%2C+1080+Esplanade+Ave%2C+Lake+Buena+Vista%2C+FL+32830&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.366048,-81.5420374&navigate=yes"
+        },
+        {
+          "nome": "Disney's Grand Floridian Resort & Spa",
+          "subtitulo": "Jantar de Despedida (06/01)",
+          "endereco": "4401 Floridian Way, Lake Buena Vista, FL 32830, USA",
+          "distancia_km": 24.8,
+          "distancia_mi": 15.4,
+          "tempo_carro": "~27 min",
+          "observacao": "Sugestão de jantar no Narcoossee's ou no 1900 Park Fare, vendo os fogos; depende de vaga.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Disney%27s+Grand+Floridian+Resort+%26+Spa%2C+4401+Floridian+Way%2C+Lake+Buena+Vista%2C+FL+32830&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.4108559,-81.5881411&navigate=yes"
+        },
+        {
+          "nome": "Texas de Brazil (International Drive)",
+          "subtitulo": "Opção de Almoço de Despedida (07/01)",
+          "endereco": "5259 International Drive, Orlando, FL 32819, USA",
+          "distancia_km": 36.9,
+          "distancia_mi": 22.9,
+          "tempo_carro": "~36 min",
+          "observacao": "Churrasco brasileiro, com espaço para grupos.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Texas+de+Brazil%2C+5259+International+Dr%2C+Orlando%2C+FL+32819&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.4676913,-81.4510882&navigate=yes"
+        },
+        {
+          "nome": "Horizon West Regional Park",
+          "subtitulo": "Parquinho (04/01)",
+          "endereco": "4715 Hamlin Groves Trail, Winter Garden, FL 34787, USA",
+          "distancia_km": 27.1,
+          "distancia_mi": 16.8,
+          "tempo_carro": "~26 min",
+          "observacao": "Sugestão de parquinho do roteiro para 04/01; tirolesa não confirmada.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Horizon+West+Regional+Park%2C+4715+Hamlin+Groves+Trl%2C+Winter+Garden%2C+FL+34787&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.481482,-81.619999&navigate=yes"
+        },
+        {
+          "nome": "Dr. P. Phillips Community Park",
+          "subtitulo": "Parquinho (04/01)",
+          "endereco": "8249 Buenavista Woods Blvd, Orlando, FL 32836, USA",
+          "distancia_km": 29.5,
+          "distancia_mi": 18.3,
+          "tempo_carro": "~33 min",
+          "observacao": "Sugestão de parquinho do roteiro para 04/01.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Dr.+P.+Phillips+Community+Park%2C+8249+Buenavista+Woods+Blvd%2C+Orlando%2C+FL+32836&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.4077778,-81.4897222&navigate=yes"
+        },
+        {
+          "nome": "Laureate Park Zipline Playground",
+          "subtitulo": "Parquinho com Tirolesa (04/01)",
+          "endereco": "Sperry St, Lake Nona, Orlando, FL 32827, USA",
+          "distancia_km": 48.6,
+          "distancia_mi": 30.2,
+          "tempo_carro": "~44 min",
+          "observacao": "Sugestão de parquinho com tirolesa do roteiro.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Laureate+Park+Zipline+Playground%2C+Sperry+St%2C+Orlando%2C+FL+32827&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.3746943,-81.2598828&navigate=yes"
+        },
+        {
+          "nome": "Cannery Park",
+          "subtitulo": "Parquinho com Tirolesa (04/01)",
+          "endereco": "901 Virginia Ave, St. Cloud, FL 34769, USA",
+          "distancia_km": 48.1,
+          "distancia_mi": 29.9,
+          "tempo_carro": "~52 min",
+          "observacao": "Sugestão de parquinho com tirolesa do roteiro.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Cannery+Park%2C+901+Virginia+Ave%2C+St+Cloud%2C+FL+34769&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.2492664,-81.2753424&navigate=yes"
+        },
+        {
+          "nome": "SeaWorld Orlando",
+          "subtitulo": "Opção em Aberto (01/01)",
+          "endereco": "7007 SeaWorld Dr, Orlando, FL 32821, USA",
+          "distancia_km": 30.1,
+          "distancia_mi": 18.7,
+          "tempo_carro": "~32 min",
+          "observacao": "Opção em aberto para 01/01 (ingresso à parte).",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=SeaWorld+Orlando%2C+7007+Sea+World+Dr%2C+Orlando%2C+FL+32821&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.4110418,-81.4612275&navigate=yes"
+        },
+        {
+          "nome": "Legoland Florida",
+          "subtitulo": "Opcional (06/01)",
+          "endereco": "1 Legoland Way, Winter Haven, FL 33884, USA",
+          "distancia_km": 52.8,
+          "distancia_mi": 32.8,
+          "tempo_carro": "~52 min",
+          "observacao": "Opcional. Fechado às quartas de janeiro, inclusive 06/01.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Legoland+Florida%2C+1+Legoland+Way%2C+Winter+Haven%2C+FL+33884&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=27.9898932,-81.6914153&navigate=yes"
+        },
+        {
+          "nome": "Busch Gardens Tampa Bay",
+          "subtitulo": "Opcional (06/01)",
+          "endereco": "10165 N McKinley Dr, Tampa, FL 33612, USA",
+          "distancia_km": 104.8,
+          "distancia_mi": 65.1,
+          "tempo_carro": "~1h23",
+          "observacao": "Opcional para 06/01.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Busch+Gardens+Tampa+Bay%2C+10165+McKinley+Dr%2C+Tampa%2C+FL+33612&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.037066,-82.4194607&navigate=yes"
+        },
+        {
+          "nome": "Grande Lakes Orlando",
+          "subtitulo": "Opção: Feirinha de Natal e Patinação",
+          "endereco": "4040 Central Florida Pkwy, Orlando, FL 32837, USA",
+          "distancia_km": 33.9,
+          "distancia_mi": 21.1,
+          "tempo_carro": "~35 min",
+          "observacao": "Opção de programação; feirinha até 02/01/2027.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Grande+Lakes+Orlando%2C+4040+Central+Florida+Pkwy%2C+Orlando%2C+FL+32837&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.4032071,-81.4284432&navigate=yes"
+        },
+        {
+          "nome": "Celebration Town Center",
+          "subtitulo": "Opção: Now Snowing",
+          "endereco": "Celebration Town Center, 610 Sycamore St, Kissimmee, FL 34747, USA",
+          "distancia_km": 20.4,
+          "distancia_mi": 12.7,
+          "tempo_carro": "~23 min",
+          "observacao": "Opção de programação; neve todas as noites até 31/12/2026.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Celebration+Town+Center%2C+Celebration%2C+FL+34747&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.3186111,-81.5393759&navigate=yes"
+        },
+        {
+          "nome": "Downtown Winter Garden",
+          "subtitulo": "Opção: Main Street Holiday Stroll",
+          "endereco": "Downtown Winter Garden, Winter Garden, FL 34787, USA",
+          "distancia_km": 37.5,
+          "distancia_mi": 23.3,
+          "tempo_carro": "~34 min",
+          "observacao": "Opção de programação; até 03/01/2027.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Downtown+Winter+Garden%2C+Winter+Garden%2C+FL+34787&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.5656732,-81.5857051&navigate=yes"
+        },
+        {
+          "nome": "Lake Eola Park",
+          "subtitulo": "Opção: Eola Wonderland",
+          "endereco": "512 E Washington St, Orlando, FL 32801, USA",
+          "distancia_km": 48.3,
+          "distancia_mi": 30.0,
+          "tempo_carro": "~44 min",
+          "observacao": "Opção de programação; até 06/01/2027.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Lake+Eola+Park%2C+512+E+Washington+St%2C+Orlando%2C+FL+32801&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.5427628,-81.3709292&navigate=yes"
+        },
+        {
+          "nome": "Lake Nona Town Center",
+          "subtitulo": "Opção: Lake Nona e Boxi Park",
+          "endereco": "Lake Nona Town Center, Orlando, FL 32827, USA",
+          "distancia_km": 47.5,
+          "distancia_mi": 29.5,
+          "tempo_carro": "~42 min",
+          "observacao": "Opção de programação para dias livres.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Lake+Nona+Town+Center%2C+Orlando%2C+FL+32827&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.372169,-81.2790682&navigate=yes"
+        },
+        {
+          "nome": "Kennedy Space Center Visitor Complex",
+          "subtitulo": "Opção: Holidays in Space",
+          "endereco": "Space Commerce Way, Merritt Island, FL 32953, USA",
+          "distancia_km": 116.3,
+          "distancia_mi": 72.3,
+          "tempo_carro": "~1h37",
+          "observacao": "Opção paga; show de drones de 20 a 30/12/2026.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Kennedy+Space+Center+Visitor+Complex%2C+Merritt+Island%2C+FL+32953&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.5218973,-80.6815406&navigate=yes"
+        }
+      ]
+    }
+  ]
+}

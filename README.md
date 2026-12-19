@@ -66,14 +66,15 @@ O site usa caminhos relativos, então funciona tanto na raiz quanto num subcamin
 
 No celular: no iPhone, Compartilhar → Adicionar à Tela de Início. No Android, menu do Chrome → Instalar app. As mesmas instruções estão na aba Úteis.
 
-O código da família não está neste repositório: ele só existe com quem for cifrar de novo, na variável `FAMILY_CODE`. A pasta publicada (`dist`) também não tem o endereço da casa, só o arquivo cifrado.
+O código da família não está neste repositório: ele só existe com quem for cifrar de novo, na variável `FAMILY_CODE`. Telefones e lembretes particulares continuam só no arquivo cifrado. O endereço da casa e as rotas públicas estão em `public/como-chegar.json`.
 
 ## Privacidade
 
 O link pode ser aberto por qualquer pessoa que o receber. Por isso:
 
 - a página pede aos buscadores para não indexar (`noindex` e `robots.txt`);
-- endereço da casa, rotas a partir da casa, telefones da família e lembretes particulares ficam só em `public/privado.enc.json`;
+- telefones da família e lembretes particulares ficam só em `public/privado.enc.json`;
+- o endereço da casa e as rotas da seção Como Chegar ficam em `public/como-chegar.json`;
 - não coloque passaporte, localizador, código da porta nem pagamento no `viagem.json`.
 
 As figurinhas em `public/icons/` são para o uso privado da família.
@@ -83,6 +84,7 @@ As figurinhas em `public/icons/` são para o uso privado da família.
 - **Hoje:** contagem até 26/12, “Dia X de 13” com o próximo horário em destaque, ou “Viagem concluída”. Dá para deslizar ou tocar nos dias.
 - **Dia:** look do dia, clima, sugestão de roupa, status do ingresso, horário (ou “a confirmar”, sem inventar), tempo e km da casa, botões do Google Maps, Waze e Apple Maps.
 - **Lugares:** parques, compras, restaurantes e passeios.
+- **Como Chegar:** endereços, distância e tempo de carro a partir da casa, com busca, filtro por categoria e botões para copiar o endereço ou abrir o Google Maps e o Waze.
 - **Lembretes:** prazos (marcar feito fica neste celular), mala de frio, dicas de compra e arquivo `.ics`.
 - **Turma:** as 15 pessoas e “Quem é você?”, para destacar o que é de cada uma.
 - **Casa:** modo família, depois do código.

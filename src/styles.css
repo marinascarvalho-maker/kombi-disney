@@ -475,11 +475,24 @@ details.fonte summary { min-height: 44px; display: flex; align-items: center; fo
 .flights li { padding: 8px 0; border-bottom: 2px solid var(--tint-rosa); }
 .rules { padding-left: 18px; }
 .callout { background: var(--tint-amarelo); }
+.chegar-base h2 { font-size: 1.05rem; }
+.chegar-cat { margin: 16px 0 8px; font-family: Fredoka, Nunito, sans-serif; }
+.chegar-meta { margin: 6px 0; }
+.chegar-actions { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+.busca-chegar { display: flex; flex-direction: column; gap: 6px; font-weight: 800; margin: 12px 0 4px; }
+.busca-chegar input {
+  min-height: 48px;
+  border: 0;
+  border-radius: 16px;
+  padding: 8px 12px;
+  background: #fff;
+  box-shadow: var(--shadow);
+}
 
 .tabbar {
   flex: none;
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(6, 1fr);
   background: #fffdf8;
   border-top: 0;
   box-shadow: 0 -6px 16px color-mix(in srgb, var(--ink) 6%, transparent);
@@ -495,10 +508,11 @@ details.fonte summary { min-height: 44px; display: flex; align-items: center; fo
   align-items: center;
   justify-content: center;
   gap: 2px;
-  font-size: 0.68rem;
+  font-size: 0.58rem;
   font-weight: 800;
-  padding: 4px 2px 6px;
+  padding: 4px 1px 6px;
 }
+.tabbar button span { line-height: 1.05; text-align: center; }
 .tabbar img { width: 26px; height: 26px; object-fit: contain; }
 .tabbar button[aria-current="page"] { color: var(--rosa); }
 .tabbar button[aria-current="page"] img { background: var(--amarelo); border-radius: 10px; }
@@ -517,7 +531,7 @@ details.fonte summary { min-height: 44px; display: flex; align-items: center; fo
 @media (max-width: 360px) {
   .logo { width: 76px; height: 76px; }
   .num { font-size: 5rem; }
-  .tabbar button { font-size: 0.62rem; }
+  .tabbar button { font-size: 0.52rem; }
 }
 @media (min-width: 520px) {
   body { padding: 12px 0; }
