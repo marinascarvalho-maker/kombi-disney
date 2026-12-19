@@ -529,7 +529,7 @@ function periodoBloco(periodo) {
 }
 
 function renderProgramacaoGeral(state) {
-  const days = state.data.dias.map((day) => {
+  const days = state.data.dias.map((day, index) => {
     const look = day.look_do_dia
     const groups = { Manhã: [], Tarde: [], Noite: [] }
     for (const item of day.itens || []) groups[periodoBloco(item.periodo)].push(item)
@@ -553,7 +553,8 @@ function renderProgramacaoGeral(state) {
       })
       .join('')
     const lookText = look ? `${look.emoji || ''} ${titleCasePt(look.texto || '')}`.trim() : 'Livre'
-    return `<article class="card prog-day">
+    const tone = (index + 1) % 2 === 1 ? 'prog-day-odd' : 'prog-day-even'
+    return `<article class="card prog-day ${tone}">
       <p class="kicker">${esc(cap(formatLong(day.data, { year: false })))}</p>
       <h2>${esc(titleCasePt(day.titulo))}</h2>
       <p class="look"><span>Look do Dia</span>${esc(lookText)}</p>

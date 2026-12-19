@@ -519,6 +519,8 @@ details.fonte summary { min-height: 44px; display: flex; align-items: center; fo
 }
 .prog-shortcut { margin: 0 0 12px; }
 .prog-shortcut .btn-red { width: 100%; }
+.prog-day-odd { background: #12141B; border-color: #2C3140; }
+.prog-day-even { background: #232736; border-color: #3C4358; }
 .prog-day h2 { margin-bottom: 8px; }
 .prog-day h3 {
   margin: 12px 0 4px;
