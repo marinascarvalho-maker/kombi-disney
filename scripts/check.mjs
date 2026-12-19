@@ -19,6 +19,24 @@ const fim = viagem.viagem.fim
 assert.equal(viagem.dias.length, 13)
 assert.equal(viagem.lembretes.some((item) => /visto/i.test(item.texto || '')), false)
 assert.equal(viagem.participantes.length, 15)
+const favoritos = Object.fromEntries(viagem.participantes.map((p) => [p.apelido, p.personagem_favorito]))
+assert.deepEqual(favoritos, {
+  Marina: 'Mickey',
+  Gama: 'Rei Leão',
+  Malu: 'Tinker Bell',
+  Mila: 'Sullivan (Monstros S.A.)',
+  Celina: 'Stitch',
+  Bia: 'Bela, Nemo ou Dory',
+  Jeff: 'Homem-Aranha',
+  Gustavo: 'Mickey',
+  Matheus: 'Homem-Aranha',
+  'Tio Gama': 'Pateta',
+  'Tia Valéria': 'Pequena Sereia (Ariel)',
+  Thaís: 'Bela',
+  Raul: 'Aurora',
+  Bebel: 'Moana',
+  Clarinha: 'Elsa',
+})
 assert.equal(viagem.lugares.length, 32)
 assert.equal(inicio, '2026-12-26')
 assert.equal(fim, '2027-01-07')

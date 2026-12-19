@@ -451,8 +451,12 @@ details.fonte summary { min-height: 44px; display: flex; align-items: center; fo
   min-height: 76px;
 }
 .person img { width: 64px; height: 64px; object-fit: contain; }
+.person .fav-icons { display: flex; align-items: center; justify-content: center; gap: 0; width: 64px; }
+.person .fav-icons img { width: 28px; height: 28px; }
+.person .fav-emoji { width: 64px; height: 64px; display: grid; place-items: center; font-size: 2rem; }
 .person strong { display: block; font-family: Fredoka, Nunito, sans-serif; font-size: 1.2rem; }
 .person small { display: block; color: color-mix(in srgb, var(--ink) 75%, white); font-weight: 700; }
+.person .fav-line { margin-top: 2px; color: var(--ink); }
 .person[aria-pressed="true"] { background: var(--tint-rosa); box-shadow: inset 6px 0 0 var(--rosa), var(--shadow); }
 
 .field { display: flex; flex-direction: column; gap: 6px; font-weight: 800; margin: 10px 0; }

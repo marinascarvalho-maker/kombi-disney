@@ -37,47 +37,47 @@
    "apelido": "Marina",
    "grupo": "familia-marina",
    "categoria": "adulto",
-   "personagem_favorito": "",
-   "icone_personagem": null
+   "personagem_favorito": "Mickey",
+   "icone_personagem": "mickey"
   },
   {
    "id": "gama",
    "apelido": "Gama",
    "grupo": "familia-marina",
    "categoria": "adulto",
-   "personagem_favorito": "",
-   "icone_personagem": null
+   "personagem_favorito": "Rei Leão",
+   "icone_personagem": "simba"
   },
   {
    "id": "malu",
    "apelido": "Malu",
    "grupo": "familia-marina",
    "categoria": "adulto (13 anos: paga como adulto)",
-   "personagem_favorito": "",
-   "icone_personagem": null
+   "personagem_favorito": "Tinker Bell",
+   "icone_personagem": "sininho"
   },
   {
    "id": "mila",
    "apelido": "Mila",
    "grupo": "familia-marina",
    "categoria": "criança (adulto na Disney a partir de 10 anos)",
-   "personagem_favorito": "",
-   "icone_personagem": null
+   "personagem_favorito": "Sullivan (Monstros S.A.)",
+   "icone_personagem": "sulley"
   },
   {
    "id": "celina",
    "apelido": "Celina",
    "grupo": "familia-marina",
    "categoria": "criança",
-   "personagem_favorito": "",
-   "icone_personagem": null
+   "personagem_favorito": "Stitch",
+   "icone_personagem": "stitch"
   },
   {
    "id": "bia",
    "apelido": "Bia",
    "grupo": "familia-bia",
    "categoria": "adulto",
-   "personagem_favorito": "",
+   "personagem_favorito": "Bela, Nemo ou Dory",
    "icone_personagem": null
   },
   {
@@ -85,7 +85,7 @@
    "apelido": "Jeff",
    "grupo": "familia-bia",
    "categoria": "adulto",
-   "personagem_favorito": "",
+   "personagem_favorito": "Homem-Aranha",
    "icone_personagem": null
   },
   {
@@ -93,15 +93,15 @@
    "apelido": "Gustavo",
    "grupo": "familia-bia",
    "categoria": "criança",
-   "personagem_favorito": "",
-   "icone_personagem": null
+   "personagem_favorito": "Mickey",
+   "icone_personagem": "mickey"
   },
   {
    "id": "matheus",
    "apelido": "Matheus",
    "grupo": "familia-bia",
    "categoria": "bebê (não paga ingresso)",
-   "personagem_favorito": "",
+   "personagem_favorito": "Homem-Aranha",
    "icone_personagem": null
   },
   {
@@ -109,48 +109,48 @@
    "apelido": "Tio Gama",
    "grupo": "avos",
    "categoria": "adulto",
-   "personagem_favorito": "",
-   "icone_personagem": null
+   "personagem_favorito": "Pateta",
+   "icone_personagem": "pateta"
   },
   {
    "id": "tia-valeria",
    "apelido": "Tia Valéria",
    "grupo": "avos",
    "categoria": "adulto",
-   "personagem_favorito": "",
-   "icone_personagem": null
+   "personagem_favorito": "Pequena Sereia (Ariel)",
+   "icone_personagem": "ariel"
   },
   {
    "id": "thais",
    "apelido": "Thaís",
    "grupo": "familia-thais",
    "categoria": "adulto",
-   "personagem_favorito": "",
-   "icone_personagem": null
+   "personagem_favorito": "Bela",
+   "icone_personagem": "bela"
   },
   {
    "id": "raul",
    "apelido": "Raul",
    "grupo": "familia-thais",
    "categoria": "adulto",
-   "personagem_favorito": "",
-   "icone_personagem": null
+   "personagem_favorito": "Aurora",
+   "icone_personagem": "aurora"
   },
   {
    "id": "bebel",
    "apelido": "Bebel",
    "grupo": "familia-thais",
    "categoria": "criança",
-   "personagem_favorito": "",
-   "icone_personagem": null
+   "personagem_favorito": "Moana",
+   "icone_personagem": "moana"
   },
   {
    "id": "clarinha",
    "apelido": "Clarinha",
    "grupo": "familia-thais",
    "categoria": "criança (até 3 anos: grátis na maioria dos lugares)",
-   "personagem_favorito": "",
-   "icone_personagem": null
+   "personagem_favorito": "Elsa",
+   "icone_personagem": "elsa"
   }
  ],
  "voos": {

@@ -758,6 +758,23 @@ function renderUteis(state, c) {
     <p class="fine">Dados atualizados em ${esc(updatedBr)}. ${esc(state.data.viagem?.nota_privacidade || '')}</p>`
 }
 
+const FAVORITE_EMOJI = {
+  'Homem-Aranha': '🕷️',
+}
+
+const FAVORITE_PARTS = {
+  'Bela, Nemo ou Dory': ['bela', 'nemo', 'dory'],
+}
+
+function favoriteIcons(person, icons) {
+  const parts = FAVORITE_PARTS[String(person.personagem_favorito || '').trim()]
+  if (parts) {
+    return parts.map((key) => safeIcon(icons?.[key]?.arquivo || '')).filter(Boolean)
+  }
+  const file = safeIcon(findIconFile(person, icons) || '')
+  return file ? [file] : []
+}
+
 function groupedPeople(data) {
   const known = new Set()
   const groups = Object.entries(data.grupos || {}).map(([id, nome]) => {
@@ -776,21 +793,25 @@ function renderPeople(state, c) {
     .map((group, gi) => {
       const people = group.people
         .map((person) => {
-          const icon = safeIcon(findIconFile(person, state.icons) || '')
+          const fav = String(person.personagem_favorito || '').trim()
+          const icons = favoriteIcons(person, state.icons)
+          const emoji = FAVORITE_EMOJI[fav] || ''
           const fallback = FALLBACK[n % FALLBACK.length]
           n += 1
-          const fav = String(person.personagem_favorito || '').trim()
-          let favLine = 'Personagem favorito: a escolher'
-          if (fav && icon) favLine = `Personagem favorito: ${fav}`
-          else if (fav) favLine = `Personagem favorito: ${fav} (sem figurinha na coleção)`
-          const src = icon || fallback
+          const src = icons[0] || ''
+          const favLine = fav ? `Personagem Favorito: ${fav}` : 'Personagem Favorito: A Escolher'
+          const mark = icons.length
+            ? `<span class="fav-icons">${icons.map((file) => img(file, fav)).join('')}</span>`
+            : emoji
+              ? `<span class="fav-emoji" aria-hidden="true">${emoji}</span>`
+              : img(src || fallback)
           const pressed = c.person?.id === person.id
           return `<button type="button" class="person" data-person="${esc(person.id)}" aria-pressed="${pressed ? 'true' : 'false'}">
-            ${img(src)}
+            ${mark}
             <span>
               <strong>${esc(person.apelido)}</strong>
               <small>${esc(person.categoria || '')}</small>
-              <small>${esc(favLine)}</small>
+              <small class="fav-line">${esc(favLine)}</small>
             </span>
           </button>`
         })
