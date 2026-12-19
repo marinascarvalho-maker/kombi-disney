@@ -37,7 +37,7 @@ assert.deepEqual(favoritos, {
   Bebel: 'Moana',
   Clarinha: 'Elsa',
 })
-assert.equal(viagem.lugares.length, 31)
+assert.equal(viagem.lugares.length, 35)
 assert.equal(inicio, '2026-12-26')
 assert.equal(fim, '2027-01-07')
 
@@ -158,8 +158,9 @@ assert.equal(JSON.stringify(viagem).includes('rotas_ate_casa'), false)
 assert.equal(JSON.stringify(viagem).includes('lembretes_privados'), false)
 
 assert.equal(chegar.titulo, 'Como Chegar')
-assert.equal(chegar.categorias.length, 7)
+assert.equal(chegar.categorias.length, 8)
 assert.equal(chegar.categorias.at(-1).categoria, 'Opções para Incluir Depois (Fora da Programação)')
+assert.equal(chegar.categorias.some((cat) => cat.categoria === 'Missas Católicas'), true)
 assert.equal(JSON.stringify(viagem).includes('Texas de Brazil'), false)
 assert.equal(JSON.stringify(chegar).includes('Texas de Brazil'), false)
 assert.equal(viagem.lugares.some((place) => place.nome.includes('Boteco do Manolo')), true)
@@ -172,11 +173,28 @@ assert.deepEqual(
     'Mercados e Conveniência Mais Perto',
     'Lojas Mais Perto',
     'Outros Locais da Viagem',
+    'Missas Católicas',
     'Opções para Incluir Depois (Fora da Programação)',
   ],
 )
 const locaisChegar = chegar.categorias.flatMap((cat) => cat.locais)
-assert.equal(locaisChegar.length, 45)
+assert.equal(locaisChegar.length, 49)
+const missas = viagem.lugares.filter((place) => place.categoria === 'missa')
+assert.equal(missas.length, 4)
+assert.deepEqual(missas.map((place) => place.id), ['st-faustina', 'mary-queen', 'resurrection-wg', 'st-cabrini'])
+for (const [data, nome] of [
+  ['2026-12-27', 'Missa Católica (Opcional · Tio Gama)'],
+  ['2027-01-01', 'Missa de Ano Novo (Opcional · Tio Gama)'],
+  ['2027-01-03', 'Missa Católica (Opcional · Tio Gama)'],
+]) {
+  const day = viagem.dias.find((item) => item.data === data)
+  assert.equal(day.itens.some((item) => item.nome === nome && item.status === 'SUGESTÃO'), true, data)
+}
+const sw = readFileSync('scripts/build-sw.mjs', 'utf8')
+assert.match(sw, /kombi-v2-/)
+assert.match(sw, /index\.html/)
+assert.match(sw, /networkFirst/)
+assert.match(sw, /cache: 'no-store'/)
 assert.equal(JSON.stringify(viagem).includes("Topolino"), false)
 assert.equal(JSON.stringify(chegar).includes("Topolino"), false)
 const jan4 = viagem.dias.find((day) => day.data === '2027-01-04')

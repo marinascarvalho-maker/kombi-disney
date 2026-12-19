@@ -28,7 +28,7 @@ const id = hash.digest('hex').slice(0, 12)
 const assets = JSON.stringify(['./', ...files.map((rel) => `./${rel}`)])
 
 const source = `/* Gerado por scripts/build-sw.mjs. Não edite à mão. */
-const CACHE = 'kombi-${id}'
+const CACHE = 'kombi-v2-${id}'
 const ASSETS = ${assets}
 
 self.addEventListener('install', (event) => {
@@ -55,7 +55,7 @@ self.addEventListener('activate', (event) => {
 function fetchWithTimeout(request, ms) {
   return new Promise((resolve, reject) => {
     const timer = setTimeout(() => reject(new Error('timeout')), ms)
-    fetch(request).then((response) => {
+    fetch(request, { cache: 'no-store' }).then((response) => {
       clearTimeout(timer)
       resolve(response)
     }, (error) => {
@@ -95,7 +95,12 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return
   const url = new URL(request.url)
   if (url.protocol !== 'http:' && url.protocol !== 'https:') return
-  if (url.hostname === 'api.open-meteo.com' || url.pathname.endsWith('viagem.json') || url.pathname.endsWith('como-chegar.json')) {
+  const fresh = url.pathname.endsWith('viagem.json')
+    || url.pathname.endsWith('como-chegar.json')
+    || url.pathname.endsWith('index.html')
+    || url.pathname.endsWith('sw.js')
+    || url.pathname.endsWith('/')
+  if (url.hostname === 'api.open-meteo.com' || fresh) {
     event.respondWith(networkFirst(request))
     return
   }
@@ -122,4 +127,4 @@ self.addEventListener('fetch', (event) => {
 `
 
 writeFileSync(join(dist, 'sw.js'), source)
-console.log(`Service worker kombi-${id} com ${files.length} arquivos.`)
+console.log(`Service worker kombi-v2-${id} com ${files.length} arquivos.`)

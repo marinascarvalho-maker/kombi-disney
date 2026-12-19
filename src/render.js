@@ -39,6 +39,7 @@ const FILTERS = [
   { id: 'compras', label: 'Compras', cats: ['compras'] },
   { id: 'restaurantes', label: 'Restaurantes', cats: ['comida'] },
   { id: 'passeios', label: 'Passeios', cats: ['parquinho', 'natal', 'evento', 'opcao'] },
+  { id: 'missas', label: 'Missas', cats: ['missa'] },
 ]
 const CAT = {
   parque: 'Parque',
@@ -49,6 +50,7 @@ const CAT = {
   evento: 'Evento',
   opcao: 'Passeio',
   viagem: 'Viagem',
+  missa: 'Missa Católica',
 }
 const PERIODO = {
   manhã: 'Manhã',
@@ -77,6 +79,7 @@ function catClass(categoria) {
   if (categoria === 'compras') return 'cat-compras'
   if (categoria === 'comida') return 'cat-comida'
   if (categoria === 'viagem') return 'cat-viagem'
+  if (categoria === 'missa') return 'cat-missa'
   return 'cat-passeio'
 }
 
@@ -576,9 +579,13 @@ function renderPlaces(state, c) {
   const filter = FILTERS.find((item) => item.id === state.filter) || FILTERS[0]
   const savedLater = state.data.lugares.filter((place) => place.fora_da_programacao)
   const places = state.data.lugares.filter((place) => {
-    if (place.fora_da_programacao) return false
+    if (place.fora_da_programacao || place.categoria === 'missa') return false
     if (filter.id === 'todos') return true
     return filter.cats.includes(place.categoria)
+  })
+  const missas = state.data.lugares.filter((place) => {
+    if (place.categoria !== 'missa' || place.fora_da_programacao) return false
+    return filter.id === 'todos' || filter.id === 'missas'
   })
   const listed = state.data.lugares.filter((place) => !place.fora_da_programacao)
   const chips = FILTERS.map((item) => {
@@ -623,7 +630,37 @@ function renderPlaces(state, c) {
       </article>`
     })
     .join('')
-  const empty = places.length ? cards : '<p class="card">Nenhum lugar nesse filtro.</p>'
+  const missaCards = missas
+    .map((place) => {
+      const entry = relevantHour(place, c.todayISO)
+      const house = routesFromHouse(state.privado, place)
+      let hours = ''
+      let fonte = ''
+      let obs = ''
+      if (entry) {
+        const [date, horas] = entry
+        if (horas.obs) obs = `<p class="fine">${esc(shortDate(date))} · ${esc(horas.obs)}</p>`
+        if (horas.fonte) fonte = `<details class="fonte"><summary>Fonte do Horário</summary><p class="fine">${esc(horas.fonte)}</p></details>`
+      }
+      const tel = safeTel(place.telefone_publico)
+      return `<article class="card ${catClass(place.categoria)}" id="place-${esc(place.id)}">
+        <p class="kicker">${esc(CAT[place.categoria] || place.categoria)} ${esc(place.emoji || '')}</p>
+        <h2>${esc(titleCasePt(place.nome))}</h2>
+        <p class="fine">${esc(distanceLine(place.da_casa))}</p>
+        ${place.endereco ? `<p>${esc(place.endereco)}</p>` : ''}
+        ${hours}
+        ${obs}
+        ${place.obs ? `<p class="fine">${esc(place.obs)}</p>` : ''}
+        ${tel ? `<p><a href="${esc(tel)}">${esc(place.telefone_publico)}</a></p>` : ''}
+        ${mapButtons(place.rotas, house ? 'Da Onde Você Está' : '')}
+        ${house ? mapButtons(house, 'Saindo da Casa') : ''}
+        ${safeUrl(place.site) ? `<p><a href="${esc(safeUrl(place.site))}" target="_blank" rel="noopener noreferrer">Horários da Missa</a></p>` : ''}
+        ${fonte}
+      </article>`
+    })
+    .join('')
+  const missaBlock = missas.length ? `<h2 class="chegar-cat">Missas Católicas</h2>${missaCards}` : ''
+  const empty = places.length || missas.length ? `${cards}${missaBlock}` : '<p class="card">Nenhum lugar nesse filtro.</p>'
   const laterCards = savedLater
     .map((place) => {
       const house = routesFromHouse(state.privado, place)
@@ -956,6 +993,8 @@ function chegarMatches(local, query) {
 function renderChegarCard(local, state) {
   const google = safeUrl(local.google_maps_url)
   const waze = safeUrl(local.waze_url)
+  const tel = safeTel(local.telefone)
+  const site = safeUrl(local.site)
   const copied = state.chegarCopied === local.endereco
   return `<article class="card cat-viagem">
     <p class="kicker">${esc(local.subtitulo || '')}</p>
@@ -964,6 +1003,8 @@ function renderChegarCard(local, state) {
     <p class="addr">${esc(local.endereco)}</p>
     <p class="chegar-meta"><strong>${esc(formatDist(local.distancia_km, local.distancia_mi))}</strong> · ${esc(local.tempo_carro)}</p>
     ${local.observacao ? `<p class="fine">${esc(local.observacao)}</p>` : ''}
+    ${tel ? `<p><a href="${esc(tel)}">${esc(local.telefone)}</a></p>` : ''}
+    ${site ? `<p><a class="text-link" href="${esc(site)}" target="_blank" rel="noopener noreferrer">Horários da Missa</a></p>` : ''}
     <div class="chegar-actions">
       <button type="button" class="btn-red" data-copy-endereco="${esc(local.endereco)}">${copied ? 'Endereço Copiado' : 'Copiar Endereço'}</button>
       <div class="map-row">

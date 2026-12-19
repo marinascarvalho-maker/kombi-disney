@@ -341,6 +341,22 @@
      "hora": null,
      "ingresso": null,
      "lugar": null,
+     "quem": [
+      "tio-gama"
+     ],
+     "quem_texto": "Opcional · Tio Gama",
+     "detalhe": "Horário sugerido: 7h30 ou 9h30. St. Faustina (7 min da casa, inglês: 7h30, 9h30, 11h30) ou Mary, Queen of the Universe (26 min, perto do Outlet Vineland, inglês: 8h e 10h). Em português: Resurrection (32 min, 12h) ou St. Cabrini (54 min, 9h). A missa em português das 16h na Mary, Queen coincide com o ICE!.",
+     "link": null,
+     "periodo": "manhã",
+     "nome": "Missa Católica (Opcional · Tio Gama)",
+     "emoji": "⛪",
+     "categoria": "missa",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": null,
      "quem": null,
      "quem_texto": null,
      "detalhe": null,
@@ -845,6 +861,22 @@
    },
    "itens": [
     {
+     "hora": "09:30",
+     "ingresso": null,
+     "lugar": "st-faustina",
+     "quem": [
+      "tio-gama"
+     ],
+     "quem_texto": "Opcional · Tio Gama",
+     "detalhe": "St. Faustina, 7 min da casa, em inglês. Horário de 01/01/2027 confirmado no boletim oficial; 11h30 em espanhol. Em português: confirmar o horário de 01/01 na Mary, Queen of the Universe pelo tel. (407) 239-6600. Na Resurrection há previsão às 19h, que conflita com o Dazzling Nights; confirmar no (407) 656-3113.",
+     "link": "https://stfaustina.org/mass-times/",
+     "periodo": "manhã",
+     "nome": "Missa de Ano Novo (Opcional · Tio Gama)",
+     "emoji": "⛪",
+     "categoria": "missa",
+     "status": "SUGESTÃO"
+    },
+    {
      "hora": null,
      "ingresso": null,
      "lugar": null,
@@ -984,6 +1016,22 @@
     "emoji": "👕"
    },
    "itens": [
+    {
+     "hora": "07:30",
+     "ingresso": null,
+     "lugar": "st-faustina",
+     "quem": [
+      "tio-gama"
+     ],
+     "quem_texto": "Opcional · Tio Gama",
+     "detalhe": "St. Faustina, 7 min da casa, em inglês. Única opção cedo antes da Universal abrir às 9h. Quem quiser em português depois do parque: Resurrection às 19h (32 min) ou Mary, Queen of the Universe às 16h, se sair antes.",
+     "link": "https://stfaustina.org/mass-times/",
+     "periodo": "antes",
+     "nome": "Missa Católica (Opcional · Tio Gama)",
+     "emoji": "⛪",
+     "categoria": "missa",
+     "status": "SUGESTÃO"
+    },
     {
      "hora": "09:00",
      "ingresso": "já tem ingresso",
@@ -2408,6 +2456,186 @@
    "telefone_publico": null,
    "horarios": {},
    "obs": null
+  },
+  {
+   "id": "st-faustina",
+   "nome": "St. Faustina Catholic Church",
+   "emoji": "⛪",
+   "categoria": "missa",
+   "endereco": "15551 N Boggy Marsh Rd, Clermont, FL 34714",
+   "lat": 28.39819,
+   "lng": -81.69695,
+   "da_casa": {
+    "km": 5.4,
+    "min": 7,
+    "texto": "~7 min (5.4 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.39819,-81.69695&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.39819,-81.69695&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.39819,-81.69695&dirflg=d"
+   },
+   "site": "https://stfaustina.org/mass-times/",
+   "telefone_publico": "(352) 515-9297",
+   "horarios": {
+    "2026-12-27": {
+     "abre": null,
+     "fecha": null,
+     "obs": "Domingo, inglês: 7h30, 9h30, 11h30 · espanhol: 17h",
+     "fonte": "https://stfaustina.org/mass-times/",
+     "status": "confirmado"
+    },
+    "2027-01-01": {
+     "abre": null,
+     "fecha": null,
+     "obs": "01/01: 9h30 inglês · 11h30 espanhol. Horário de 01/01/2027 confirmado no boletim oficial.",
+     "fonte": "https://stfaustina.org/mass-times/",
+     "status": "confirmado"
+    },
+    "2027-01-03": {
+     "abre": null,
+     "fecha": null,
+     "obs": "Domingo, inglês: 7h30, 9h30, 11h30 · espanhol: 17h",
+     "fonte": "https://stfaustina.org/mass-times/",
+     "status": "confirmado"
+    }
+   },
+   "obs": "A mais perto da casa. Domingo: 7h30, 9h30 e 11h30 em inglês; 17h em espanhol. 01/01: 9h30 em inglês e 11h30 em espanhol."
+  },
+  {
+   "id": "mary-queen",
+   "nome": "Basilica of Mary, Queen of the Universe",
+   "emoji": "⛪",
+   "categoria": "missa",
+   "endereco": "8300 Vineland Ave, Orlando, FL 32821",
+   "lat": 28.38482,
+   "lng": -81.49621,
+   "da_casa": {
+    "km": 24.8,
+    "min": 26,
+    "texto": "~26 min (24.8 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.38482,-81.49621&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.38482,-81.49621&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.38482,-81.49621&dirflg=d"
+   },
+   "site": "https://maryqueenoftheuniverse.org/mass-times/",
+   "telefone_publico": "(407) 239-6600",
+   "horarios": {
+    "2026-12-27": {
+     "abre": null,
+     "fecha": null,
+     "obs": "Domingo, inglês: 8h, 10h, 12h · polonês: 14h · português: 16h. A missa das 16h coincide com o ICE!.",
+     "fonte": "https://maryqueenoftheuniverse.org/mass-times/",
+     "status": "confirmado"
+    },
+    "2027-01-01": {
+     "abre": null,
+     "fecha": null,
+     "obs": "01/01: confirmar horário pelo tel. (407) 239-6600",
+     "fonte": "https://maryqueenoftheuniverse.org/mass-times/",
+     "status": "a confirmar"
+    },
+    "2027-01-03": {
+     "abre": null,
+     "fecha": null,
+     "obs": "Domingo, inglês: 8h, 10h, 12h · polonês: 14h · português: 16h",
+     "fonte": "https://maryqueenoftheuniverse.org/mass-times/",
+     "status": "confirmado"
+    }
+   },
+   "obs": "Perto do Outlet Vineland. Domingo: 8h, 10h e 12h em inglês; 14h em polonês; 16h em português. 01/01: confirmar no (407) 239-6600."
+  },
+  {
+   "id": "resurrection-wg",
+   "nome": "Resurrection Catholic Church",
+   "emoji": "⛪",
+   "categoria": "missa",
+   "endereco": "1211 Winter Garden Vineland Rd, Winter Garden, FL 34787",
+   "lat": 28.54837,
+   "lng": -81.58718,
+   "da_casa": {
+    "km": 35.5,
+    "min": 32,
+    "texto": "~32 min (35.5 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.54837,-81.58718&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.54837,-81.58718&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.54837,-81.58718&dirflg=d"
+   },
+   "site": "https://resurrectionwg.org/mass-times/",
+   "telefone_publico": "(407) 656-3113",
+   "horarios": {
+    "2026-12-27": {
+     "abre": null,
+     "fecha": null,
+     "obs": "Domingo, português: 12h e 19h · inglês: 7h30 e 10h30",
+     "fonte": "https://resurrectionwg.org/mass-times/",
+     "status": "confirmado"
+    },
+    "2027-01-01": {
+     "abre": null,
+     "fecha": null,
+     "obs": "01/01: previsão 10h inglês e 19h português. Confirmar no (407) 656-3113. A das 19h conflita com o Dazzling Nights.",
+     "fonte": "https://resurrectionwg.org/mass-times/",
+     "status": "a confirmar"
+    },
+    "2027-01-03": {
+     "abre": null,
+     "fecha": null,
+     "obs": "Domingo, português: 12h e 19h · inglês: 7h30 e 10h30",
+     "fonte": "https://resurrectionwg.org/mass-times/",
+     "status": "confirmado"
+    }
+   },
+   "obs": "Domingo em português: 12h e 19h. Inglês: 7h30 e 10h30. 01/01: previsão 19h em português e 10h em inglês; confirmar no (407) 656-3113."
+  },
+  {
+   "id": "st-cabrini",
+   "nome": "St. Frances Xavier Cabrini",
+   "emoji": "⛪",
+   "categoria": "missa",
+   "endereco": "Narcoossee Middle School, 2700 N Narcoossee Rd, St. Cloud, FL 34771",
+   "lat": 28.32797,
+   "lng": -81.23548,
+   "da_casa": {
+    "km": 58.1,
+    "min": 54,
+    "texto": "~54 min (58.1 km) sem trânsito"
+   },
+   "rotas": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=28.32797,-81.23548&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.32797,-81.23548&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=28.32797,-81.23548&dirflg=d"
+   },
+   "site": "https://stcabriniorlando.org/mass-times/",
+   "telefone_publico": "(321) 539-0039",
+   "horarios": {
+    "2026-12-27": {
+     "abre": null,
+     "fecha": null,
+     "obs": "Domingo em português: 9h. Missa na cafeteria da Narcoossee Middle School.",
+     "fonte": "https://stcabriniorlando.org/mass-times/",
+     "status": "confirmado"
+    },
+    "2027-01-01": {
+     "abre": null,
+     "fecha": null,
+     "obs": "01/01: horário não publicado",
+     "fonte": "https://stcabriniorlando.org/mass-times/",
+     "status": "a confirmar"
+    },
+    "2027-01-03": {
+     "abre": null,
+     "fecha": null,
+     "obs": "Domingo em português: 9h. Missa na cafeteria da Narcoossee Middle School.",
+     "fonte": "https://stcabriniorlando.org/mass-times/",
+     "status": "confirmado"
+    }
+   },
+   "obs": "Missa na cafeteria da Narcoossee Middle School. Domingo em português: 9h. 01/01: horário não publicado."
   }
  ],
  "lembretes": [

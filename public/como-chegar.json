@@ -513,6 +513,63 @@
       ]
     },
     {
+      "categoria": "Missas Católicas",
+      "locais": [
+        {
+          "nome": "St. Faustina Catholic Church",
+          "subtitulo": "Missa Católica · 7 Min da Casa",
+          "endereco": "15551 N Boggy Marsh Rd, Clermont, FL 34714, USA",
+          "distancia_km": 5.4,
+          "distancia_mi": 3.3,
+          "tempo_carro": "~7 min",
+          "observacao": "Domingo: 7h30, 9h30 e 11h30 em inglês; 17h em espanhol. 01/01: 9h30 em inglês e 11h30 em espanhol, confirmado no boletim oficial. Tel. (352) 515-9297. Site: https://stfaustina.org/mass-times/",
+          "telefone": "(352) 515-9297",
+          "site": "https://stfaustina.org/mass-times/",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=St.+Faustina+Catholic+Church%2C+15551+N+Boggy+Marsh+Rd%2C+Clermont%2C+FL+34714&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.39819,-81.69695&navigate=yes"
+        },
+        {
+          "nome": "Basilica of Mary, Queen of the Universe",
+          "subtitulo": "Perto do Outlet Vineland · Português às 16h",
+          "endereco": "8300 Vineland Ave, Orlando, FL 32821, USA",
+          "distancia_km": 24.8,
+          "distancia_mi": 15.4,
+          "tempo_carro": "~26 min",
+          "observacao": "Domingo: 8h, 10h e 12h em inglês; 14h em polonês; 16h em português. A missa em português das 16h no dia 27/12 coincide com o ICE!. 01/01: confirmar no (407) 239-6600. Site: https://maryqueenoftheuniverse.org/mass-times/",
+          "telefone": "(407) 239-6600",
+          "site": "https://maryqueenoftheuniverse.org/mass-times/",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Basilica+of+Mary+Queen+of+the+Universe%2C+8300+Vineland+Ave%2C+Orlando%2C+FL+32821&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.38482,-81.49621&navigate=yes"
+        },
+        {
+          "nome": "Resurrection Catholic Church",
+          "subtitulo": "Domingo em Português às 12h e às 19h",
+          "endereco": "1211 Winter Garden Vineland Rd, Winter Garden, FL 34787, USA",
+          "distancia_km": 35.5,
+          "distancia_mi": 22.1,
+          "tempo_carro": "~32 min",
+          "observacao": "Domingo em português: 12h e 19h. Inglês: 7h30 e 10h30. 01/01: previsão 19h em português e 10h em inglês; confirmar no (407) 656-3113. A missa das 19h no dia 01/01 conflita com o Dazzling Nights. Site: https://resurrectionwg.org/mass-times/",
+          "telefone": "(407) 656-3113",
+          "site": "https://resurrectionwg.org/mass-times/",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Resurrection+Catholic+Church%2C+1211+Winter+Garden+Vineland+Rd%2C+Winter+Garden%2C+FL+34787&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.54837,-81.58718&navigate=yes"
+        },
+        {
+          "nome": "St. Frances Xavier Cabrini",
+          "subtitulo": "Domingo em Português às 9h",
+          "endereco": "Narcoossee Middle School, 2700 N Narcoossee Rd, St. Cloud, FL 34771, USA",
+          "distancia_km": 58.1,
+          "distancia_mi": 36.1,
+          "tempo_carro": "~54 min",
+          "observacao": "Missa na cafeteria da Narcoossee Middle School. Domingo em português: 9h. 01/01: horário não publicado. Tel. (321) 539-0039. Site: https://stcabriniorlando.org/mass-times/",
+          "telefone": "(321) 539-0039",
+          "site": "https://stcabriniorlando.org/mass-times/",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Narcoossee+Middle+School%2C+2700+N+Narcoossee+Rd%2C+St.+Cloud%2C+FL+34771&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.32797,-81.23548&navigate=yes"
+        }
+      ]
+    },
+    {
       "categoria": "Opções para Incluir Depois (Fora da Programação)",
       "locais": [
         {

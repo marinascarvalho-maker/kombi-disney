@@ -528,8 +528,21 @@ function registerSw() {
   if (!import.meta.env.PROD || !('serviceWorker' in navigator)) return
   const base = import.meta.env.BASE_URL || './'
   const options = { scope: base, updateViaCache: 'none' }
-  navigator.serviceWorker.register(`${base}sw.js`, options).catch(() => {
-    navigator.serviceWorker.register(`${base}sw.js`).catch(() => {})
+  const hadController = Boolean(navigator.serviceWorker.controller)
+  let refreshing = false
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!hadController || refreshing) return
+    refreshing = true
+    location.reload()
+  })
+  const watch = (registration) => {
+    registration.update().catch(() => {})
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') registration.update().catch(() => {})
+    })
+  }
+  navigator.serviceWorker.register(`${base}sw.js`, options).then(watch).catch(() => {
+    navigator.serviceWorker.register(`${base}sw.js`).then(watch).catch(() => {})
   })
 }
 
@@ -596,9 +609,9 @@ async function boot() {
   registerSw()
   try {
     const [viagemRes, iconsRes, chegarRes] = await Promise.all([
-      fetch(asset('viagem.json')),
+      fetch(asset('viagem.json'), { cache: 'no-store' }),
       fetch(asset('icons/icons.json')),
-      fetch(asset('como-chegar.json')),
+      fetch(asset('como-chegar.json'), { cache: 'no-store' }),
     ])
     if (!viagemRes.ok) throw new Error('roteiro')
     state.data = await viagemRes.json()
