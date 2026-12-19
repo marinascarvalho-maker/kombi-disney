@@ -219,7 +219,7 @@
    "titulo": "Chegada",
    "tipo": "viagem",
    "look_do_dia": {
-    "texto": "Todos de Preto",
+    "texto": "Todo Mundo de Preto: Camisa ou Moletom Preto, Fardinha da Viagem",
     "emoji": "🖤"
    },
    "itens": [
@@ -430,8 +430,8 @@
    "titulo": "Magic Kingdom",
    "tipo": "parque",
    "look_do_dia": {
-    "texto": "Todos de Mostarda (ou Tema Mickey, a Fechar)",
-    "emoji": "🟡"
+    "texto": "Todo Mundo de Off-White (ou Off-White com Vermelho)",
+    "emoji": "🤍"
    },
    "itens": [
     {
@@ -925,7 +925,7 @@
    "titulo": "Islands of Adventure",
    "tipo": "parque",
    "look_do_dia": {
-    "texto": "Todo Mundo de Verde (Grinch)",
+    "texto": "Todo Mundo de Verde — Temática de Natal / Grinch",
     "emoji": "💚"
    },
    "itens": [
@@ -959,7 +959,7 @@
     }
    ],
    "lembretes_do_dia": [
-    "Dia do verde Grinch 💚"
+    "Dia do Verde, Temática de Natal 💚"
    ],
    "clima_normal": {
     "dia": "02/01",
@@ -982,8 +982,8 @@
    "titulo": "Universal Studios",
    "tipo": "parque",
    "look_do_dia": {
-    "texto": "Todo Mundo de Amarelo (Minions)",
-    "emoji": "💛"
+    "texto": "Looks Inspirados na Grifinória: Vinho, Cinza e Amarelo ou Dourado",
+    "emoji": "🦁"
    },
    "itens": [
     {
@@ -1399,7 +1399,7 @@
    "titulo": "Volta pra Casa",
    "tipo": "viagem",
    "look_do_dia": {
-    "texto": "Todos de Preto",
+    "texto": "Todo Mundo de Preto: Camisa ou Moletom Preto, Fardinha da Viagem",
     "emoji": "🖤"
    },
    "itens": [
@@ -2645,8 +2645,7 @@
     "emoji": "🎯",
     "dicas": [
      "roupa infantil (Cat & Jack) e pijamas",
-     "seção Disney e brinquedos",
-     "boa pra comprar a roupa do look do dia (verde Grinch, amarelo Minions, Toy Story)"
+     "seção Disney e brinquedos"
     ]
    },
    {
@@ -2695,7 +2694,7 @@
     ]
    }
   ],
-  "roupa_do_dia": "Pra cada look do dia, compre as camisetas no Walmart/Target logo no 27/12 ou 29/12 (verde Grinch pro dia 02/01, amarelo Minions pro 03/01, Toy Story pro 05/01)."
+  "roupa_do_dia": "A única camisa padrão da viagem é a fardinha preta: em 26/12 e 07/01, todo mundo de preto, com camisa ou moletom preto. Magic Kingdom, em 28/12: todo mundo de off-white, ou off-white com vermelho. Islands of Adventure, em 02/01: todo mundo de verde, com temática de Natal. Universal Studios, em 03/01: looks inspirados nas cores da Grifinória — vinho, cinza e amarelo ou dourado."
  },
  "opcoes_extras": [
   {
