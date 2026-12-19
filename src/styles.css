@@ -522,10 +522,10 @@ details.fonte summary { min-height: 44px; display: flex; align-items: center; fo
   border-radius: 14px;
   background: #FFD426;
   color: #1A1400;
-  font-family: Fredoka, Nunito, sans-serif;
-  font-size: 23px;
+  font-family: Nunito, "Segoe UI", sans-serif;
+  font-size: 28px;
   font-weight: 800;
-  line-height: 1.15;
+  line-height: 1.12;
 }
 .prog-day h2 { margin-bottom: 8px; color: #fff; font-size: 1.2rem; }
 .prog-day h3 {
