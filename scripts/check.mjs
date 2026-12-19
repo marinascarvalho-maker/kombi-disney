@@ -37,7 +37,7 @@ assert.deepEqual(favoritos, {
   Bebel: 'Moana',
   Clarinha: 'Elsa',
 })
-assert.equal(viagem.lugares.length, 32)
+assert.equal(viagem.lugares.length, 31)
 assert.equal(inicio, '2026-12-26')
 assert.equal(fim, '2027-01-07')
 
@@ -176,7 +176,19 @@ assert.deepEqual(
   ],
 )
 const locaisChegar = chegar.categorias.flatMap((cat) => cat.locais)
-assert.equal(locaisChegar.length, 46)
+assert.equal(locaisChegar.length, 45)
+assert.equal(JSON.stringify(viagem).includes("Topolino"), false)
+assert.equal(JSON.stringify(chegar).includes("Topolino"), false)
+const jan4 = viagem.dias.find((day) => day.data === '2027-01-04')
+const cafeJan4 = jan4.itens.find((item) => item.periodo === 'manhã' && item.categoria === 'comida')
+assert.equal(cafeJan4.nome, 'Café da Manhã Privado com Mickey e Minnie em Casa')
+assert.equal(cafeJan4.status, 'A RESERVAR')
+assert.match(cafeJan4.detalhe, /ainda falta fechar/)
+assert.equal(cafeJan4.lugar, null)
+assert.equal(
+  viagem.lembretes.some((item) => /Café da Manhã Privado com Mickey e Minnie em Casa \(04\/01\)/.test(item.texto || '')),
+  true,
+)
 for (const local of locaisChegar) {
   assert.equal(typeof local.nome, 'string')
   assert.ok(local.nome.length > 1)

@@ -1042,16 +1042,16 @@
    },
    "itens": [
     {
-     "hora": "07:30",
-     "ingresso": "falta reservar",
-     "lugar": "topolinos",
+     "hora": null,
+     "ingresso": "falta fechar",
+     "lugar": null,
      "quem": null,
      "quem_texto": null,
-     "detalhe": "US$ 59 adulto / US$ 39 criança (3–9) · ~US$ 746 pro grupo + imposto e gorjeta · 2 reservas (ex.: 8 + 7) · 7h30–12h15 · estacionamento grátis com a reserva",
-     "link": "https://disneyworld.disney.go.com/dining/riviera-resort/topolinos-terrace/",
+     "detalhe": "Café da manhã privado com Mickey e Minnie na casa de Clermont — ainda falta fechar",
+     "link": null,
      "periodo": "manhã",
-     "nome": "Café da manhã no Topolino's Terrace com a turma do Mickey",
-     "emoji": "🥐",
+     "nome": "Café da Manhã Privado com Mickey e Minnie em Casa",
+     "emoji": "🐭",
      "categoria": "comida",
      "status": "A RESERVAR"
     },
@@ -1145,7 +1145,7 @@
    ],
    "lembretes_do_dia": [
     "Parabéns, Thaís! 🎂",
-    "Mínima média de 11 °C: casaco no café da manhã"
+    "Mínima média de 11 °C: casaco de manhã"
    ],
    "clima_normal": {
     "dia": "04/01",
@@ -1976,37 +1976,6 @@
    "obs": null
   },
   {
-   "id": "topolinos",
-   "nome": "Topolino's Terrace — Disney's Riviera Resort",
-   "emoji": "🥐",
-   "categoria": "comida",
-   "endereco": "1080 Esplanade Ave, Lake Buena Vista, FL 32830",
-   "lat": 28.36573,
-   "lng": -81.54153,
-   "da_casa": {
-    "km": 21.5,
-    "min": 25,
-    "texto": "~25 min (21.5 km) sem trânsito"
-   },
-   "rotas": {
-    "google": "https://www.google.com/maps/dir/?api=1&destination=28.36573,-81.54153&travelmode=driving",
-    "waze": "https://waze.com/ul?ll=28.36573,-81.54153&navigate=yes",
-    "apple": "https://maps.apple.com/?daddr=28.36573,-81.54153&dirflg=d"
-   },
-   "site": "https://disneyworld.disney.go.com/dining/riviera-resort/topolinos-terrace/",
-   "telefone_publico": "(407) 939-3463 (407-WDW-DINE)",
-   "horarios": {
-    "2027-01-04": {
-     "abre": "07:30",
-     "fecha": "12:15",
-     "obs": "café da manhã com personagens",
-     "fonte": "site da Disney",
-     "status": "confirmado"
-    }
-   },
-   "obs": "Não precisa estar hospedado; estacionamento grátis mostrando a reserva"
-  },
-  {
    "id": "horizon-west-park",
    "nome": "Horizon West Regional Park",
    "emoji": "🛝",
@@ -2456,9 +2425,9 @@
   },
   {
    "data": "quanto antes",
-   "texto": "Reservar Topolino's (04/01): 2 reservas pra 15 pessoas",
+   "texto": "Fechar o Café da Manhã Privado com Mickey e Minnie em Casa (04/01)",
    "status": "A RESERVAR",
-   "emoji": "🥐"
+   "emoji": "🐭"
   },
   {
    "data": "quanto antes",

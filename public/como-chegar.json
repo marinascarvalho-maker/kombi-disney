@@ -368,17 +368,6 @@
           "waze_url": "https://waze.com/ul?ll=28.5677682,-81.3572455&navigate=yes"
         },
         {
-          "nome": "Disney's Riviera Resort (Topolino's Terrace)",
-          "subtitulo": "Café da Manhã de Aniversário da Thaís (04/01)",
-          "endereco": "1080 Esplanade Ave, Lake Buena Vista, FL 32830, USA",
-          "distancia_km": 21.1,
-          "distancia_mi": 13.1,
-          "tempo_carro": "~23 min",
-          "observacao": "Sugestão ainda a reservar. Estacionamento do hotel grátis para quem tem reserva de restaurante.",
-          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Disney%27s+Riviera+Resort%2C+1080+Esplanade+Ave%2C+Lake+Buena+Vista%2C+FL+32830&travelmode=driving",
-          "waze_url": "https://waze.com/ul?ll=28.366048,-81.5420374&navigate=yes"
-        },
-        {
           "nome": "Disney's Grand Floridian Resort & Spa",
           "subtitulo": "Jantar de Despedida (06/01)",
           "endereco": "4401 Floridian Way, Lake Buena Vista, FL 32830, USA",
