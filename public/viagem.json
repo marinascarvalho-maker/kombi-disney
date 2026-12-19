@@ -1321,34 +1321,6 @@
     },
     {
      "hora": null,
-     "ingresso": "falta comprar",
-     "lugar": "busch-gardens",
-     "quem": null,
-     "quem_texto": null,
-     "detalhe": "~1h20 da casa · 10h–18h · só se tiver energia depois da Jollywood",
-     "link": null,
-     "periodo": "dia",
-     "nome": "Opcional: Busch Gardens Tampa",
-     "emoji": "🎢",
-     "categoria": "parque",
-     "status": "SUGESTÃO"
-    },
-    {
-     "hora": null,
-     "ingresso": null,
-     "lugar": "legoland",
-     "quem": null,
-     "quem_texto": null,
-     "detalhe": "Fechado às quartas de janeiro, inclusive 06/01",
-     "link": null,
-     "periodo": "dia",
-     "nome": "Legoland: FECHADO nesta quarta",
-     "emoji": "🧱",
-     "categoria": "parque",
-     "status": "SUGESTÃO"
-    },
-    {
-     "hora": null,
      "ingresso": "falta reservar",
      "lugar": "grand-floridian",
      "quem": null,
@@ -1421,7 +1393,7 @@
      "lugar": "disney-springs",
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Opções: Maria & Enzo's (Disney Springs, almoço 11h30–15h30, grupos de 15+ com reserva) · Rainforest Cafe (Disney Springs, abre 11h, ligar pra 15 pessoas) · Texas de Brazil (I-Drive, almoço 11h30–15h)",
+     "detalhe": "Opções: Maria & Enzo's (Disney Springs, almoço 11h30–15h30, grupos de 15+ com reserva) · Rainforest Cafe (Disney Springs, abre 11h, ligar pra 15 pessoas) · Boteco do Manolo (Picanha do Manolo) (I-Drive, abre às 12h)",
      "link": null,
      "periodo": "almoço",
      "nome": "Almoço de despedida (12h–13h30)",
@@ -2159,6 +2131,7 @@
    "nome": "Busch Gardens Tampa Bay",
    "emoji": "🎢",
    "categoria": "parque",
+   "fora_da_programacao": true,
    "endereco": "10165 McKinley Dr, Tampa, FL 33612",
    "lat": 28.04165,
    "lng": -82.4163,
@@ -2189,6 +2162,7 @@
    "nome": "Legoland Florida (Winter Haven)",
    "emoji": "🧱",
    "categoria": "parque",
+   "fora_da_programacao": true,
    "endereco": "1 Legoland Way, Winter Haven, FL 33884",
    "lat": 27.98825,
    "lng": -81.69176,
@@ -2275,35 +2249,35 @@
    "obs": "Estacionamento grátis nas garagens Lime e Orange"
   },
   {
-   "id": "texas-de-brazil",
-   "nome": "Texas de Brazil (International Drive)",
+   "id": "boteco-do-manolo",
+   "nome": "Boteco do Manolo (Picanha do Manolo)",
    "emoji": "🥩",
    "categoria": "comida",
-   "endereco": "5259 International Dr, Orlando, FL 32819",
-   "lat": 28.46769,
-   "lng": -81.45108,
+   "endereco": "7653 International Dr Ste 100, Orlando, FL 32819",
+   "lat": 28.45211,
+   "lng": -81.47042,
    "da_casa": {
-    "km": 36.9,
-    "min": 36,
-    "texto": "~36 min (36.9 km) sem trânsito"
+    "km": 36.2,
+    "min": 35,
+    "texto": "~35 min (36.2 km) sem trânsito"
    },
    "rotas": {
-    "google": "https://www.google.com/maps/dir/?api=1&destination=28.46769,-81.45108&travelmode=driving",
-    "waze": "https://waze.com/ul?ll=28.46769,-81.45108&navigate=yes",
-    "apple": "https://maps.apple.com/?daddr=28.46769,-81.45108&dirflg=d"
+    "google": "https://www.google.com/maps/dir/?api=1&destination=7653+International+Dr+Ste+100%2C+Orlando%2C+FL+32819&travelmode=driving",
+    "waze": "https://waze.com/ul?ll=28.4521095,-81.4704224&navigate=yes",
+    "apple": "https://maps.apple.com/?daddr=7653+International+Dr+Ste+100,+Orlando,+FL+32819&dirflg=d"
    },
-   "site": "https://texasdebrazil.com/locations/orlando/",
-   "telefone_publico": null,
+   "site": null,
+   "telefone_publico": "(407) 440-4519",
    "horarios": {
     "2027-01-07": {
-     "abre": "11:30",
-     "fecha": "15:00",
-     "obs": "almoço seg–sex 11h30–15h (US$ 44,99); jantar a partir das 17h",
-     "fonte": "texasdebrazil.com",
+     "abre": "12:00",
+     "fecha": "23:00",
+     "obs": "Abre às 12h. Dom–qui 12h–23h · sex–sáb 12h–00h",
+     "fonte": "horário informado pela família",
      "status": "confirmado"
     }
    },
-   "obs": null
+   "obs": "I-Drive"
   },
   {
    "id": "st-augustine",

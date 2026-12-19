@@ -390,15 +390,15 @@
           "waze_url": "https://waze.com/ul?ll=28.4108559,-81.5881411&navigate=yes"
         },
         {
-          "nome": "Texas de Brazil (International Drive)",
+          "nome": "Boteco do Manolo (Picanha do Manolo)",
           "subtitulo": "Opção de Almoço de Despedida (07/01)",
-          "endereco": "5259 International Drive, Orlando, FL 32819, USA",
-          "distancia_km": 36.9,
-          "distancia_mi": 22.9,
-          "tempo_carro": "~36 min",
-          "observacao": "Churrasco brasileiro, com espaço para grupos.",
-          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Texas+de+Brazil%2C+5259+International+Dr%2C+Orlando%2C+FL+32819&travelmode=driving",
-          "waze_url": "https://waze.com/ul?ll=28.4676913,-81.4510882&navigate=yes"
+          "endereco": "7653 International Dr Ste 100, Orlando, FL 32819, USA",
+          "distancia_km": 36.2,
+          "distancia_mi": 22.5,
+          "tempo_carro": "~35 min",
+          "observacao": "I-Drive. Abre às 12h. Dom–qui 12h–23h · sex–sáb 12h–00h. Telefone: (407) 440-4519.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=7653+International+Dr+Ste+100%2C+Orlando%2C+FL+32819&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.4521095,-81.4704224&navigate=yes"
         },
         {
           "nome": "Horizon West Regional Park",
@@ -454,28 +454,6 @@
           "observacao": "Opção em aberto para 01/01 (ingresso à parte).",
           "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=SeaWorld+Orlando%2C+7007+Sea+World+Dr%2C+Orlando%2C+FL+32821&travelmode=driving",
           "waze_url": "https://waze.com/ul?ll=28.4110418,-81.4612275&navigate=yes"
-        },
-        {
-          "nome": "Legoland Florida",
-          "subtitulo": "Opcional (06/01)",
-          "endereco": "1 Legoland Way, Winter Haven, FL 33884, USA",
-          "distancia_km": 52.8,
-          "distancia_mi": 32.8,
-          "tempo_carro": "~52 min",
-          "observacao": "Opcional. Fechado às quartas de janeiro, inclusive 06/01.",
-          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Legoland+Florida%2C+1+Legoland+Way%2C+Winter+Haven%2C+FL+33884&travelmode=driving",
-          "waze_url": "https://waze.com/ul?ll=27.9898932,-81.6914153&navigate=yes"
-        },
-        {
-          "nome": "Busch Gardens Tampa Bay",
-          "subtitulo": "Opcional (06/01)",
-          "endereco": "10165 N McKinley Dr, Tampa, FL 33612, USA",
-          "distancia_km": 104.8,
-          "distancia_mi": 65.1,
-          "tempo_carro": "~1h23",
-          "observacao": "Opcional para 06/01.",
-          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Busch+Gardens+Tampa+Bay%2C+10165+McKinley+Dr%2C+Tampa%2C+FL+33612&travelmode=driving",
-          "waze_url": "https://waze.com/ul?ll=28.037066,-82.4194607&navigate=yes"
         },
         {
           "nome": "Grande Lakes Orlando",
@@ -542,6 +520,35 @@
           "observacao": "Opção paga; show de drones de 20 a 30/12/2026.",
           "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Kennedy+Space+Center+Visitor+Complex%2C+Merritt+Island%2C+FL+32953&travelmode=driving",
           "waze_url": "https://waze.com/ul?ll=28.5218973,-80.6815406&navigate=yes"
+        }
+      ]
+    },
+    {
+      "categoria": "Opções para Incluir Depois (Fora da Programação)",
+      "locais": [
+        {
+          "nome": "Legoland Florida",
+          "subtitulo": "Fora da Programação",
+          "endereco": "1 Legoland Way, Winter Haven, FL 33884, USA",
+          "distancia_km": 52.8,
+          "distancia_mi": 32.8,
+          "tempo_carro": "~52 min",
+          "observacao": "Opcional. Fechado às quartas de janeiro, inclusive 06/01.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Legoland+Florida%2C+1+Legoland+Way%2C+Winter+Haven%2C+FL+33884&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=27.9898932,-81.6914153&navigate=yes",
+          "fora_da_programacao": true
+        },
+        {
+          "nome": "Busch Gardens Tampa Bay",
+          "subtitulo": "Fora da Programação",
+          "endereco": "10165 N McKinley Dr, Tampa, FL 33612, USA",
+          "distancia_km": 104.8,
+          "distancia_mi": 65.1,
+          "tempo_carro": "~1h23",
+          "observacao": "Opcional para 06/01.",
+          "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Busch+Gardens+Tampa+Bay%2C+10165+McKinley+Dr%2C+Tampa%2C+FL+33612&travelmode=driving",
+          "waze_url": "https://waze.com/ul?ll=28.037066,-82.4194607&navigate=yes",
+          "fora_da_programacao": true
         }
       ]
     }

@@ -574,15 +574,18 @@ function relevantHour(place, todayISO) {
 
 function renderPlaces(state, c) {
   const filter = FILTERS.find((item) => item.id === state.filter) || FILTERS[0]
+  const savedLater = state.data.lugares.filter((place) => place.fora_da_programacao)
   const places = state.data.lugares.filter((place) => {
+    if (place.fora_da_programacao) return false
     if (filter.id === 'todos') return true
     return filter.cats.includes(place.categoria)
   })
+  const listed = state.data.lugares.filter((place) => !place.fora_da_programacao)
   const chips = FILTERS.map((item) => {
     const count =
       item.id === 'todos'
-        ? state.data.lugares.length
-        : state.data.lugares.filter((place) => item.cats.includes(place.categoria)).length
+        ? listed.length
+        : listed.filter((place) => item.cats.includes(place.categoria)).length
     const on = item.id === filter.id
     return `<button type="button" class="filter f-${item.id}" data-filter="${item.id}" aria-pressed="${on ? 'true' : 'false'}">${esc(item.label)} ${count}</button>`
   }).join('')
@@ -604,6 +607,7 @@ function renderPlaces(state, c) {
       const house = routesFromHouse(state.privado, place)
       return `<article class="card ${catClass(place.categoria)}" id="place-${esc(place.id)}">
         <p class="kicker">${esc(CAT[place.categoria] || place.categoria)} ${esc(place.emoji || '')}</p>
+        ${place.fora_da_programacao ? '<p class="chip chip-soft">Fora da Programação</p>' : ''}
         <h2>${esc(titleCasePt(place.nome))}</h2>
         <p class="fine">${esc(distanceLine(place.da_casa))}</p>
         ${place.endereco ? `<p>${esc(place.endereco)}</p>` : ''}
@@ -620,10 +624,30 @@ function renderPlaces(state, c) {
     })
     .join('')
   const empty = places.length ? cards : '<p class="card">Nenhum lugar nesse filtro.</p>'
+  const laterCards = savedLater
+    .map((place) => {
+      const house = routesFromHouse(state.privado, place)
+      return `<article class="card ${catClass(place.categoria)}" id="place-${esc(place.id)}">
+        <p class="kicker">${esc(CAT[place.categoria] || place.categoria)} ${esc(place.emoji || '')}</p>
+        <p><span class="chip chip-soft">Fora da Programação</span></p>
+        <h2>${esc(titleCasePt(place.nome))}</h2>
+        <p class="fine">${esc(distanceLine(place.da_casa))}</p>
+        ${place.endereco ? `<p>${esc(place.endereco)}</p>` : ''}
+        ${place.obs ? `<p class="fine">${esc(place.obs)}</p>` : ''}
+        ${mapButtons(place.rotas, house ? 'Da Onde Você Está' : '')}
+        ${house ? mapButtons(house, 'Saindo da Casa') : ''}
+        ${safeUrl(place.site) ? `<p><a href="${esc(safeUrl(place.site))}" target="_blank" rel="noopener noreferrer">Site</a></p>` : ''}
+      </article>`
+    })
+    .join('')
+  const later = savedLater.length
+    ? `<h2 class="chegar-cat">Opções para Incluir Depois (Fora da Programação)</h2>${laterCards}`
+    : ''
   return `<div class="title-row">${img(STICK.estrela)}<h1>Lugares</h1></div>
     <p>${esc(PEAK)} A distância é a partir da casa. Os botões de rota abrem a partir de onde você está.${state.privado ? ' Com o modo família aberto, também aparece a rota saindo da casa.' : ' A rota saindo da casa abre no modo família.'}</p>
     <div class="filters" aria-label="Filtros">${chips}</div>
-    ${empty}`
+    ${empty}
+    ${later}`
 }
 
 function renderInstall(state, force) {
@@ -935,6 +959,7 @@ function renderChegarCard(local, state) {
   const copied = state.chegarCopied === local.endereco
   return `<article class="card cat-viagem">
     <p class="kicker">${esc(local.subtitulo || '')}</p>
+    ${local.fora_da_programacao ? '<p><span class="chip chip-soft">Fora da Programação</span></p>' : ''}
     <h3>${esc(local.nome)}</h3>
     <p class="addr">${esc(local.endereco)}</p>
     <p class="chegar-meta"><strong>${esc(formatDist(local.distancia_km, local.distancia_mi))}</strong> · ${esc(local.tempo_carro)}</p>

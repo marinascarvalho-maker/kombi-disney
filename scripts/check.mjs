@@ -158,7 +158,11 @@ assert.equal(JSON.stringify(viagem).includes('rotas_ate_casa'), false)
 assert.equal(JSON.stringify(viagem).includes('lembretes_privados'), false)
 
 assert.equal(chegar.titulo, 'Como Chegar')
-assert.equal(chegar.categorias.length, 6)
+assert.equal(chegar.categorias.length, 7)
+assert.equal(chegar.categorias.at(-1).categoria, 'Opções para Incluir Depois (Fora da Programação)')
+assert.equal(JSON.stringify(viagem).includes('Texas de Brazil'), false)
+assert.equal(JSON.stringify(chegar).includes('Texas de Brazil'), false)
+assert.equal(viagem.lugares.some((place) => place.nome.includes('Boteco do Manolo')), true)
 assert.deepEqual(
   chegar.categorias.map((cat) => cat.categoria),
   [
@@ -168,6 +172,7 @@ assert.deepEqual(
     'Mercados e Conveniência Mais Perto',
     'Lojas Mais Perto',
     'Outros Locais da Viagem',
+    'Opções para Incluir Depois (Fora da Programação)',
   ],
 )
 const locaisChegar = chegar.categorias.flatMap((cat) => cat.locais)
