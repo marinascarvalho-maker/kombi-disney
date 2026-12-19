@@ -221,18 +221,12 @@ a { color: #7EC8FF; font-weight: 800; }
   border-radius: 20px;
   box-shadow: var(--shadow);
 }
-.poster-wrap {
-  display: flex;
-  justify-content: center;
-  background: #000000;
-  margin: 0 0 12px;
-}
 .poster {
   display: block;
-  width: auto;
+  width: calc(100% + 28px);
+  max-width: none;
   height: auto;
-  max-height: 184px;
-  max-width: 100%;
+  margin: 0 -14px 12px;
   object-fit: contain;
   background: #000000;
 }

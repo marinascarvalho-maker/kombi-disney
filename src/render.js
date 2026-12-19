@@ -509,7 +509,7 @@ function renderHoje(state, c) {
     : ''
   const selector = renderProgSwitch(state)
 
-  const poster = `<div class="poster-wrap"><img class="poster" src="${esc(asset('kombi-disney-header.jpg'))}" alt="Kombi Disney" /></div>`
+  const poster = `<img class="poster" src="${esc(asset('kombi-disney-banner.jpg'))}" alt="Kombi Disney" />`
   if (state.progGeral) return `${poster}${selector}${renderProgramacaoGeral(state)}`
   return `${poster}${selector}${hero}${slim}${shortcut}${upcoming}${revisit}${renderSchedule(day, state, c)}`
 }
