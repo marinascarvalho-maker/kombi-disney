@@ -58,6 +58,8 @@ const PERIODO = {
   antes: 'Antes',
   dia: 'De dia',
   almoço: 'Almoço',
+  'fim da tarde': 'Fim da Tarde',
+  'fim do dia': 'Fim do Dia',
 }
 const DOTS = ['#F46FB0', '#4FA8F0', '#FFD43B', '#3CC6C9', '#A98BE8', '#8ED23F']
 const PEAK = 'Tempos de carro sem trânsito. No pico, conte mais 20% a 40%.'
@@ -118,6 +120,7 @@ export function pageTitle(state) {
   if (state.view === 'lembretes') return 'Lembretes · Kombi Disney'
   if (state.view === 'pessoas') return 'A Turma · Kombi Disney'
   if (state.view === 'casa') return 'Modo Família · Kombi Disney'
+  if (state.view === 'hoje' && state.progGeral) return 'Programação Geral · Kombi Disney'
   if (c.phase.phase === 'antes') return `${titleCasePt(countdownLabel(c.phase.faltam))} · Kombi Disney`
   if (c.phase.phase === 'depois') return 'Viagem Concluída · Kombi Disney'
   return `Dia ${c.diaNum} de ${c.total} · Kombi Disney`
@@ -195,7 +198,6 @@ function reminderModels(data, todayISO, done) {
       return { ...item, id, urgency, done: done.has(id) }
     })
     .sort((a, b) => {
-      if (a.done !== b.done) return a.done ? 1 : -1
       if (RANK[a.urgency] !== RANK[b.urgency]) return RANK[a.urgency] - RANK[b.urgency]
       return String(a.data).localeCompare(String(b.data))
     })
@@ -499,12 +501,68 @@ function renderHoje(state, c) {
 
   const upcoming =
     c.phase.phase === 'antes' && onFocus
-      ? `<section class="card"><h2>Enquanto a Kombi Não Sai</h2>${renderChecks(reminderModels(state.data, c.todayISO, state.done).filter((item) => !item.done).slice(0, 4), 'data-done')}<button type="button" class="text-btn" data-nav="lembretes">Ver Todos os Lembretes</button></section>${renderInstall(state, false)}<h2 class="day-name">Primeiro Dia · ${esc(titleCasePt(day.titulo))}</h2>`
+      ? `${renderInstall(state, false)}<h2 class="day-name">Primeiro Dia · ${esc(titleCasePt(day.titulo))}</h2>`
       : ''
 
   const revisit = c.phase.phase === 'depois' && onFocus ? `<h2 class="day-name">Último Dia · ${esc(titleCasePt(day.titulo))}</h2>` : ''
+  const shortcut = onFocus
+    ? '<p class="prog-shortcut"><button type="button" class="btn-red" data-prog="geral">Ver Programação Geral</button></p>'
+    : ''
+  const selector = renderProgSwitch(state)
 
-  return `${hero}${slim}${upcoming}${revisit}${renderSchedule(day, state, c)}`
+  if (state.progGeral) return `${selector}${renderProgramacaoGeral(state)}`
+  return `${selector}${hero}${slim}${shortcut}${upcoming}${revisit}${renderSchedule(day, state, c)}`
+}
+
+function renderProgSwitch(state) {
+  const geral = Boolean(state.progGeral)
+  return `<div class="prog-switch" role="tablist" aria-label="Modo da Programação">
+    <button type="button" role="tab" data-prog="dia" aria-selected="${geral ? 'false' : 'true'}">Por Dia</button>
+    <button type="button" role="tab" data-prog="geral" aria-selected="${geral ? 'true' : 'false'}">Programação Geral</button>
+  </div>`
+}
+
+function periodoBloco(periodo) {
+  if (periodo === 'antes' || periodo === 'manhã') return 'Manhã'
+  if (periodo === 'noite' || periodo === 'fim do dia') return 'Noite'
+  return 'Tarde'
+}
+
+function renderProgramacaoGeral(state) {
+  const days = state.data.dias.map((day) => {
+    const look = day.look_do_dia
+    const groups = { Manhã: [], Tarde: [], Noite: [] }
+    for (const item of day.itens || []) groups[periodoBloco(item.periodo)].push(item)
+    const blocks = ['Manhã', 'Tarde', 'Noite']
+      .filter((name) => groups[name].length)
+      .map((name) => {
+        const rows = groups[name].map((item) => {
+          const when = item.hora ? fmtClock(item.hora) : PERIODO[item.periodo] || name
+          return `<li class="prog-item">
+            <time>${esc(when)}</time>
+            <div>
+              <p class="prog-name">${esc(item.emoji || '')} ${esc(titleCasePt(item.nome))}</p>
+              <div class="chips">
+                ${item.status ? `<span class="chip ${statusClass(item.status)}">${esc(statusLabel(item.status))}</span>` : ''}
+                ${item.ingresso ? `<span class="chip ${ingressoClass(item.ingresso)}">${esc(ingressoLabel(item.ingresso))}</span>` : ''}
+              </div>
+            </div>
+          </li>`
+        }).join('')
+        return `<h3>${name}</h3><ul class="prog-list">${rows}</ul>`
+      })
+      .join('')
+    const lookText = look ? `${look.emoji || ''} ${titleCasePt(look.texto || '')}`.trim() : 'Livre'
+    return `<article class="card prog-day">
+      <p class="kicker">${esc(cap(formatLong(day.data, { year: false })))}</p>
+      <h2>${esc(titleCasePt(day.titulo))}</h2>
+      <p class="look"><span>Look do Dia</span>${esc(lookText)}</p>
+      ${blocks}
+    </article>`
+  }).join('')
+  return `<div class="title-row">${img(STICK.feliz)}<h1>Programação Geral</h1></div>
+    <p>Do dia 26/12 ao dia 07/01, em sequência.</p>
+    ${days}`
 }
 
 function relevantHour(place, todayISO) {

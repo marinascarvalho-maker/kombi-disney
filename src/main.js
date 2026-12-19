@@ -20,6 +20,7 @@ const state = {
   chegarCopied: '',
   icons: {},
   view: 'hoje',
+  progGeral: false,
   lemTab: 'lembretes',
   dayIndex: 0,
   filter: 'todos',
@@ -132,7 +133,7 @@ function render({ force = false } = {}) {
   const searchFocused = document.activeElement?.id === 'busca-chegar'
   const selStart = searchFocused ? search.selectionStart : null
   const selEnd = searchFocused ? search.selectionEnd : null
-  const key = [state.view, state.dayIndex, state.lemTab, state.filter, state.chegarFilter, state.personId, state.privado ? 1 : 0].join('|')
+  const key = [state.view, state.progGeral ? 1 : 0, state.dayIndex, state.lemTab, state.filter, state.chegarFilter, state.personId, state.privado ? 1 : 0].join('|')
   const scroller = document.querySelector('.content')
   const keep = key === renderKey && scroller
   const y = keep ? scroller.scrollTop : 0
@@ -287,7 +288,7 @@ function onClick(event) {
     event.preventDefault()
     return
   }
-  const target = event.target.closest('[data-nav], [data-day], [data-delta], [data-filter], [data-chegar-filter], [data-person], [data-done], [data-mala], [data-pdone], [data-lem], [data-ics], [data-lock], [data-install], [data-dismiss-install], [data-reload], [data-xl], [data-copy], [data-copy-endereco], [data-focus-place], [data-show-code], [data-unlock]')
+  const target = event.target.closest('[data-nav], [data-day], [data-delta], [data-filter], [data-chegar-filter], [data-prog], [data-person], [data-done], [data-mala], [data-pdone], [data-lem], [data-ics], [data-lock], [data-install], [data-dismiss-install], [data-reload], [data-xl], [data-copy], [data-copy-endereco], [data-focus-place], [data-show-code], [data-unlock]')
   if (!target || !state.data) {
     if (target?.hasAttribute('data-reload')) location.reload()
     return
@@ -303,6 +304,13 @@ function onClick(event) {
   if (target.dataset.nav) {
     if (VIEWS.includes(target.dataset.nav)) state.view = target.dataset.nav
     if (target.dataset.lem) state.lemTab = target.dataset.lem
+    if (target.dataset.nav === 'hoje') state.progGeral = false
+    render({ force: true })
+    return
+  }
+  if (target.dataset.prog) {
+    state.view = 'hoje'
+    state.progGeral = target.dataset.prog === 'geral'
     render({ force: true })
     return
   }
@@ -316,6 +324,7 @@ function onClick(event) {
     state.dayIndex = Number(target.dataset.day)
     clampDay()
     state.view = 'hoje'
+    state.progGeral = false
     render({ force: true })
     return
   }
@@ -430,7 +439,7 @@ function onChange(event) {
 
 function onTouchStart(event) {
   touch = null
-  if (state.view !== 'hoje') return
+  if (state.view !== 'hoje' || state.progGeral) return
   if (event.target.closest('.days, .tabbar, input, textarea, select, a, button')) return
   const point = event.changedTouches[0]
   touch = { x: point.clientX, y: point.clientY }

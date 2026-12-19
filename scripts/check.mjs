@@ -17,6 +17,7 @@ const inicio = viagem.viagem.inicio
 const fim = viagem.viagem.fim
 
 assert.equal(viagem.dias.length, 13)
+assert.equal(viagem.lembretes.some((item) => /visto/i.test(item.texto || '')), false)
 assert.equal(viagem.participantes.length, 15)
 assert.equal(viagem.lugares.length, 32)
 assert.equal(inicio, '2026-12-26')

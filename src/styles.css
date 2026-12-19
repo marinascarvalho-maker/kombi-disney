@@ -427,6 +427,7 @@ details.fonte summary { min-height: 44px; display: flex; align-items: center; fo
   color: var(--ink);
 }
 .check.is-on .box { background: var(--verde); color: var(--ink); border-color: var(--verde); }
+.check.is-on .check-text { text-decoration: line-through; opacity: 0.72; }
 .check-when { display: block; font-size: 0.82rem; font-weight: 800; color: color-mix(in srgb, var(--ink) 75%, white); }
 .tag-atrasado { color: var(--vermelho); }
 .group-label {
@@ -475,6 +476,47 @@ details.fonte summary { min-height: 44px; display: flex; align-items: center; fo
 .flights li { padding: 8px 0; border-bottom: 2px solid var(--tint-rosa); }
 .rules { padding-left: 18px; }
 .callout { background: var(--tint-amarelo); }
+.prog-switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 0 0 12px;
+}
+.prog-switch button {
+  min-height: 48px;
+  border: 0;
+  border-radius: 16px;
+  background: #fff;
+  color: var(--ink);
+  font-weight: 800;
+  box-shadow: var(--shadow);
+}
+.prog-switch button[aria-selected="true"] {
+  background: var(--tint-rosa);
+  box-shadow: inset 0 -4px 0 var(--rosa), var(--shadow);
+}
+.prog-shortcut { margin: 0 0 12px; }
+.prog-shortcut .btn-red { width: 100%; }
+.prog-day h2 { margin-bottom: 8px; }
+.prog-day h3 {
+  margin: 12px 0 4px;
+  font-family: Fredoka, Nunito, sans-serif;
+  font-size: 1rem;
+}
+.prog-list { list-style: none; margin: 0; padding: 0; }
+.prog-item {
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 8px;
+  padding: 8px 0;
+  border-top: 2px solid color-mix(in srgb, var(--ink) 8%, var(--cream));
+}
+.prog-item time {
+  font-family: Fredoka, Nunito, sans-serif;
+  font-weight: 700;
+  color: var(--rosa);
+}
+.prog-name { margin: 0; font-weight: 800; }
 .chegar-base h2 { font-size: 1.05rem; }
 .chegar-cat { margin: 16px 0 8px; font-family: Fredoka, Nunito, sans-serif; }
 .chegar-meta { margin: 6px 0; }
