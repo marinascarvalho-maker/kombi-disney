@@ -555,7 +555,7 @@ function renderProgramacaoGeral(state) {
     const lookText = look ? `${look.emoji || ''} ${titleCasePt(look.texto || '')}`.trim() : 'Livre'
     const tone = (index + 1) % 2 === 1 ? 'prog-day-odd' : 'prog-day-even'
     return `<article class="card prog-day ${tone}">
-      <p class="kicker">${esc(cap(formatLong(day.data, { year: false })))}</p>
+      <p class="prog-date">${esc(titleCasePt(formatLong(day.data, { year: false })))}</p>
       <h2>${esc(titleCasePt(day.titulo))}</h2>
       <p class="look"><span>Look do Dia</span>${esc(lookText)}</p>
       ${blocks}

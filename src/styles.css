@@ -515,7 +515,19 @@ details.fonte summary { min-height: 44px; display: flex; align-items: center; fo
 .prog-shortcut .btn-red { width: 100%; }
 .prog-day-odd { background: #12141B; border-color: #2C3140; }
 .prog-day-even { background: #232736; border-color: #3C4358; }
-.prog-day h2 { margin-bottom: 8px; }
+.prog-date {
+  display: inline-block;
+  margin: 0 0 8px;
+  padding: 6px 12px;
+  border-radius: 14px;
+  background: #FFD426;
+  color: #1A1400;
+  font-family: Fredoka, Nunito, sans-serif;
+  font-size: 23px;
+  font-weight: 800;
+  line-height: 1.15;
+}
+.prog-day h2 { margin-bottom: 8px; color: #fff; font-size: 1.2rem; }
 .prog-day h3 {
   margin: 12px 0 4px;
   font-family: Fredoka, Nunito, sans-serif;
@@ -524,7 +536,7 @@ details.fonte summary { min-height: 44px; display: flex; align-items: center; fo
 .prog-list { list-style: none; margin: 0; padding: 0; }
 .prog-item {
   display: grid;
-  grid-template-columns: 64px 1fr;
+  grid-template-columns: 7.4rem 1fr;
   gap: 8px;
   padding: 8px 0;
   border-top: 2px solid color-mix(in srgb, var(--ink) 8%, var(--cream));
@@ -533,6 +545,8 @@ details.fonte summary { min-height: 44px; display: flex; align-items: center; fo
   font-family: Fredoka, Nunito, sans-serif;
   font-weight: 700;
   color: var(--rosa);
+  white-space: nowrap;
+  min-width: 7.4rem;
 }
 .prog-name { margin: 0; font-weight: 800; }
 .chegar-base h2 { font-size: 1.05rem; }
