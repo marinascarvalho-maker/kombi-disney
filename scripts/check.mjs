@@ -118,16 +118,18 @@ for (const day of viagem.dias) {
 const lookByDate = Object.fromEntries(viagem.dias.map((day) => [day.data, day.look_do_dia?.texto]))
 assert.equal(lookByDate['2026-12-26'], 'Todo Mundo de Preto: Camisa ou Moletom Preto, Fardinha da Viagem')
 assert.equal(lookByDate['2026-12-28'], 'Todo Mundo de Off-White (ou Off-White com Vermelho)')
-assert.equal(lookByDate['2027-01-07'], 'Todo Mundo de Preto: Camisa ou Moletom Preto, Fardinha da Viagem')
-assert.equal(lookByDate['2027-01-02'], 'Todo Mundo de Verde — Temática de Natal / Grinch')
-assert.equal(lookByDate['2027-01-03'], 'Looks Inspirados na Grifinória: Vinho, Cinza e Amarelo ou Dourado')
-assert.equal(lookByDate['2027-01-05'], 'Todos de Toy Story')
+for (const day of viagem.dias) {
+  if (day.data === '2026-12-26' || day.data === '2026-12-28') continue
+  assert.equal(day.look_do_dia?.texto, 'Livre', day.data)
+}
 assert.match(viagem.compras.roupa_do_dia, /preto/)
 assert.match(viagem.compras.roupa_do_dia, /off-white/)
-assert.match(viagem.compras.roupa_do_dia, /Grifinória/)
-assert.equal(JSON.stringify(viagem).includes('Minions'), false)
+assert.match(viagem.compras.roupa_do_dia, /livre/)
+assert.equal(viagem.compras.roupa_do_dia.includes('Grifinória'), false)
 assert.equal(viagem.compras.roupa_do_dia.includes('Toy Story'), false)
 assert.equal(viagem.compras.roupa_do_dia.includes('Grinch'), false)
+assert.equal(JSON.stringify(viagem.dias.map((day) => day.look_do_dia)).includes('Toy Story'), false)
+assert.equal(JSON.stringify(viagem.dias.map((day) => day.look_do_dia)).includes('Grifinória'), false)
 
 assert.equal(enc.alg, 'AES-GCM')
 assert.equal(enc.kdf, 'PBKDF2')

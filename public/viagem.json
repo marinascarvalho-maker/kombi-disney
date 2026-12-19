@@ -925,8 +925,8 @@
    "titulo": "Islands of Adventure",
    "tipo": "parque",
    "look_do_dia": {
-    "texto": "Todo Mundo de Verde — Temática de Natal / Grinch",
-    "emoji": "💚"
+    "texto": "Livre",
+    "emoji": "👕"
    },
    "itens": [
     {
@@ -958,9 +958,7 @@
      "status": "CONFIRMADO"
     }
    ],
-   "lembretes_do_dia": [
-    "Dia do Verde, Temática de Natal 💚"
-   ],
+   "lembretes_do_dia": [],
    "clima_normal": {
     "dia": "02/01",
     "max_media": 22.5,
@@ -982,8 +980,8 @@
    "titulo": "Universal Studios",
    "tipo": "parque",
    "look_do_dia": {
-    "texto": "Looks Inspirados na Grifinória: Vinho, Cinza e Amarelo ou Dourado",
-    "emoji": "🦁"
+    "texto": "Livre",
+    "emoji": "👕"
    },
    "itens": [
     {
@@ -1170,8 +1168,8 @@
    "titulo": "Crayola + Jollywood Nights",
    "tipo": "parque",
    "look_do_dia": {
-    "texto": "Todos de Toy Story",
-    "emoji": "🤠"
+    "texto": "Livre",
+    "emoji": "👕"
    },
    "itens": [
     {
@@ -1399,8 +1397,8 @@
    "titulo": "Volta pra Casa",
    "tipo": "viagem",
    "look_do_dia": {
-    "texto": "Todo Mundo de Preto: Camisa ou Moletom Preto, Fardinha da Viagem",
-    "emoji": "🖤"
+    "texto": "Livre",
+    "emoji": "👕"
    },
    "itens": [
     {
@@ -2694,7 +2692,7 @@
     ]
    }
   ],
-  "roupa_do_dia": "A única camisa padrão da viagem é a fardinha preta: em 26/12 e 07/01, todo mundo de preto, com camisa ou moletom preto. Magic Kingdom, em 28/12: todo mundo de off-white, ou off-white com vermelho. Islands of Adventure, em 02/01: todo mundo de verde, com temática de Natal. Universal Studios, em 03/01: looks inspirados nas cores da Grifinória — vinho, cinza e amarelo ou dourado."
+  "roupa_do_dia": "Só há dois looks combinados. Na ida, em 26/12: todo mundo de preto, com camisa ou moletom preto, a fardinha da viagem. No Magic Kingdom, em 28/12: todo mundo de off-white, ou off-white com vermelho. Nos demais dias, inclusive na volta em 07/01, o look é livre."
  },
  "opcoes_extras": [
   {
