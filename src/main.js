@@ -118,7 +118,7 @@ function clampDay() {
   if (state.dayIndex < 0) state.dayIndex = 0
 }
 
-function render({ force = false } = {}) {
+function render({ force = false, anchorDays = false } = {}) {
   if (!state.data) {
     document.getElementById('app').innerHTML = renderFatal('Sem internet e sem cópia salva neste celular.')
     document.title = 'Kombi Disney'
@@ -136,11 +136,20 @@ function render({ force = false } = {}) {
   const key = [state.view, state.progGeral ? 1 : 0, state.dayIndex, state.lemTab, state.filter, state.chegarFilter, state.personId, state.privado ? 1 : 0].join('|')
   const scroller = document.querySelector('.content')
   const keep = key === renderKey && scroller
-  const y = keep ? scroller.scrollTop : 0
+  const y = keep || anchorDays ? scroller?.scrollTop || 0 : 0
+  const daysBar = anchorDays ? document.querySelector('.days-wrap') : null
+  const beforeTop = daysBar ? daysBar.getBoundingClientRect().top : null
   document.getElementById('app').innerHTML = renderApp(state)
   renderKey = key
   const next = document.querySelector('.content')
-  if (keep && next) next.scrollTop = y
+  if ((keep || anchorDays) && next) next.scrollTop = y
+  if (anchorDays && beforeTop != null && next) {
+    const afterBar = document.querySelector('.days-wrap')
+    if (afterBar) {
+      const afterTop = afterBar.getBoundingClientRect().top
+      next.scrollTop += afterTop - beforeTop
+    }
+  }
   if (searchFocused) {
     const nextSearch = document.getElementById('busca-chegar')
     if (nextSearch) {
@@ -177,7 +186,7 @@ function shiftDay(delta) {
   if (next < 0 || next >= state.data.dias.length) return
   state.dayIndex = next
   state.view = 'hoje'
-  render({ force: true })
+  render({ force: true, anchorDays: true })
 }
 
 let unlockGen = 0
@@ -325,7 +334,7 @@ function onClick(event) {
     clampDay()
     state.view = 'hoje'
     state.progGeral = false
-    render({ force: true })
+    render({ force: true, anchorDays: true })
     return
   }
   if (target.dataset.delta) {

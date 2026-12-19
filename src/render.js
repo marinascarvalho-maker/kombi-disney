@@ -426,8 +426,8 @@ function renderSchedule(day, state, c) {
   const items = day.itens.map((item, i) => renderItem(item, i, day, state, c, marks)).join('')
   const last = state.data.dias.length - 1
   return `${look ? `<p class="look"><span>Look do Dia</span>${esc(look.emoji || '')} ${esc(titleCasePt(look.texto || ''))}</p>` : ''}
-    ${renderWeather(day, state)}
     ${renderDayChips(state, c)}
+    ${renderWeather(day, state)}
     ${you}
     ${notes ? `<ul class="notes">${notes}</ul>` : ''}
     ${items}
@@ -509,7 +509,7 @@ function renderHoje(state, c) {
     : ''
   const selector = renderProgSwitch(state)
 
-  const poster = `<img class="poster" src="${esc(asset('kombi-disney-poster.jpg'))}" alt="Kombi Disney" />`
+  const poster = `<div class="poster-wrap"><img class="poster" src="${esc(asset('kombi-disney-header.jpg'))}" alt="Kombi Disney" /></div>`
   if (state.progGeral) return `${poster}${selector}${renderProgramacaoGeral(state)}`
   return `${poster}${selector}${hero}${slim}${shortcut}${upcoming}${revisit}${renderSchedule(day, state, c)}`
 }
