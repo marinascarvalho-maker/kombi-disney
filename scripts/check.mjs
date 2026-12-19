@@ -191,7 +191,16 @@ for (const [data, nome] of [
   assert.equal(day.itens.some((item) => item.nome === nome && item.status === 'SUGESTÃO'), true, data)
 }
 const sw = readFileSync('scripts/build-sw.mjs', 'utf8')
-assert.match(sw, /kombi-v3-/)
+assert.match(sw, /kombi-v4-/)
+const indexHtml = readFileSync('index.html', 'utf8')
+assert.match(indexHtml, /https:\/\/marinascarvalho-maker\.github\.io\/kombi-disney\/kombi-apple-icon-v4\.png/)
+assert.match(indexHtml, /apple-touch-icon-precomposed/)
+assert.match(indexHtml, /icon-192\.png\?v=4/)
+assert.equal(readFileSync('public/kombi-apple-icon-v4.png').equals(readFileSync('public/apple-touch-icon.png')), true)
+for (const manifestPath of ['public/manifest.webmanifest', 'public/manifest.json']) {
+  const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'))
+  assert.equal(manifest.icons.every((icon) => String(icon.src).includes('?v=4')), true, manifestPath)
+}
 assert.equal(JSON.stringify(viagem).includes('kombi2026'), false)
 assert.equal(JSON.stringify(viagem).includes('modo família (código)'), false)
 const renderSrc = readFileSync('src/render.js', 'utf8')
