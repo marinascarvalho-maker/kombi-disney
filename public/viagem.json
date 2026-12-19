@@ -23,7 +23,7 @@
   "fim": "2027-01-07",
   "cidade_base": "Clermont, FL (Windsor Cay)",
   "total_pessoas": 15,
-  "nota_privacidade": "Telefones da família e da agência e lembretes ligados a documentos ficam no modo família. O endereço da casa e as rotas estão em Como Chegar."
+  "nota_privacidade": "O endereço da casa e as rotas estão em Como Chegar e na aba Casa."
  },
  "grupos": {
   "familia-marina": "Família da Marina",
@@ -202,7 +202,7 @@
   "nome": "Casa em Clermont (Windsor Cay)",
   "check_in": "a partir das 16:00 de 26/12",
   "check_out": "até 10:00 de 07/01",
-  "entrada": "autoatendimento por código (no modo família)",
+  "entrada": "autoatendimento na chegada",
   "destaques": [
    "10 quartos, 8 banheiros",
    "piscina privativa telada (aquecimento opcional, US$ 35/dia, pedir com 48 h, mín. 2 dias)",
@@ -299,7 +299,7 @@
      "lugar": null,
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Check-in a partir das 16h (autoatendimento). Endereço e instruções no modo família (código).",
+     "detalhe": "Check-in a partir das 16h (autoatendimento). Endereço e rotas em Como Chegar e na aba Casa.",
      "link": null,
      "periodo": "noite",
      "nome": "Check-in na casa em Clermont",

@@ -4,7 +4,6 @@ import '@fontsource/nunito/latin-800.css'
 import '@fontsource/fredoka/latin-600.css'
 import '@fontsource/fredoka/latin-700.css'
 import './styles.css'
-import { decryptJson } from './lib/crypto.js'
 import { buildIcs, downloadText, eventsFromDay, eventsFromReminders } from './lib/ics.js'
 import { asset } from './lib/text.js'
 import { orlandoNow, orlandoWallToDate, tripPhase } from './lib/time.js'
@@ -124,10 +123,6 @@ function render({ force = false, anchorDays = false } = {}) {
     document.title = 'Kombi Disney'
     return
   }
-  if (!force && document.activeElement?.id === 'codigo') {
-    state.deferred = true
-    return
-  }
   state.deferred = false
   const search = document.getElementById('busca-chegar')
   const searchFocused = document.activeElement?.id === 'busca-chegar'
@@ -189,78 +184,6 @@ function shiftDay(delta) {
   render({ force: true, anchorDays: true })
 }
 
-let unlockGen = 0
-async function unlock(code, remember) {
-  const trimmed = String(code || '').trim()
-  const gen = ++unlockGen
-  if (!trimmed) {
-    state.unlockError = 'Digite o código da família.'
-    render({ force: true })
-    return
-  }
-  state.unlocking = true
-  state.unlockError = ''
-  render({ force: true })
-  await new Promise((resolve) => setTimeout(resolve, 40))
-  try {
-    const res = await fetch(asset('privado.enc.json'))
-    if (!res.ok) throw new Error('arquivo')
-    const data = await decryptJson(await res.json(), trimmed)
-    if (gen !== unlockGen) return
-    if (!data?.casa?.endereco) throw new Error('formato')
-    state.privado = data
-    state.unlockError = ''
-    ssSet('kombi-sessao', trimmed)
-    if (remember) lsSet('kombi-codigo', trimmed)
-    else lsDel('kombi-codigo')
-  } catch (error) {
-    if (gen !== unlockGen) return
-    state.privado = null
-    state.unlockError = error?.name === 'OperationError'
-      ? 'Esse código não abriu. Tenta de novo.'
-      : 'Não consegui abrir o cofre. Confere a internet e tenta de novo.'
-  } finally {
-    if (gen === unlockGen) {
-      state.unlocking = false
-      render({ force: true })
-    }
-  }
-}
-
-async function silentUnlock() {
-  const code = ssGet('kombi-sessao') || lsGet('kombi-codigo')
-  if (!code) return
-  if (state.view === 'casa') {
-    state.unlocking = true
-    render({ force: true })
-  }
-  try {
-    const res = await fetch(asset('privado.enc.json'))
-    if (!res.ok) throw new Error('arquivo')
-    const data = await decryptJson(await res.json(), code)
-    if (!data?.casa?.endereco) throw new Error('formato')
-    state.privado = data
-  } catch (error) {
-    state.privado = null
-    if (error?.name === 'OperationError' || error?.message === 'formato') {
-      ssDel('kombi-sessao')
-      lsDel('kombi-codigo')
-    }
-  } finally {
-    state.unlocking = false
-    render({ force: true })
-  }
-}
-
-function lock() {
-  state.privado = null
-  state.copied = ''
-  state.unlockError = ''
-  ssDel('kombi-sessao')
-  lsDel('kombi-codigo')
-  render({ force: true })
-}
-
 async function copyText(text, onDone) {
   if (!text) return
   try {
@@ -281,7 +204,8 @@ async function copyText(text, onDone) {
 }
 
 async function copyAddress() {
-  await copyText(state.privado?.casa?.endereco || '', (result) => {
+  const endereco = state.chegar?.origem?.endereco || '16284 St Martin St, Clermont, FL 34714, USA'
+  await copyText(endereco, (result) => {
     state.copied = result
   })
 }
@@ -297,17 +221,9 @@ function onClick(event) {
     event.preventDefault()
     return
   }
-  const target = event.target.closest('[data-nav], [data-day], [data-delta], [data-filter], [data-chegar-filter], [data-prog], [data-person], [data-done], [data-mala], [data-pdone], [data-lem], [data-ics], [data-lock], [data-install], [data-dismiss-install], [data-reload], [data-xl], [data-copy], [data-copy-endereco], [data-focus-place], [data-show-code], [data-unlock]')
+  const target = event.target.closest('[data-nav], [data-day], [data-delta], [data-filter], [data-chegar-filter], [data-prog], [data-person], [data-done], [data-mala], [data-pdone], [data-lem], [data-ics], [data-install], [data-dismiss-install], [data-reload], [data-xl], [data-copy], [data-copy-endereco], [data-focus-place]')
   if (!target || !state.data) {
     if (target?.hasAttribute('data-reload')) location.reload()
-    return
-  }
-  if (target.hasAttribute('data-show-code')) {
-    const input = document.querySelector('#codigo')
-    if (!input) return
-    const show = input.type === 'password'
-    input.type = show ? 'text' : 'password'
-    target.textContent = show ? 'Esconder' : 'Mostrar'
     return
   }
   if (target.dataset.nav) {
@@ -381,14 +297,6 @@ function onClick(event) {
     if (day) downloadText(`kombi-${day.data}.ics`, buildIcs(eventsFromDay(day), day.titulo))
     return
   }
-  if (target.dataset.ics === 'priv' && state.privado) {
-    downloadText('kombi-familia.ics', buildIcs(eventsFromReminders(state.privado.lembretes_privados), 'Kombi Disney família'))
-    return
-  }
-  if (target.hasAttribute('data-lock')) {
-    lock()
-    return
-  }
   if (target.hasAttribute('data-copy')) {
     copyAddress()
     return
@@ -422,22 +330,11 @@ function onClick(event) {
     render({ force: true })
     return
   }
-  if (target.hasAttribute('data-unlock')) {
-    const form = document.getElementById('unlock-form')
-    if (!form) return
-    const data = new FormData(form)
-    unlock(String(data.get('codigo') || ''), data.get('lembrar') === 'on')
-    return
-  }
   if (target.hasAttribute('data-reload')) location.reload()
 }
 
 function onSubmit(event) {
-  const form = event.target
-  if (!(form instanceof HTMLFormElement) || form.id !== 'unlock-form') return
-  event.preventDefault()
-  const data = new FormData(form)
-  unlock(String(data.get('codigo') || ''), data.get('lembrar') === 'on')
+  if (event.target instanceof HTMLFormElement) event.preventDefault()
 }
 
 function onChange(event) {
@@ -566,14 +463,6 @@ function bind() {
     if (state.deferred) render({ force: true })
   })
   document.addEventListener('keydown', (event) => {
-    if (event.key === 'Enter' && event.target?.id === 'codigo') {
-      event.preventDefault()
-      const form = document.getElementById('unlock-form')
-      if (!form) return
-      const data = new FormData(form)
-      unlock(String(data.get('codigo') || ''), data.get('lembrar') === 'on')
-      return
-    }
     if (!state.data || state.view !== 'hoje') return
     const tag = document.activeElement?.tagName
     if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return
@@ -639,7 +528,6 @@ async function boot() {
     }
     render({ force: true })
     loadWeather()
-    silentUnlock()
   } catch {
     document.getElementById('app').innerHTML = renderFatal(
       'Não consegui abrir o roteiro. Conecta na internet e tenta de novo.',

@@ -122,7 +122,7 @@ export function pageTitle(state) {
   if (state.view === 'chegar') return 'Como Chegar · Kombi Disney'
   if (state.view === 'lembretes') return 'Lembretes · Kombi Disney'
   if (state.view === 'pessoas') return 'A Turma · Kombi Disney'
-  if (state.view === 'casa') return 'Modo Família · Kombi Disney'
+  if (state.view === 'casa') return 'Casa · Kombi Disney'
   if (state.view === 'hoje' && state.progGeral) return 'Programação Geral · Kombi Disney'
   if (c.phase.phase === 'antes') return `${titleCasePt(countdownLabel(c.phase.faltam))} · Kombi Disney`
   if (c.phase.phase === 'depois') return 'Viagem Concluída · Kombi Disney'
@@ -681,7 +681,7 @@ function renderPlaces(state, c) {
     ? `<h2 class="chegar-cat">Opções para Incluir Depois (Fora da Programação)</h2>${laterCards}`
     : ''
   return `<div class="title-row">${img(STICK.estrela)}<h1>Lugares</h1></div>
-    <p>${esc(PEAK)} A distância é a partir da casa. Os botões de rota abrem a partir de onde você está.${state.privado ? ' Com o modo família aberto, também aparece a rota saindo da casa.' : ' A rota saindo da casa abre no modo família.'}</p>
+    <p>${esc(PEAK)} A distância é a partir da casa. Os botões de rota abrem a partir de onde você está.</p>
     <div class="filters" aria-label="Filtros">${chips}</div>
     ${empty}
     ${later}`
@@ -806,7 +806,7 @@ function renderUteis(state, c) {
     </section>
     <section class="card">
       <h2>${esc(titleCasePt(casa.nome || 'A Casa'))}</h2>
-      <p>O endereço fica no modo família.</p>
+      <p>${esc(state.chegar?.origem?.endereco || '16284 St Martin St, Clermont, FL 34714')}</p>
       <p><strong>Check-in:</strong> ${esc(casa.check_in || '')}</p>
       <p><strong>Check-out:</strong> ${esc(casa.check_out || '')}</p>
       ${casa.entrada ? `<p><strong>Entrada:</strong> ${esc(casa.entrada)}</p>` : ''}
@@ -892,84 +892,35 @@ function renderPeople(state, c) {
 }
 
 function renderCasa(state) {
-  if (state.unlocking && !state.privado) {
-    return `<div class="title-row">${img(STICK.luva)}<h1>Modo Família</h1></div><p class="opening" role="status">Abrindo o Cofre…</p>`
-  }
-  if (!state.privado) {
-    return `<div class="title-row">${img(STICK.luva)}<h1>Modo Família</h1></div>
-      <p>O endereço da casa, os telefones e os lembretes particulares ficam trancados neste arquivo cifrado. Digite o código da família.</p>
-      <form id="unlock-form" method="post" action="#" onsubmit="event.preventDefault()">
-        <label class="field" for="codigo">Código da família
-          <span class="row-inline">
-            <input id="codigo" name="codigo" type="password" autocomplete="current-password" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" required ${state.unlockError ? 'aria-invalid="true"' : ''} />
-            <button type="button" class="show-code" data-show-code>Mostrar</button>
-          </span>
-        </label>
-        <label class="checkline"><input type="checkbox" name="lembrar" /> Lembrar Neste Celular</label>
-        <button type="button" class="btn-red" data-unlock ${state.unlocking ? 'disabled' : ''}>Entrar</button>
-        <p class="error" role="alert">${esc(state.unlockError || '')}</p>
-        <p class="fine">O código não vai para nenhum servidor. O site é só um arquivo. Se você pedir para lembrar, ele fica guardado neste aparelho.</p>
-      </form>`
-  }
-  const casa = state.privado.casa || {}
-  const obs = (casa.observacoes || []).map((item) => `<li>${esc(item)}</li>`).join('')
+  const casa = state.data.hospedagem || {}
+  const home = state.chegar?.categorias?.[0]?.locais?.[0]
+  const endereco = home?.endereco || state.chegar?.origem?.endereco || '16284 St Martin St, Clermont, FL 34714, USA'
+  const destaques = (casa.destaques || []).map((item) => `<li>${esc(item)}</li>`).join('')
   const copied =
     state.copied === 'copiado'
       ? '<p role="status">Endereço copiado.</p>'
       : state.copied === 'selecionado'
         ? '<p role="status">Endereço selecionado. Segure para copiar.</p>'
         : ''
-  const places = state.data.lugares || []
-  const selected = places.some((p) => p.id === state.housePlaceId) ? state.housePlaceId : places[0]?.id
-  const place = placeById(state.data, selected)
-  const options = places
-    .map((item) => `<option value="${esc(item.id)}" ${item.id === selected ? 'selected' : ''}>${esc(item.nome)}</option>`)
-    .join('')
-  const contatos = (state.privado.contatos || [])
-    .map((item) => {
-      const tel = safeTel(item.telefone)
-      const phone = item.telefone && tel ? `<a href="${esc(tel)}">${esc(item.telefone)}</a>` : 'Telefone a preencher'
-      return `<li><strong>${esc(item.nome || '')}</strong><br />${phone}${item.obs ? `<br /><span class="fine">${esc(item.obs)}</span>` : ''}</li>`
-    })
-    .join('')
-  const privItems = (state.privado.lembretes_privados || []).map((item) => {
-    const id = stableId('priv-', [item.data, item.texto])
-    return {
-      ...item,
-      id,
-      urgency: reminderUrgency(item.data, orlandoNow(state.now).iso),
-      done: state.privDone.has(id),
-      emoji: '🔒',
-    }
-  })
-  return `<div class="title-row">${img(STICK.luva)}<h1>Modo Família</h1></div>
-    <button type="button" class="btn-ghost" data-lock>Sair e Esquecer o Código</button>
+  const rotas = {
+    google: home?.google_maps_url,
+    waze: home?.waze_url,
+  }
+  return `<div class="title-row">${img(STICK.luva)}<h1>Casa</h1></div>
     <section class="card">
       <h2>${esc(titleCasePt(casa.nome || 'A Casa'))}</h2>
-      <p class="addr">${esc(casa.endereco || '')}</p>
+      <p class="addr">${esc(endereco)}</p>
       <button type="button" class="btn-red" data-copy>Copiar Endereço</button>
       ${copied}
-      ${casa.anfitriao ? `<p><strong>Anfitrião:</strong> ${esc(casa.anfitriao)}</p>` : ''}
-      ${obs ? `<ul>${obs}</ul>` : ''}
+      ${mapButtons(rotas, '')}
+      <p><strong>Check-in:</strong> ${esc(casa.check_in || '')}</p>
+      <p><strong>Check-out:</strong> ${esc(casa.check_out || '')}</p>
+      ${casa.entrada ? `<p><strong>Entrada:</strong> ${esc(casa.entrada)}</p>` : ''}
+      ${casa.estacionamento ? `<p><strong>Estacionamento:</strong> ${esc(casa.estacionamento)}</p>` : ''}
+      ${destaques ? `<ul>${destaques}</ul>` : ''}
     </section>
-    <section class="card">
-      <h2>Voltar pra Casa</h2>
-      ${mapButtons(casa.rotas_ate_casa, '')}
-    </section>
-    <section class="card">
-      <h2>Saindo da Casa</h2>
-      <label class="field" for="destino-casa">Para Onde?
-        <select id="destino-casa" name="destino-casa">${options}</select>
-      </label>
-      ${place ? mapButtons(routesFromHouse(state.privado, place), '') : ''}
-      <p class="fine">${esc(distanceLine(place?.da_casa))}</p>
-    </section>
-    <section class="card"><h2>Contatos</h2><ul>${contatos}</ul></section>
-    <section class="card">
-      <h2>Lembretes Particulares</h2>
-      <button type="button" class="btn-ghost" data-ics="priv">Adicionar ao Calendário</button>
-      ${renderChecks(privItems, 'data-pdone')}
-    </section>`
+    <p class="fine">As rotas até cada lugar da viagem estão em Como Chegar.</p>
+    <button type="button" class="btn-red" data-nav="chegar">Abrir Como Chegar</button>`
 }
 
 function fold(value) {
