@@ -232,7 +232,6 @@ function renderTop(state, c) {
     ? `<p class="sim">Data simulada: ${esc(simText(state.simulated))}. <a href="${esc(clearSim())}">Ver hoje de verdade</a></p>`
     : ''
   return `<header class="top">
-    <img class="logo" src="${esc(asset(LOGO))}" alt="Kombi Disney" width="92" height="92" />
     <div class="top-text">
       <p class="clock" data-clock>${esc(clockText(c))}</p>
       <button type="button" class="who" data-nav="pessoas">${esc(who)}</button>
@@ -510,8 +509,9 @@ function renderHoje(state, c) {
     : ''
   const selector = renderProgSwitch(state)
 
-  if (state.progGeral) return `${selector}${renderProgramacaoGeral(state)}`
-  return `${selector}${hero}${slim}${shortcut}${upcoming}${revisit}${renderSchedule(day, state, c)}`
+  const poster = `<img class="poster" src="${esc(asset('kombi-disney-poster.jpg'))}" alt="Kombi Disney" />`
+  if (state.progGeral) return `${poster}${selector}${renderProgramacaoGeral(state)}`
+  return `${poster}${selector}${hero}${slim}${shortcut}${upcoming}${revisit}${renderSchedule(day, state, c)}`
 }
 
 function renderProgSwitch(state) {

@@ -576,7 +576,6 @@ function bind() {
 }
 
 async function boot() {
-  document.documentElement.style.setProperty('--pattern', `url("${asset('padrao-pijama-claro.svg')}")`)
   state.standalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true
   state.done = loadSet('kombi-feitos')
   state.malaDone = loadSet('kombi-mala')
