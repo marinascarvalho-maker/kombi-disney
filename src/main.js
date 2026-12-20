@@ -32,6 +32,7 @@ const state = {
   done: new Set(),
   malaDone: new Set(),
   privDone: new Set(),
+  dicaDone: new Set(),
   xl: false,
   unlockError: '',
   unlocking: false,
@@ -222,7 +223,7 @@ function onClick(event) {
     event.preventDefault()
     return
   }
-  const target = event.target.closest('[data-nav], [data-day], [data-delta], [data-filter], [data-chegar-filter], [data-dicas-filter], [data-prog], [data-person], [data-done], [data-mala], [data-pdone], [data-lem], [data-ics], [data-install], [data-dismiss-install], [data-reload], [data-xl], [data-copy], [data-copy-endereco], [data-focus-place]')
+  const target = event.target.closest('[data-nav], [data-day], [data-delta], [data-filter], [data-chegar-filter], [data-dicas-filter], [data-prog], [data-person], [data-done], [data-mala], [data-pdone], [data-dica-item], [data-lem], [data-ics], [data-install], [data-dismiss-install], [data-reload], [data-xl], [data-copy], [data-copy-endereco], [data-focus-place]')
   if (!target || !state.data) {
     if (target?.hasAttribute('data-reload')) location.reload()
     return
@@ -292,6 +293,10 @@ function onClick(event) {
   }
   if (target.dataset.pdone) {
     toggleSet(state.privDone, target.dataset.pdone, 'kombi-priv-feitos')
+    return
+  }
+  if (target.dataset.dicaItem) {
+    toggleSet(state.dicaDone, target.dataset.dicaItem, 'kombi-dica-itens')
     return
   }
   if (target.dataset.ics === 'lembretes') {
@@ -497,6 +502,7 @@ async function boot() {
   state.done = loadSet('kombi-feitos')
   state.malaDone = loadSet('kombi-mala')
   state.privDone = loadSet('kombi-priv-feitos')
+  state.dicaDone = loadSet('kombi-dica-itens')
   state.xl = lsGet('kombi-xl') === '1'
   state.installHidden = lsGet('kombi-install-off') === '1'
   state.personId = lsGet('kombi-pessoa') || ''

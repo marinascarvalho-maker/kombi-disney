@@ -771,11 +771,41 @@ function renderDicaDestaque(state) {
   </button>`
 }
 
-function renderDicaCard(dica) {
+function renderDicaItens(dica, state) {
+  const grupos = Array.isArray(dica.itens) ? dica.itens : []
+  if (!grupos.length) return ''
+  const done = state?.dicaDone || new Set()
+  const blocks = grupos.map((grupo) => {
+    const produtos = Array.isArray(grupo.produtos) ? grupo.produtos : []
+    const rows = produtos.map((produto) => {
+      const id = stableId('dica-', [dica.id, grupo.grupo, produto.nome])
+      const on = done.has(id)
+      return `<button type="button" class="dica-item${on ? ' is-on' : ''}" data-dica-item="${esc(id)}" aria-pressed="${on ? 'true' : 'false'}">
+        <span class="box" aria-hidden="true">${on ? '✓' : ''}</span>
+        <span class="dica-item-text">
+          <span class="dica-item-nome">${esc(produto.nome || '')}</span>
+          ${produto.preco ? `<span class="dica-item-preco">${esc(produto.preco)}</span>` : ''}
+          ${produto.detalhe ? `<span class="dica-item-detalhe">${esc(produto.detalhe)}</span>` : ''}
+        </span>
+      </button>`
+    }).join('')
+    return `<section class="dica-grupo">
+      <h3>${esc(grupo.grupo || '')}</h3>
+      ${rows}
+    </section>`
+  }).join('')
+  return `<div class="dica-itens">
+    <p class="fine">Toque no item para marcar o que já pegou. A marca fica só neste celular.</p>
+    ${blocks}
+  </div>`
+}
+
+function renderDicaCard(dica, state) {
   const imgPath = dicaImagem(dica.imagem)
   const instagram = safeUrl(dica.instagram)
   const maps = safeUrl(dica.google_maps_url)
   const tel = safeTel(dica.telefone)
+  const mapsLabel = dica.maps_rotulo || 'Abrir no Google Maps'
   return `<article class="card dica-card">
     <div class="dica-foto">
       ${imgPath ? `<img src="${esc(asset(imgPath))}" alt="${esc(titleCasePt(dica.titulo || 'Dica de Compra'))}" />` : ''}
@@ -789,9 +819,10 @@ function renderDicaCard(dica) {
     ${dica.distancia ? `<p class="fine">${esc(dica.distancia)} saindo da casa em Clermont</p>` : ''}
     ${dica.nota_endereco ? `<p class="fine">${esc(dica.nota_endereco)}</p>` : ''}
     ${tel ? `<p><a href="${esc(tel)}">${esc(dica.telefone)}</a></p>` : ''}
+    ${renderDicaItens(dica, state)}
     <div class="dica-actions">
       ${instagram ? `<a class="dica-btn instagram" href="${esc(instagram)}" target="_blank" rel="noopener noreferrer">Ver Reels no Instagram</a>` : ''}
-      ${maps ? `<a class="dica-btn maps" href="${esc(maps)}" target="_blank" rel="noopener noreferrer">Abrir no Google Maps</a>` : ''}
+      ${maps ? `<a class="dica-btn maps" href="${esc(maps)}" target="_blank" rel="noopener noreferrer">${esc(mapsLabel)}</a>` : ''}
     </div>
     ${dica.credito ? `<p class="fine">Vídeo: ${esc(dica.credito)}</p>` : ''}
   </article>`
@@ -810,7 +841,7 @@ function renderDicasCompras(state) {
     }),
   ].join('')
   const visiveis = dicas.filter((dica) => filter === 'todas' || dica.categoria === filter)
-  const cards = visiveis.map(renderDicaCard).join('')
+  const cards = visiveis.map((dica) => renderDicaCard(dica, state)).join('')
   return `<div class="title-row">${img(STICK.estrela)}<h1>Dicas de Compras</h1></div>
     <p>Achados de loja para a viagem, com o vídeo e a rota saindo da casa.</p>
     <div class="filters" aria-label="Filtros de Dicas">${chips}</div>
@@ -832,7 +863,7 @@ function renderCompras(state) {
     })
     .join('')
   const look = compras.roupa_do_dia ? `<section class="card callout"><h2>Roupa do Dia</h2><p>${esc(compras.roupa_do_dia)}</p></section>` : ''
-  const novas = dicasLista(state).map(renderDicaCard).join('')
+  const novas = dicasLista(state).map((dica) => renderDicaCard(dica, state)).join('')
   return `<h2>Dicas de Compras</h2>
     <p><button type="button" class="btn-red" data-nav="dicas">Abrir Dicas de Compras</button></p>
     ${novas}${geral}${look}${lojas}`

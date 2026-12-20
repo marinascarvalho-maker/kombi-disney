@@ -2784,6 +2784,48 @@
    "credito": "@manualviajantebaixarenda",
    "imagem": "./dicas/tommy-hilfiger.jpg",
    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=2613+W.+Osceola+Parkway%2C+Kissimmee%2C+FL+34741&travelmode=driving"
+  },
+  {
+   "id": "target-achadinhos",
+   "categoria": "Target",
+   "badge": "17 Achadinhos",
+   "titulo": "Produtos da Target Que Valem Levar Pro Brasil",
+   "loja": "Target (dica: unidades com CVS Pharmacy dentro têm ainda mais itens de farmácia)",
+   "resumo": "Seleção com 17 achadinhos da Target entre miniaturas tamanho viagem (travel size) e maquiagens virais da NYX, e.l.f. e Milani. Preços de referência mostrados no vídeo.",
+   "instagram": "https://www.instagram.com/reel/DcCT00gK4HW/",
+   "credito": "@orlandodiferente",
+   "imagem": "./dicas/target-achadinhos.jpg",
+   "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Target%2C+3200+Rolling+Oaks+Blvd%2C+Kissimmee%2C+FL+34747&travelmode=driving",
+   "maps_rotulo": "Ver Target Mais Perto",
+   "itens": [
+    {
+     "grupo": "Miniaturas & Viagem (Travel Size)",
+     "produtos": [
+      { "nome": "Escova de Dente Guru Nanda (5 und)", "preco": "US$ 1,59", "detalhe": "Ready-to-Go descartável, já vem com pasta de menta" },
+      { "nome": "Enxaguante Bucal Guru Nanda", "preco": "US$ 3,99", "detalhe": "Oil Pulling Clinical (3 fl oz) com óleos essenciais" },
+      { "nome": "Loção Corporal CeraVe", "preco": "US$ 4,19", "detalhe": "Body Lotion tamanho viagem (1,89 fl oz)" },
+      { "nome": "Cetaphil Travel Size", "preco": "US$ 3,19", "detalhe": "Frasquinho tamanho viagem" },
+      { "nome": "Água Micelar Garnier", "preco": "US$ 4,00", "detalhe": "Tamanho viagem" },
+      { "nome": "Desamassador de Roupa Downy", "preco": "US$ 1,59", "detalhe": "Downy Wrinkle Releaser" },
+      { "nome": "Caneta Tira-Mancha Tide", "preco": "US$ 3,49", "detalhe": "Tide To Go + Oxi Instant Stain Remover" }
+     ]
+    },
+    {
+     "grupo": "Maquiagem (NYX, e.l.f. e Milani)",
+     "produtos": [
+      { "nome": "Blush e Bronzer NYX", "preco": "US$ 9,99", "detalhe": "Buttermelt Blush e Buttermelt Bronzer" },
+      { "nome": "Base NYX Make 'Em Wonder", "preco": "US$ 11,00", "detalhe": "Lançamento viral, cobertura construível 24h" },
+      { "nome": "Sombra em Bastão NYX", "preco": "US$ 5,99", "detalhe": "Jumbo Eye Pencil (alta pigmentação, não borra)" },
+      { "nome": "Delineador NYX Epic Ink Liner", "preco": "US$ 9,99", "detalhe": "À prova d'água, fácil de aplicar" },
+      { "nome": "Lápis + Escovinha Sobrancelha NYX", "preco": "US$ 11,99", "detalhe": "Fluff & Snatch! Brow Powder Pen 2 em 1 (24h)" },
+      { "nome": "Blush em Bastão e.l.f.", "preco": "US$ 7,00", "detalhe": "Soft Glam Cream Blush (lançamento viral)" },
+      { "nome": "Bronzer em Bastão e.l.f.", "preco": "US$ 7,00", "detalhe": "Soft Glam Cream Bronzer (lançamento)" },
+      { "nome": "Paleta Corretivo em Pó e.l.f.", "preco": "US$ 12,00", "detalhe": "\"the better setter\" (Blur, Brighten, Correct)" },
+      { "nome": "Spray Fixador e.l.f.", "preco": "US$ 11,00", "detalhe": "Power Grip Rosé Setting Spray" },
+      { "nome": "Spray Fixador Milani", "preco": "US$ 10,99", "detalhe": "Make It Last Original 24h (indicação baratinha!)" }
+     ]
+    }
+   ]
   }
  ],
  "compras": {
