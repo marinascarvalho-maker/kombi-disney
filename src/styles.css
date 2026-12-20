@@ -588,6 +588,7 @@ details.fonte summary { min-height: 44px; display: flex; align-items: center; fo
 }
 .dica-destaque strong {
   display: block;
+  margin-top: 4px;
   font-family: Fredoka, Nunito, sans-serif;
   font-size: 1.15rem;
 }
@@ -681,7 +682,7 @@ details.fonte summary { min-height: 44px; display: flex; align-items: center; fo
 .tabbar {
   flex: none;
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(7, minmax(0, 1fr));
   background: #15171F;
   border-top: 1px solid var(--line);
   border-top: 0;
@@ -698,12 +699,18 @@ details.fonte summary { min-height: 44px; display: flex; align-items: center; fo
   align-items: center;
   justify-content: center;
   gap: 2px;
-  font-size: 0.58rem;
+  font-size: 0.5rem;
   font-weight: 800;
-  padding: 4px 1px 6px;
+  padding: 4px 0 6px;
+  min-width: 0;
 }
-.tabbar button span { line-height: 1.05; text-align: center; }
-.tabbar img { width: 26px; height: 26px; object-fit: contain; }
+.tabbar button span {
+  line-height: 1.05;
+  text-align: center;
+  white-space: nowrap;
+  letter-spacing: -0.03em;
+}
+.tabbar img { width: 22px; height: 22px; object-fit: contain; }
 .tabbar button[aria-current="page"] { color: var(--rosa); }
 .tabbar button[aria-current="page"] img { background: var(--amarelo); border-radius: 10px; }
 
@@ -721,7 +728,8 @@ details.fonte summary { min-height: 44px; display: flex; align-items: center; fo
 @media (max-width: 360px) {
   .logo { width: 76px; height: 76px; }
   .num { font-size: 5rem; }
-  .tabbar button { font-size: 0.52rem; }
+  .tabbar button { font-size: 0.46rem; }
+  .tabbar img { width: 20px; height: 20px; }
 }
 @media (min-width: 520px) {
   body { padding: 12px 0; }

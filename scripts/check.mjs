@@ -191,7 +191,8 @@ for (const [data, nome] of [
   assert.equal(day.itens.some((item) => item.nome === nome && item.status === 'SUGESTÃO'), true, data)
 }
 const sw = readFileSync('scripts/build-sw.mjs', 'utf8')
-assert.match(sw, /kombi-v6-/)
+assert.match(sw, /kombi-v7-/)
+assert.match(readFileSync('src/render.js', 'utf8'), /\['dicas', 'Dicas'/)
 assert.equal(Array.isArray(viagem.dicasCompras), true)
 assert.equal(viagem.dicasCompras.length >= 1, true)
 const tommy = viagem.dicasCompras.find((dica) => dica.id === 'tommy-loop-kissimmee')

@@ -27,6 +27,7 @@ const FALLBACK = [
 ]
 const TABS = [
   ['hoje', 'Hoje', STICK.feliz],
+  ['dicas', 'Dicas', 'icons/mickey/brilho.png'],
   ['lugares', 'Lugares', STICK.estrela],
   ['chegar', 'Como Chegar', 'icons/mickey/mickey-bone-oculos.png'],
   ['lembretes', 'Lembretes', STICK.laco],
@@ -511,12 +512,12 @@ function renderHoje(state, c) {
   const shortcut = onFocus
     ? '<p class="prog-shortcut"><button type="button" class="btn-red" data-prog="geral">Ver Programação Geral</button></p>'
     : ''
-  const dicaDestaque = onFocus ? renderDicaDestaque(state) : ''
+  const dicaDestaque = renderDicaDestaque(state)
   const selector = renderProgSwitch(state)
 
   const poster = `<img class="poster" src="${esc(asset('kombi-disney-banner.jpg'))}" alt="Kombi Disney" />`
-  if (state.progGeral) return `${poster}${selector}${renderProgramacaoGeral(state)}`
-  return `${poster}${selector}${hero}${slim}${shortcut}${dicaDestaque}${upcoming}${revisit}${renderSchedule(day, state, c)}`
+  if (state.progGeral) return `${poster}${selector}${dicaDestaque}${renderProgramacaoGeral(state)}`
+  return `${poster}${selector}${dicaDestaque}${hero}${slim}${shortcut}${upcoming}${revisit}${renderSchedule(day, state, c)}`
 }
 
 function renderProgSwitch(state) {
@@ -757,16 +758,25 @@ function dicasLista(state) {
   return Array.isArray(state.data?.dicasCompras) ? state.data.dicasCompras : []
 }
 
+function nomeCurtoDica(dica) {
+  const titulo = String(dica?.titulo || '')
+  if (/tommy/i.test(titulo)) return 'Tommy Hilfiger'
+  if (/target/i.test(titulo) || dica?.categoria === 'Target') return 'Target'
+  return dica?.categoria || titleCasePt(titulo)
+}
+
 function renderDicaDestaque(state) {
-  const dica = dicasLista(state)[0]
-  if (!dica) return ''
-  const imgPath = dicaImagem(dica.imagem)
+  const dicas = dicasLista(state)
+  if (!dicas.length) return ''
+  const imgPath = dicaImagem(dicas[0].imagem)
+  const count = dicas.length === 1 ? '1 dica salva' : `${dicas.length} dicas salvas`
+  const nomes = dicas.map(nomeCurtoDica).filter(Boolean).join(', ')
   return `<button type="button" class="dica-destaque" data-nav="dicas">
     ${imgPath ? `<img src="${esc(asset(imgPath))}" alt="" />` : ''}
     <span>
-      <span class="dica-badge">${esc(dica.badge || 'Dica')}</span>
-      <strong>Dicas de Compras</strong>
-      <span>${esc(titleCasePt(dica.titulo || ''))}</span>
+      <span class="dica-badge">Dicas de Compras</span>
+      <strong>${esc(count)}</strong>
+      <span>${esc(nomes)}</span>
     </span>
   </button>`
 }
