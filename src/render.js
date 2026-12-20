@@ -123,6 +123,7 @@ export function pageTitle(state) {
   if (state.view === 'lembretes') return 'Lembretes · Kombi Disney'
   if (state.view === 'pessoas') return 'A Turma · Kombi Disney'
   if (state.view === 'casa') return 'Casa · Kombi Disney'
+  if (state.view === 'dicas') return 'Dicas de Compras · Kombi Disney'
   if (state.view === 'hoje' && state.progGeral) return 'Programação Geral · Kombi Disney'
   if (c.phase.phase === 'antes') return `${titleCasePt(countdownLabel(c.phase.faltam))} · Kombi Disney`
   if (c.phase.phase === 'depois') return 'Viagem Concluída · Kombi Disney'
@@ -510,11 +511,12 @@ function renderHoje(state, c) {
   const shortcut = onFocus
     ? '<p class="prog-shortcut"><button type="button" class="btn-red" data-prog="geral">Ver Programação Geral</button></p>'
     : ''
+  const dicaDestaque = onFocus ? renderDicaDestaque(state) : ''
   const selector = renderProgSwitch(state)
 
   const poster = `<img class="poster" src="${esc(asset('kombi-disney-banner.jpg'))}" alt="Kombi Disney" />`
   if (state.progGeral) return `${poster}${selector}${renderProgramacaoGeral(state)}`
-  return `${poster}${selector}${hero}${slim}${shortcut}${upcoming}${revisit}${renderSchedule(day, state, c)}`
+  return `${poster}${selector}${hero}${slim}${shortcut}${dicaDestaque}${upcoming}${revisit}${renderSchedule(day, state, c)}`
 }
 
 function renderProgSwitch(state) {
@@ -746,6 +748,75 @@ function renderMala(state) {
     ${rules ? `<section class="card"><h2>Roupa pela Temperatura</h2><ul class="rules">${rules}</ul></section>` : ''}`
 }
 
+function dicaImagem(path) {
+  const clean = String(path || '').replace(/^\.\//, '')
+  return /^dicas\/[a-z0-9-]+\.jpg$/.test(clean) ? clean : ''
+}
+
+function dicasLista(state) {
+  return Array.isArray(state.data?.dicasCompras) ? state.data.dicasCompras : []
+}
+
+function renderDicaDestaque(state) {
+  const dica = dicasLista(state)[0]
+  if (!dica) return ''
+  const imgPath = dicaImagem(dica.imagem)
+  return `<button type="button" class="dica-destaque" data-nav="dicas">
+    ${imgPath ? `<img src="${esc(asset(imgPath))}" alt="" />` : ''}
+    <span>
+      <span class="dica-badge">${esc(dica.badge || 'Dica')}</span>
+      <strong>Dicas de Compras</strong>
+      <span>${esc(titleCasePt(dica.titulo || ''))}</span>
+    </span>
+  </button>`
+}
+
+function renderDicaCard(dica) {
+  const imgPath = dicaImagem(dica.imagem)
+  const instagram = safeUrl(dica.instagram)
+  const maps = safeUrl(dica.google_maps_url)
+  const tel = safeTel(dica.telefone)
+  return `<article class="card dica-card">
+    <div class="dica-foto">
+      ${imgPath ? `<img src="${esc(asset(imgPath))}" alt="${esc(titleCasePt(dica.titulo || 'Dica de Compra'))}" />` : ''}
+      ${dica.badge ? `<span class="dica-badge">${esc(dica.badge)}</span>` : ''}
+    </div>
+    <p class="kicker">${esc(dica.categoria || '')}</p>
+    <h2>${esc(titleCasePt(dica.titulo || ''))}</h2>
+    <p class="dica-loja">${esc(dica.loja || '')}</p>
+    ${dica.resumo ? `<p>${esc(dica.resumo)}</p>` : ''}
+    ${dica.endereco ? `<p class="addr">${esc(dica.endereco)}</p>` : ''}
+    ${dica.distancia ? `<p class="fine">${esc(dica.distancia)} saindo da casa em Clermont</p>` : ''}
+    ${dica.nota_endereco ? `<p class="fine">${esc(dica.nota_endereco)}</p>` : ''}
+    ${tel ? `<p><a href="${esc(tel)}">${esc(dica.telefone)}</a></p>` : ''}
+    <div class="dica-actions">
+      ${instagram ? `<a class="dica-btn instagram" href="${esc(instagram)}" target="_blank" rel="noopener noreferrer">Ver Reels no Instagram</a>` : ''}
+      ${maps ? `<a class="dica-btn maps" href="${esc(maps)}" target="_blank" rel="noopener noreferrer">Abrir no Google Maps</a>` : ''}
+    </div>
+    ${dica.credito ? `<p class="fine">Vídeo: ${esc(dica.credito)}</p>` : ''}
+  </article>`
+}
+
+function renderDicasCompras(state) {
+  const dicas = dicasLista(state)
+  const categorias = [...new Set(dicas.map((dica) => dica.categoria).filter(Boolean))]
+  const filter = state.dicasFilter || 'todas'
+  const chips = [
+    `<button type="button" class="filter" data-dicas-filter="todas" aria-pressed="${filter === 'todas' ? 'true' : 'false'}">Todas ${dicas.length}</button>`,
+    ...categorias.map((categoria) => {
+      const count = dicas.filter((dica) => dica.categoria === categoria).length
+      const on = filter === categoria
+      return `<button type="button" class="filter" data-dicas-filter="${esc(categoria)}" aria-pressed="${on ? 'true' : 'false'}">${esc(categoria)} ${count}</button>`
+    }),
+  ].join('')
+  const visiveis = dicas.filter((dica) => filter === 'todas' || dica.categoria === filter)
+  const cards = visiveis.map(renderDicaCard).join('')
+  return `<div class="title-row">${img(STICK.estrela)}<h1>Dicas de Compras</h1></div>
+    <p>Achados de loja para a viagem, com o vídeo e a rota saindo da casa.</p>
+    <div class="filters" aria-label="Filtros de Dicas">${chips}</div>
+    ${cards || '<p class="card">Nenhuma dica nesse filtro.</p>'}`
+}
+
 function renderCompras(state) {
   const compras = state.data.compras || {}
   const geral = (compras.geral || [])
@@ -761,7 +832,10 @@ function renderCompras(state) {
     })
     .join('')
   const look = compras.roupa_do_dia ? `<section class="card callout"><h2>Roupa do Dia</h2><p>${esc(compras.roupa_do_dia)}</p></section>` : ''
-  return `<h2>Dicas de Compras</h2>${geral}${look}${lojas}`
+  const novas = dicasLista(state).map(renderDicaCard).join('')
+  return `<h2>Dicas de Compras</h2>
+    <p><button type="button" class="btn-red" data-nav="dicas">Abrir Dicas de Compras</button></p>
+    ${novas}${geral}${look}${lojas}`
 }
 
 function renderFlight(flight) {
@@ -1013,6 +1087,7 @@ function renderView(state, c) {
   if (state.view === 'lembretes') return renderLembretes(state, c)
   if (state.view === 'pessoas') return renderPeople(state, c)
   if (state.view === 'casa') return renderCasa(state)
+  if (state.view === 'dicas') return renderDicasCompras(state)
   return renderHoje(state, c)
 }
 

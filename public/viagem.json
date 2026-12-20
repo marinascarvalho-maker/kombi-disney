@@ -2768,6 +2768,24 @@
    }
   ]
  },
+ "dicasCompras": [
+  {
+   "id": "tommy-loop-kissimmee",
+   "categoria": "Roupas & Outlets",
+   "badge": "Até 70% OFF",
+   "titulo": "Tommy Hilfiger Mais Barata de Orlando",
+   "loja": "Tommy Hilfiger — The Loop Kissimmee (Loop West)",
+   "resumo": "Para quem vai comprar Tommy Hilfiger, o melhor custo-benefício é a loja outlet do The Loop, em Kissimmee: loja completinha (masculino, feminino e infantil) com descontos de até 70% sobre o preço da etiqueta — no vídeo aparecem blusas de US$ 60 saindo por US$ 6,99 e peças de US$ 44 com 70% OFF.",
+   "endereco": "2613 W. Osceola Parkway, Space B-39, Kissimmee, FL 34741",
+   "nota_endereco": "Na legenda do vídeo também aparece o The Loop, 3208 N John Young Pkwy, logo no cruzamento.",
+   "distancia": "~29 km · ~31 min de carro",
+   "telefone": "+1 (689) 204-0272",
+   "instagram": "https://www.instagram.com/reel/DhLU-0-secd/",
+   "credito": "@manualviajantebaixarenda",
+   "imagem": "./dicas/tommy-hilfiger.jpg",
+   "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=2613+W.+Osceola+Parkway%2C+Kissimmee%2C+FL+34741&travelmode=driving"
+  }
+ ],
  "compras": {
   "geral": [
    {

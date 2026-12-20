@@ -28,7 +28,7 @@ const id = hash.digest('hex').slice(0, 12)
 const assets = JSON.stringify(['./', ...files.map((rel) => `./${rel}`)])
 
 const source = `/* Gerado por scripts/build-sw.mjs. Não edite à mão. */
-const CACHE = 'kombi-v4-${id}'
+const CACHE = 'kombi-v5-${id}'
 const ASSETS = ${assets}
 
 self.addEventListener('install', (event) => {
@@ -127,4 +127,4 @@ self.addEventListener('fetch', (event) => {
 `
 
 writeFileSync(join(dist, 'sw.js'), source)
-console.log(`Service worker kombi-v4-${id} com ${files.length} arquivos.`)
+console.log(`Service worker kombi-v5-${id} com ${files.length} arquivos.`)

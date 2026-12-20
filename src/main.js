@@ -10,7 +10,7 @@ import { orlandoNow, orlandoWallToDate, tripPhase } from './lib/time.js'
 import { METEO_TTL, parseForecast, readMeteoCache, writeMeteoCache } from './lib/weather.js'
 import { clockLabel, pageTitle, renderApp, renderFatal } from './render.js'
 
-const VIEWS = ['hoje', 'lugares', 'chegar', 'lembretes', 'pessoas', 'casa']
+const VIEWS = ['hoje', 'lugares', 'chegar', 'lembretes', 'pessoas', 'casa', 'dicas']
 const state = {
   data: null,
   chegar: null,
@@ -23,6 +23,7 @@ const state = {
   lemTab: 'lembretes',
   dayIndex: 0,
   filter: 'todos',
+  dicasFilter: 'todas',
   personId: '',
   now: new Date(),
   simulated: null,
@@ -128,7 +129,7 @@ function render({ force = false, anchorDays = false } = {}) {
   const searchFocused = document.activeElement?.id === 'busca-chegar'
   const selStart = searchFocused ? search.selectionStart : null
   const selEnd = searchFocused ? search.selectionEnd : null
-  const key = [state.view, state.progGeral ? 1 : 0, state.dayIndex, state.lemTab, state.filter, state.chegarFilter, state.personId, state.privado ? 1 : 0].join('|')
+  const key = [state.view, state.progGeral ? 1 : 0, state.dayIndex, state.lemTab, state.filter, state.chegarFilter, state.dicasFilter, state.personId, state.privado ? 1 : 0].join('|')
   const scroller = document.querySelector('.content')
   const keep = key === renderKey && scroller
   const y = keep || anchorDays ? scroller?.scrollTop || 0 : 0
@@ -221,7 +222,7 @@ function onClick(event) {
     event.preventDefault()
     return
   }
-  const target = event.target.closest('[data-nav], [data-day], [data-delta], [data-filter], [data-chegar-filter], [data-prog], [data-person], [data-done], [data-mala], [data-pdone], [data-lem], [data-ics], [data-install], [data-dismiss-install], [data-reload], [data-xl], [data-copy], [data-copy-endereco], [data-focus-place]')
+  const target = event.target.closest('[data-nav], [data-day], [data-delta], [data-filter], [data-chegar-filter], [data-dicas-filter], [data-prog], [data-person], [data-done], [data-mala], [data-pdone], [data-lem], [data-ics], [data-install], [data-dismiss-install], [data-reload], [data-xl], [data-copy], [data-copy-endereco], [data-focus-place]')
   if (!target || !state.data) {
     if (target?.hasAttribute('data-reload')) location.reload()
     return
@@ -230,6 +231,11 @@ function onClick(event) {
     if (VIEWS.includes(target.dataset.nav)) state.view = target.dataset.nav
     if (target.dataset.lem) state.lemTab = target.dataset.lem
     if (target.dataset.nav === 'hoje') state.progGeral = false
+    render({ force: true })
+    return
+  }
+  if (target.dataset.dicasFilter) {
+    state.dicasFilter = target.dataset.dicasFilter
     render({ force: true })
     return
   }
