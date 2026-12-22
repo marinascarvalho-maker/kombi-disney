@@ -5,6 +5,7 @@ const STATUS_CLASS = {
   Definido: 'look-status-ok',
   'Em Montagem': 'look-status-montagem',
   'A Definir': 'look-status-definir',
+  'A Separar': 'look-status-separar',
 }
 
 export function looksFoto(path) {
@@ -22,7 +23,13 @@ function looksDoDia(state, data) {
 }
 
 function lookDe(state, data, membroId) {
-  return looksDoDia(state, data)[membroId] || { status: 'A Definir', pecas: '', notas: '', foto: null }
+  return looksDoDia(state, data)[membroId] || { status: 'A Definir', pecas: '', notas: '', pendencias: [], fotos: [] }
+}
+
+function fotosDe(look) {
+  const list = Array.isArray(look?.fotos) ? look.fotos : []
+  if (look?.foto) list.unshift(look.foto)
+  return [...new Set(list.map(looksFoto).filter(Boolean))]
 }
 
 function diaViagem(state, data) {
@@ -57,13 +64,21 @@ function statusBadge(status) {
   return `<span class="chip ${cls}">${esc(label)}</span>`
 }
 
-function renderFoto(look, membroNome, data) {
-  const path = looksFoto(look.foto)
-  if (!path) return ''
-  const alt = `Look de ${membroNome} em ${diaLabel(data)}`
-  return `<button type="button" class="look-foto" data-looks-foto="${esc(path)}" data-looks-alt="${esc(alt)}" aria-label="Ampliar foto de ${esc(membroNome)}">
-    <img src="${esc(asset(path))}" alt="${esc(alt)}" />
-  </button>`
+function pendenciaSelos(pendencias) {
+  const list = Array.isArray(pendencias) ? pendencias.filter(Boolean) : []
+  if (!list.length) return ''
+  return `<div class="look-pendencias">${list.map((item) => `<span class="chip look-pendencia">${esc(item)}</span>`).join('')}</div>`
+}
+
+function renderFotos(fotos, altBase) {
+  if (!fotos.length) return ''
+  const thumbs = fotos.map((path, index) => {
+    const alt = fotos.length > 1 ? `${altBase} · foto ${index + 1}` : altBase
+    return `<button type="button" class="look-foto${fotos.length > 1 ? ' is-thumb' : ''}" data-looks-foto="${esc(path)}" data-looks-alt="${esc(alt)}" data-looks-galeria="${esc(fotos.join('|'))}" aria-label="Ampliar ${esc(alt)}">
+      <img src="${esc(asset(path))}" alt="${esc(alt)}" />
+    </button>`
+  }).join('')
+  return `<div class="look-galeria${fotos.length > 1 ? ' is-multi' : ''}">${thumbs}</div>`
 }
 
 function renderLookCard(state, data, membro) {
@@ -79,7 +94,8 @@ function renderLookCard(state, data, membro) {
       <h3>${esc(membro.nome)}${esc(idade)}</h3>
       ${statusBadge(look.status)}
     </div>
-    ${renderFoto(look, membro.nome, data)}
+    ${pendenciaSelos(look.pendencias)}
+    ${renderFotos(fotosDe(look), `Look de ${membro.nome} em ${diaLabel(data)}`)}
     ${pecas}
     ${notas}
     ${extra}
@@ -138,7 +154,35 @@ function renderPorMembro(state) {
       ${cards}
     </section>`
   }).join('')
-  return `<div class="filters looks-membros" aria-label="Filtrar por Membro">${chips}</div>${body || '<p class="card">Nenhum look encontrado.</p>'}`
+  return `<div class="filters looks-membros" aria-label="Filtrar Por Membro">${chips}</div>${body || '<p class="card">Nenhum look encontrado.</p>'}`
+}
+
+function extrasVisiveis(state) {
+  const grupos = Array.isArray(state.looks?.extras) ? state.looks.extras : []
+  if (state.looksMode !== 'membro' || !state.looksMember || state.looksMember === 'todos') return grupos
+  return grupos.filter((grupo) => grupo.id === state.looksMember)
+}
+
+function renderExtras(state) {
+  const grupos = extrasVisiveis(state)
+  if (!grupos.length) return ''
+  const blocks = grupos.map((grupo) => {
+    const cards = (grupo.itens || []).map((item) => `<article class="card look-card">
+      <div class="look-card-top">
+        <h3>${esc(item.titulo || grupo.titulo || '')}</h3>
+      </div>
+      ${renderFotos((item.fotos || []).map(looksFoto).filter(Boolean), item.titulo || grupo.titulo || 'Look Extra')}
+      ${item.pecas ? `<p class="look-pecas">${esc(item.pecas)}</p>` : ''}
+    </article>`).join('')
+    return `<section class="look-extra-grupo">
+      <h3 class="look-membro-nome">${esc(grupo.titulo || '')}</h3>
+      ${cards}
+    </section>`
+  }).join('')
+  return `<section class="look-extras">
+    <h2>Looks De Casa E Extras</h2>
+    ${blocks}
+  </section>`
 }
 
 function compraMarcada(state, item) {
@@ -168,7 +212,7 @@ function renderCompras(state) {
   }).join('')
   const aberto = state.comprasOpen ? ' open' : ''
   return `<details class="card looks-compras"${aberto} data-compras-box>
-    <summary data-compras-toggle>Lista de Compras da Família · ${feitos} de ${total}</summary>
+    <summary data-compras-toggle>Lista De Compras E Pendências · ${feitos} de ${total}</summary>
     <p class="fine">Toque no item para marcar o que já resolveu. A marca fica só neste celular.</p>
     ${blocks || '<p>Nenhum item na lista.</p>'}
   </details>`
@@ -182,11 +226,12 @@ export function renderLooks(state) {
   const modo = state.looksMode === 'membro' ? 'membro' : 'dia'
   return `<div class="title-row">${imgSafe()}<h1>Looks da Família</h1></div>
     <p class="lede looks-lede">Looks da Marina, do Gama, da Malu, da Mila e da Celina, dia a dia.</p>
-    <div class="subnav looks-modos" role="tablist" aria-label="Modo de Visualização">
+    <div class="subnav looks-modos" role="tablist" aria-label="Modo De Visualização">
       <button type="button" data-looks-mode="dia" aria-selected="${modo === 'dia' ? 'true' : 'false'}">Por Dia</button>
       <button type="button" data-looks-mode="membro" aria-selected="${modo === 'membro' ? 'true' : 'false'}">Por Membro</button>
     </div>
     ${modo === 'membro' ? renderPorMembro(state) : renderPorDia(state)}
+    ${renderExtras(state)}
     ${renderCompras(state)}`
 }
 
@@ -204,9 +249,19 @@ export function renderLooksLightbox(state) {
   const path = looksFoto(state.looksFoto)
   if (!path) return ''
   const alt = state.looksFotoAlt || 'Foto do look'
+  const galeria = Array.isArray(state.looksGaleria) ? state.looksGaleria.map(looksFoto).filter(Boolean) : []
+  const index = galeria.indexOf(path)
+  const nav = galeria.length > 1
+    ? `<div class="looks-lightbox-nav">
+        <button type="button" data-looks-foto-nav="-1">Anterior</button>
+        <span>${index + 1} de ${galeria.length}</span>
+        <button type="button" data-looks-foto-nav="1">Próxima</button>
+      </div>`
+    : ''
   return `<div class="looks-lightbox" role="dialog" aria-modal="true" aria-label="${esc(alt)}">
     <button type="button" class="looks-lightbox-close" data-looks-close>Fechar</button>
     <img src="${esc(asset(path))}" alt="${esc(alt)}" />
+    ${nav}
   </div>`
 }
 

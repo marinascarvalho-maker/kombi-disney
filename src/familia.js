@@ -51,6 +51,7 @@ const state = {
   looksMember: 'todos',
   looksFoto: '',
   looksFotoAlt: '',
+  looksGaleria: [],
   comprasDone: new Set(),
   comprasOff: new Set(),
   comprasOpen: false,
@@ -287,7 +288,7 @@ function onClick(event) {
     event.preventDefault()
     return
   }
-  const target = event.target.closest('button[data-nav], button[data-day], [data-delta], [data-filter], [data-chegar-filter], [data-dicas-filter], [data-prog], [data-person], [data-done], [data-mala], [data-pdone], [data-dica-item], [data-lem], [data-ics], [data-install], [data-dismiss-install], [data-reload], [data-xl], [data-copy], [data-copy-endereco], [data-focus-place], [data-looks-mode], [data-looks-member], [data-looks-foto], [data-looks-close], [data-compra]')
+  const target = event.target.closest('button[data-nav], button[data-day], [data-delta], [data-filter], [data-chegar-filter], [data-dicas-filter], [data-prog], [data-person], [data-done], [data-mala], [data-pdone], [data-dica-item], [data-lem], [data-ics], [data-install], [data-dismiss-install], [data-reload], [data-xl], [data-copy], [data-copy-endereco], [data-focus-place], [data-looks-mode], [data-looks-member], [data-looks-foto], [data-looks-foto-nav], [data-looks-close], [data-compra]')
   if (!target || !state.data) {
     if (target?.hasAttribute('data-reload')) location.reload()
     return
@@ -295,12 +296,28 @@ function onClick(event) {
   if (target.hasAttribute('data-looks-close')) {
     state.looksFoto = ''
     state.looksFotoAlt = ''
+    state.looksGaleria = []
+    render({ force: true })
+    return
+  }
+  if (target.dataset.looksFotoNav) {
+    const galeria = state.looksGaleria || []
+    if (galeria.length > 1) {
+      const atual = Math.max(0, galeria.indexOf(state.looksFoto))
+      const next = (atual + Number(target.dataset.looksFotoNav) + galeria.length) % galeria.length
+      state.looksFoto = galeria[next]
+      state.looksFotoAlt = `Foto ${next + 1} de ${galeria.length}`
+    }
     render({ force: true })
     return
   }
   if (target.dataset.looksFoto) {
     state.looksFoto = target.dataset.looksFoto
     state.looksFotoAlt = target.dataset.looksAlt || 'Foto do look'
+    state.looksGaleria = String(target.dataset.looksGaleria || target.dataset.looksFoto)
+      .split('|')
+      .map((item) => item.trim())
+      .filter(Boolean)
     render({ force: true })
     return
   }
@@ -328,6 +345,7 @@ function onClick(event) {
     if (target.dataset.nav !== 'looks') {
       state.looksFoto = ''
       state.looksFotoAlt = ''
+      state.looksGaleria = []
     }
     render({ force: true })
     return
@@ -574,9 +592,14 @@ function bind() {
   document.body.addEventListener('click', (event) => {
     const lightbox = event.target.closest('.looks-lightbox')
     if (!lightbox) return
+    if (event.target.closest('[data-looks-foto-nav]')) {
+      onClick(event)
+      return
+    }
     if (event.target === lightbox || event.target.closest('[data-looks-close]')) {
       state.looksFoto = ''
       state.looksFotoAlt = ''
+      state.looksGaleria = []
       render({ force: true })
     }
   })
@@ -607,6 +630,7 @@ function bind() {
     if (event.key === 'Escape' && state.looksFoto) {
       state.looksFoto = ''
       state.looksFotoAlt = ''
+      state.looksGaleria = []
       render({ force: true })
     }
   })
