@@ -56,6 +56,10 @@ FAMILY_CODE="um-codigo-mais-longo" node scripts/encrypt-privado.mjs /caminho/for
 
 Quem tinha o código antigo salvo no celular vai precisar digitar o novo. “Sair e esquecer o código” apaga a cópia daquele aparelho.
 
+## App da família (Looks)
+
+A família da Marina tem um segundo endereço, separado do app do grupo: `familia.html`. Ele mostra o mesmo roteiro e acrescenta a aba **Looks**, com os looks por dia e por membro e a lista de compras. Os dados ficam em `public/looks-familia.json`; as fotos, em `public/looks/`. O `index.html` do grupo não aponta para essa página.
+
 ## Publicar no GitHub Pages
 
 O site usa caminhos relativos, então funciona tanto na raiz quanto num subcaminho, por exemplo `https://USUARIO.github.io/kombi-disney/`.

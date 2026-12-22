@@ -1,0 +1,911 @@
+{
+  "titulo": "Looks da Família",
+  "atualizado_em": "2026-12-22",
+  "membros": [
+    {
+      "id": "marina",
+      "nome": "Marina",
+      "idade": null,
+      "notas": ""
+    },
+    {
+      "id": "gama",
+      "nome": "Gama",
+      "idade": null,
+      "notas": ""
+    },
+    {
+      "id": "malu",
+      "nome": "Malu",
+      "idade": 13,
+      "notas": ""
+    },
+    {
+      "id": "mila",
+      "nome": "Mila",
+      "idade": 10,
+      "notas": ""
+    },
+    {
+      "id": "celina",
+      "nome": "Celina",
+      "idade": 6,
+      "notas": "Pele sensível / dermatite atópica: priorizar tecidos macios e respiráveis."
+    }
+  ],
+  "dias": [
+    {
+      "data": "2026-12-26",
+      "looks": {
+        "marina": {
+          "status": "A Separar",
+          "pecas": "Camisa Preta oficial da viagem (P) + look confortável de voo",
+          "notas": "Fardinha preta da viagem no embarque. Separar peças folgadas para o voo longo.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "gama": {
+          "status": "A Separar",
+          "pecas": "Camisa Preta oficial da viagem (G) + look confortável de voo",
+          "notas": "Fardinha preta da viagem no embarque. Separar peças folgadas para o voo longo.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "malu": {
+          "status": "A Definir",
+          "pecas": "",
+          "notas": "Embarque ainda sem foto etiquetada. A camisa preta oficial da viagem (14) continua como referência para separar.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "mila": {
+          "status": "A Definir",
+          "pecas": "",
+          "notas": "Embarque ainda sem foto etiquetada. A camisa preta oficial da viagem (12) continua como referência para separar.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "celina": {
+          "status": "A Definir",
+          "pecas": "",
+          "notas": "Embarque ainda sem foto etiquetada. A camisa preta oficial da viagem (6) continua como referência. Pele sensível: conferir se a camisa é macia.",
+          "pendencias": [],
+          "fotos": []
+        }
+      }
+    },
+    {
+      "data": "2026-12-27",
+      "looks": {
+        "marina": {
+          "status": "A Separar",
+          "pecas": "",
+          "notas": "Look ainda para separar.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "gama": {
+          "status": "A Separar",
+          "pecas": "",
+          "notas": "Look ainda para separar.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "malu": {
+          "status": "Definido",
+          "pecas": "Suéter cinza de tricô canelado, saia off-white, meias 3/4 vinho, boina vinho e casaco branco felpudo (teddy).",
+          "notas": "",
+          "pendencias": [],
+          "fotos": [
+            "looks/malu-2026-12-27.jpg"
+          ]
+        },
+        "mila": {
+          "status": "Em Montagem",
+          "pecas": "Blusa listrada de manga longa (rosa/cinza/branco), saia-short cinza plissada e jaqueta marrom de couro sintético.",
+          "notas": "",
+          "pendencias": [
+            "Falta Meião Fume"
+          ],
+          "fotos": [
+            "looks/mila-2026-12-27.jpg"
+          ]
+        },
+        "celina": {
+          "status": "Definido",
+          "pecas": "Suéter rosa-claro de tricô, colete puffer vinho/bordô e legging vinho.",
+          "notas": "Pele sensível: priorizar tecidos macios e respiráveis.",
+          "pendencias": [],
+          "fotos": [
+            "looks/celina-2026-12-27.jpg"
+          ]
+        }
+      }
+    },
+    {
+      "data": "2026-12-28",
+      "looks": {
+        "marina": {
+          "status": "A Separar",
+          "pecas": "Camisa Conforto Off-White com ribana vermelha oficial da viagem (P), inicial M / Mickey",
+          "notas": "Look combinado do Magic Kingdom: off-white com vermelho.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "gama": {
+          "status": "A Separar",
+          "pecas": "Camisa Conforto Off-White com ribana vermelha oficial da viagem (G), inicial GF / Mickey",
+          "notas": "Look combinado do Magic Kingdom: off-white com vermelho.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "malu": {
+          "status": "Definido",
+          "pecas": "Camiseta branca com gola/detalhe vermelho, saia vermelha plissada, casaco teddy off-white, tiara da Minnie e meia branca.",
+          "notas": "No Magic Kingdom o combinado do grupo era off-white com vermelho. A foto etiquetada mostra o look separado da Malu.",
+          "pendencias": [],
+          "fotos": [
+            "looks/malu-2026-12-28.jpg"
+          ]
+        },
+        "mila": {
+          "status": "Definido",
+          "pecas": "Camiseta branca com detalhes vermelhos, calça vermelha larga com listras brancas laterais, top vermelho de alcinha e tiara da Minnie. Mesmo look: casaco preto canelado de manga longa por baixo/junto, calça vermelha com listras brancas, camiseta branca e tiara da Minnie.",
+          "notas": "No Magic Kingdom o combinado do grupo era off-white com vermelho. A foto etiquetada mostra o look separado da Mila.",
+          "pendencias": [],
+          "fotos": [
+            "looks/mila-2026-12-28.jpg",
+            "looks/mila-2026-12-28-b.jpg"
+          ]
+        },
+        "celina": {
+          "status": "Definido",
+          "pecas": "Blusa xadrez preto e branco de manga longa, calça amarela, camiseta preta com Minnie, tiara vermelha de laço e meia/luva da Minnie.",
+          "notas": "No Magic Kingdom o combinado do grupo era off-white com vermelho. Pele sensível: conferir toque dos tecidos.",
+          "pendencias": [],
+          "fotos": [
+            "looks/celina-2026-12-28.jpg"
+          ]
+        }
+      }
+    },
+    {
+      "data": "2026-12-29",
+      "looks": {
+        "marina": {
+          "status": "A Separar",
+          "pecas": "",
+          "notas": "Look ainda para separar.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "gama": {
+          "status": "A Separar",
+          "pecas": "",
+          "notas": "Look ainda para separar.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "malu": {
+          "status": "Em Montagem",
+          "pecas": "Tricô off-white canelado, jaqueta marrom de couro sintético e saia xadrez (preto/branco/amarelo). Falta: camisa de tricô.",
+          "notas": "",
+          "pendencias": [
+            "Falta Camisa Tricot"
+          ],
+          "fotos": [
+            "looks/malu-2026-12-29.jpg"
+          ]
+        },
+        "mila": {
+          "status": "Definido",
+          "pecas": "Conjunto de tricô off-white com corações vinho (blusa + casaquinho), calça bege/caqui e jaqueta puffer rosa-clara.",
+          "notas": "",
+          "pendencias": [],
+          "fotos": [
+            "looks/mila-2026-12-29.jpg"
+          ]
+        },
+        "celina": {
+          "status": "Definido",
+          "pecas": "Conjunto rosa com florzinhas (blusa/moletom + legging), colete rosa com capuz de pelinho e casaco teddy caramelo.",
+          "notas": "Pele sensível: priorizar tecidos macios e respiráveis.",
+          "pendencias": [],
+          "fotos": [
+            "looks/celina-2026-12-29.jpg"
+          ]
+        }
+      }
+    },
+    {
+      "data": "2026-12-30",
+      "looks": {
+        "marina": {
+          "status": "A Separar",
+          "pecas": "",
+          "notas": "Look ainda para separar.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "gama": {
+          "status": "A Separar",
+          "pecas": "",
+          "notas": "Look ainda para separar.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "malu": {
+          "status": "Definido",
+          "pecas": "Tricô off-white com bordados pretos, saia xadrez rosa (vichy), jaqueta preta de couro sintético, tiara rosa e casaco de pelo off-white.",
+          "notas": "",
+          "pendencias": [],
+          "fotos": [
+            "looks/malu-2026-12-30.jpg"
+          ]
+        },
+        "mila": {
+          "status": "Definido",
+          "pecas": "Jaqueta puffer pink, tricô off-white com pompons coloridos, conjunto lilás (calça/legging) com peça listrada colorida e tiara.",
+          "notas": "",
+          "pendencias": [],
+          "fotos": [
+            "looks/mila-2026-12-30.jpg"
+          ]
+        },
+        "celina": {
+          "status": "Definido",
+          "pecas": "Blusa off-white com Minnie, casaco teddy bege, jaqueta pink, legging roxa estampada Minnie e tiara da Minnie.",
+          "notas": "Pele sensível: priorizar tecidos macios e respiráveis.",
+          "pendencias": [],
+          "fotos": [
+            "looks/celina-2026-12-30.jpg"
+          ]
+        }
+      }
+    },
+    {
+      "data": "2026-12-31",
+      "looks": {
+        "marina": {
+          "status": "A Separar",
+          "pecas": "",
+          "notas": "Noite fria no Réveillon / The Lights Fest. Levar camada térmica.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "gama": {
+          "status": "A Separar",
+          "pecas": "",
+          "notas": "Noite fria no Réveillon / The Lights Fest. Levar camada térmica.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "malu": {
+          "status": "Definido",
+          "pecas": "Casaco teddy off-white, calça jeans cinza-clara e blusa/segunda pele cinza canelada.",
+          "notas": "Noite fria no Réveillon / The Lights Fest. Levar camada térmica.",
+          "pendencias": [],
+          "fotos": [
+            "looks/malu-2026-12-31.jpg"
+          ]
+        },
+        "mila": {
+          "status": "Definido",
+          "pecas": "Moletom off-white com laços pretos, calça jeans preta e peça preta felpuda (casaco/polaina).",
+          "notas": "Noite fria no Réveillon / The Lights Fest. Levar camada térmica.",
+          "pendencias": [],
+          "fotos": [
+            "looks/mila-2026-12-31.jpg"
+          ]
+        },
+        "celina": {
+          "status": "Definido",
+          "pecas": "Cardigã off-white de tricô, blusa/moletom off-white, calça preta resinada (efeito couro) e casaco preto de pelo sintético.",
+          "notas": "Noite fria no Réveillon. Pele sensível: priorizar algodão macio e respirável.",
+          "pendencias": [],
+          "fotos": [
+            "looks/celina-2026-12-31.jpg"
+          ]
+        }
+      }
+    },
+    {
+      "data": "2027-01-01",
+      "looks": {
+        "marina": {
+          "status": "A Separar",
+          "pecas": "",
+          "notas": "Look ainda para separar.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "gama": {
+          "status": "A Separar",
+          "pecas": "",
+          "notas": "Look ainda para separar.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "malu": {
+          "status": "Definido",
+          "pecas": "Colete xadrez lilás e off-white, blusa branca com babados nas mangas, calça jeans wide leg e tiara da Minnie rosa. Mesmo look da foto anterior (segunda foto, com um item rosa ao lado do jeans).",
+          "notas": "",
+          "pendencias": [],
+          "fotos": [
+            "looks/malu-2027-01-01.jpg",
+            "looks/malu-2027-01-01-b.jpg"
+          ]
+        },
+        "mila": {
+          "status": "Definido",
+          "pecas": "Cardigã listrado colorido (lilás, rosa, amarelo, verde), blusa rosa-clara e calça jeans wide leg.",
+          "notas": "",
+          "pendencias": [],
+          "fotos": [
+            "looks/mila-2027-01-01.jpg"
+          ]
+        },
+        "celina": {
+          "status": "Definido",
+          "pecas": "Conjunto de moletom lilás: blusa de manga longa + calça flare com barra ondulada, tênis branco. (Foto de catálogo/modelo.)",
+          "notas": "Pele sensível: priorizar tecidos macios e respiráveis.",
+          "pendencias": [],
+          "fotos": [
+            "looks/celina-2027-01-01.jpg"
+          ]
+        }
+      }
+    },
+    {
+      "data": "2027-01-02",
+      "looks": {
+        "marina": {
+          "status": "A Separar",
+          "pecas": "",
+          "notas": "Café do Grinch pela manhã (tema natalino opcional) + Islands of Adventure.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "gama": {
+          "status": "A Separar",
+          "pecas": "",
+          "notas": "Café do Grinch pela manhã (tema natalino opcional) + Islands of Adventure.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "malu": {
+          "status": "Definido",
+          "pecas": "Calça jeans wide leg clara, jaqueta/moletom azul-marinho estilo college com \"H\" amarelo e listras amarelas, blusa rosa-clara.",
+          "notas": "Café do Grinch pela manhã + Islands of Adventure.",
+          "pendencias": [],
+          "fotos": [
+            "looks/malu-2027-01-03.jpg"
+          ]
+        },
+        "mila": {
+          "status": "Definido",
+          "pecas": "Camiseta branca com Edwiges (Harry Potter), calça jeans preta/escura e jaqueta college azul-marinho e vinho. Complemento do look: moletom cinza com estampa Hogwarts (brasão).",
+          "notas": "Café do Grinch pela manhã + Islands of Adventure.",
+          "pendencias": [],
+          "fotos": [
+            "looks/mila-2027-01-03.jpg",
+            "looks/mila-2027-01-03-complemento-moletom-hogwarts.jpg"
+          ]
+        },
+        "celina": {
+          "status": "Definido",
+          "pecas": "Jaqueta college azul-marinho e vinho com listras amarelas, blusa cinza com gola polo branca e calça branca.",
+          "notas": "Café do Grinch pela manhã + Islands of Adventure. Pele sensível: tecidos macios e respiráveis.",
+          "pendencias": [],
+          "fotos": [
+            "looks/celina-2027-01-03.jpg"
+          ]
+        }
+      }
+    },
+    {
+      "data": "2027-01-03",
+      "looks": {
+        "marina": {
+          "status": "A Separar",
+          "pecas": "",
+          "notas": "Look ainda para separar.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "gama": {
+          "status": "A Separar",
+          "pecas": "",
+          "notas": "Look ainda para separar.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "malu": {
+          "status": "Em Montagem",
+          "pecas": "Regata amarela de alcinha e saia jeans com babado. Falta: casaco amarelo.",
+          "notas": "Universal Studios · Minion Land.",
+          "pendencias": [
+            "Falta Casaco Amarelo"
+          ],
+          "fotos": [
+            "looks/malu-2027-01-02.jpg"
+          ]
+        },
+        "mila": {
+          "status": "Em Montagem",
+          "pecas": "Regata amarela, calça azul-marinho e jaqueta jeans. Falta: camisa de manga longa azul-marinho.",
+          "notas": "Universal Studios · Minion Land.",
+          "pendencias": [
+            "Falta Camisa Manga Longa Marinho"
+          ],
+          "fotos": [
+            "looks/mila-2027-01-02.jpg"
+          ]
+        },
+        "celina": {
+          "status": "Definido",
+          "pecas": "Camiseta amarela, calça jeans e jaqueta puffer azul-marinho com estrelinhas.",
+          "notas": "Universal Studios · Minion Land. Pele sensível: priorizar tecidos macios e respiráveis.",
+          "pendencias": [],
+          "fotos": [
+            "looks/celina-2027-01-02.jpg"
+          ]
+        }
+      }
+    },
+    {
+      "data": "2027-01-04",
+      "looks": {
+        "marina": {
+          "status": "A Separar",
+          "pecas": "Pijama oficial do Mickey pela manhã: Pijama Inglês M + Short XGG",
+          "notas": "Café da Manhã Privado com Mickey e Minnie em Casa.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "gama": {
+          "status": "A Separar",
+          "pecas": "Pijama oficial do Mickey pela manhã: Pijama Conforto GG + Short XGG",
+          "notas": "Café da Manhã Privado com Mickey e Minnie em Casa.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "malu": {
+          "status": "Definido",
+          "pecas": "Camiseta branca Mickey Mouse, calça vermelha com listras brancas laterais e tiara da Minnie.",
+          "notas": "Pela manhã: pijama oficial do Mickey (12) no Café da Manhã Privado com Mickey e Minnie em Casa.",
+          "pendencias": [],
+          "fotos": [
+            "looks/malu-2027-01-04.jpg"
+          ]
+        },
+        "mila": {
+          "status": "Em Montagem",
+          "pecas": "Camiseta preta com Mickey, saia preta de babados, legging amarela, peça branca felpuda e tiara da Minnie. Obs.: \"falta casaco Amarelo (Malu)\".",
+          "notas": "Pela manhã: pijama oficial do Mickey (10) no Café da Manhã Privado com Mickey e Minnie em Casa.",
+          "pendencias": [
+            "Falta Casaco Amarelo"
+          ],
+          "fotos": [
+            "looks/mila-2027-01-04.jpg"
+          ]
+        },
+        "celina": {
+          "status": "Em Montagem",
+          "pecas": "Cardigã listrado vermelho e branco com flor, calça jeans e tiara vermelha. Falta: camisa com golinha.",
+          "notas": "Pela manhã: pijama oficial do Mickey (6) no Café da Manhã Privado. Pele sensível: conferir se o pijama é macio.",
+          "pendencias": [
+            "Falta Camisa Com Golinha"
+          ],
+          "fotos": [
+            "looks/celina-2027-01-04.jpg"
+          ]
+        }
+      }
+    },
+    {
+      "data": "2027-01-05",
+      "looks": {
+        "marina": {
+          "status": "A Separar",
+          "pecas": "",
+          "notas": "Look ainda para separar.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "gama": {
+          "status": "A Separar",
+          "pecas": "",
+          "notas": "Look ainda para separar.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "malu": {
+          "status": "Em Montagem",
+          "pecas": "Blusa pink estilo Jessie com renda/amarração e saia branca (lisa, rodada). Falta: saia branca plissada.",
+          "notas": "",
+          "pendencias": [
+            "Falta Saia Branca Plissada"
+          ],
+          "fotos": [
+            "looks/malu-2027-01-05.jpg"
+          ]
+        },
+        "mila": {
+          "status": "Em Montagem",
+          "pecas": "Camiseta branca com Forky (Toy Story) e calça jeans clara. Falta: luvas vermelhas (procurar camisa de manga longa vermelha).",
+          "notas": "",
+          "pendencias": [
+            "Falta Luvas Vermelhas / Camisa Manga Longa Vermelha"
+          ],
+          "fotos": [
+            "looks/mila-2027-01-05.jpg"
+          ]
+        },
+        "celina": {
+          "status": "Definido",
+          "pecas": "Vestido estilo Jessie (Toy Story): parte de cima branca com amarelo e vermelho, saia jeans com barra de vaquinha e cinto marrom.",
+          "notas": "Pele sensível: priorizar tecidos macios e respiráveis.",
+          "pendencias": [],
+          "fotos": [
+            "looks/celina-2027-01-05.jpg"
+          ]
+        }
+      }
+    },
+    {
+      "data": "2027-01-06",
+      "looks": {
+        "marina": {
+          "status": "A Separar",
+          "pecas": "",
+          "notas": "Look ainda para separar.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "gama": {
+          "status": "A Separar",
+          "pecas": "",
+          "notas": "Look ainda para separar.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "malu": {
+          "status": "Definido",
+          "pecas": "Blusa preta de manga longa e calça/saia cinza-clara.",
+          "notas": "",
+          "pendencias": [],
+          "fotos": [
+            "looks/malu-2027-01-06.jpg"
+          ]
+        },
+        "mila": {
+          "status": "Definido",
+          "pecas": "Blusa preta canelada de gola alta, jaqueta cinza de couro sintético e saia xadrez preto e branco.",
+          "notas": "",
+          "pendencias": [],
+          "fotos": [
+            "looks/mila-2027-01-06.jpg"
+          ]
+        },
+        "celina": {
+          "status": "Definido",
+          "pecas": "Blusa listrada preto e branco, jaqueta off-white, calça jeans preta e gorro off-white.",
+          "notas": "Pele sensível: priorizar tecidos macios e respiráveis.",
+          "pendencias": [],
+          "fotos": [
+            "looks/celina-2027-01-06.jpg"
+          ]
+        }
+      }
+    },
+    {
+      "data": "2027-01-07",
+      "looks": {
+        "marina": {
+          "status": "A Separar",
+          "pecas": "",
+          "notas": "Look ainda para separar.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "gama": {
+          "status": "A Separar",
+          "pecas": "",
+          "notas": "Look ainda para separar.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "malu": {
+          "status": "Definido",
+          "pecas": "Tricô marrom canelado, blusa/segunda pele cinza e saia xadrez marrom e off-white.",
+          "notas": "",
+          "pendencias": [],
+          "fotos": [
+            "looks/malu-2027-01-07.jpg"
+          ]
+        },
+        "mila": {
+          "status": "Definido",
+          "pecas": "Colete jeans, blusa/moletom cinza e saia marrom de babados (com etiqueta).",
+          "notas": "",
+          "pendencias": [],
+          "fotos": [
+            "looks/mila-2027-01-07.jpg"
+          ]
+        },
+        "celina": {
+          "status": "Definido",
+          "pecas": "Cardigã off-white com cerejinhas e calça jeans.",
+          "notas": "Pele sensível: priorizar tecidos macios e respiráveis.",
+          "pendencias": [],
+          "fotos": [
+            "looks/celina-2027-01-07.jpg"
+          ]
+        }
+      }
+    }
+  ],
+  "extras": [
+    {
+      "id": "mila",
+      "titulo": "Mila",
+      "itens": [
+        {
+          "titulo": "Conjuntinho Rosa",
+          "pecas": "Conjuntinho de moletinho rosa-claro: blusa de manga curta + shorts.",
+          "fotos": [
+            "looks/mila-casa-conjuntinho-rosa.jpg"
+          ]
+        },
+        {
+          "titulo": "Conjuntinho Verde",
+          "pecas": "Conjuntinho verde-menta: camiseta oversized + shorts com listras laterais vinho.",
+          "fotos": [
+            "looks/mila-casa-conjuntinho-verde.jpg"
+          ]
+        },
+        {
+          "titulo": "Camisetas Extras",
+          "pecas": "3 camisetas: branca com Forky (Toy Story), preta com Pluto e preta estampada (Mickey/parque).",
+          "fotos": [
+            "looks/mila-extras-camisetas.jpg"
+          ]
+        },
+        {
+          "titulo": "Short Jeans",
+          "pecas": "Short jeans com aplicações de estrelas.",
+          "fotos": [
+            "looks/mila-short-jeans.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "celina",
+      "titulo": "Celina",
+      "itens": [
+        {
+          "titulo": "Casa Confortável",
+          "pecas": "Camiseta preta estampada, camiseta vermelha com Minnie de poá e short jeans claro.",
+          "fotos": [
+            "looks/celina-casa-confortavel.jpg"
+          ]
+        },
+        {
+          "titulo": "Conjunto Floral",
+          "pecas": "Conjunto branco com estampa floral azul: blusa de manga comprida/cropped + shorts de babado.",
+          "fotos": [
+            "looks/celina-casa-conjunto-floral.jpg"
+          ]
+        },
+        {
+          "titulo": "Conjunto Moletom Azul Com Flores",
+          "pecas": "Conjunto de moletom azul-claro com flores off-white: blusa de manga comprida com cordão na barra + calça/legging combinando.",
+          "fotos": [
+            "looks/extra-sem-dona-conjunto-moletom-azul-flores.jpg"
+          ]
+        },
+        {
+          "titulo": "Conjunto Corações",
+          "pecas": "Conjunto off-white com mini corações vermelhos: camiseta oversized + shorts.",
+          "fotos": [
+            "looks/sem-dona-casa-confortavel-conjunto-coracoes.jpg"
+          ]
+        }
+      ]
+    }
+  ],
+  "compras": [
+    {
+      "grupo": "Marina",
+      "itens": [
+        {
+          "id": "marina-biquinis",
+          "texto": "2 biquínis",
+          "resolvido": false
+        },
+        {
+          "id": "marina-maquiagens",
+          "texto": "Maquiagens — Amazon",
+          "resolvido": false
+        }
+      ]
+    },
+    {
+      "grupo": "Gama",
+      "itens": [
+        {
+          "id": "gama-banho",
+          "texto": "2 roupas de banho (sungas/bermudas de banho)",
+          "resolvido": false
+        }
+      ]
+    },
+    {
+      "grupo": "Malu",
+      "itens": [
+        {
+          "id": "malu-biquinis",
+          "texto": "2 biquínis",
+          "resolvido": false
+        },
+        {
+          "id": "malu-camisa-tricot",
+          "texto": "Camisa tricot — falta no look de 29/12",
+          "resolvido": false
+        },
+        {
+          "id": "malu-casaco-amarelo",
+          "texto": "Casaco amarelo — falta no look de 03/01",
+          "resolvido": false
+        },
+        {
+          "id": "malu-saia-plissada",
+          "texto": "Saia branca plissada — falta no look de 05/01",
+          "resolvido": false
+        },
+        {
+          "id": "malu-polo-bear",
+          "texto": "Moletom Polo Bear da Ralph Lauren (comprar lá em Orlando)",
+          "resolvido": false
+        },
+        {
+          "id": "malu-moletom-reveillon",
+          "texto": "Moletom bonitinho pra noite de Réveillon (a confirmar se ainda precisa)",
+          "resolvido": false
+        },
+        {
+          "id": "malu-meia-fume",
+          "texto": "1 meia fumê",
+          "resolvido": false
+        },
+        {
+          "id": "malu-meia-cinza",
+          "texto": "1 meia cinza",
+          "resolvido": false
+        },
+        {
+          "id": "malu-saia-jeans",
+          "texto": "Saia jeans (já comprou)",
+          "resolvido": true
+        }
+      ]
+    },
+    {
+      "grupo": "Mila",
+      "itens": [
+        {
+          "id": "mila-biquinis",
+          "texto": "2 biquínis",
+          "resolvido": false
+        },
+        {
+          "id": "mila-conjuntos",
+          "texto": "2 a 3 conjuntinhos de moletinho levinho (calça e blusa, pra ficar em casa confortável)",
+          "resolvido": false
+        },
+        {
+          "id": "mila-blusinhas",
+          "texto": "2 a 3 blusinhas curtas (pra combinar com as calças dos conjuntinhos)",
+          "resolvido": false
+        },
+        {
+          "id": "mila-shorts",
+          "texto": "2 shortinhos (incluindo 1 shortinho jeans)",
+          "resolvido": false
+        },
+        {
+          "id": "mila-meiao-fume",
+          "texto": "Meião fumê — falta no look de 27/12",
+          "resolvido": false
+        },
+        {
+          "id": "mila-manga-marinho",
+          "texto": "Camisa manga longa azul-marinho — falta no look de 03/01",
+          "resolvido": false
+        },
+        {
+          "id": "mila-casaco-amarelo",
+          "texto": "Casaco amarelo compartilhado com a Malu — falta no look de 04/01",
+          "resolvido": false
+        },
+        {
+          "id": "mila-luvas-vermelhas",
+          "texto": "Luvas vermelhas / camisa manga longa vermelha — falta no look de 05/01",
+          "resolvido": false
+        },
+        {
+          "id": "mila-harry",
+          "texto": "Blusa com referência a Harry Potter (vinho, cinza ou parecida — olhar/comprar lá)",
+          "resolvido": false
+        },
+        {
+          "id": "mila-casaco-preto",
+          "texto": "Casaco preto versátil (encaminhado — só confirmar se fechou)",
+          "resolvido": false
+        },
+        {
+          "id": "mila-meia-cinza",
+          "texto": "1 meia cinza",
+          "resolvido": false
+        },
+        {
+          "id": "mila-moletons",
+          "texto": "Moletons de frio (já comprou 2: rosinha e preto/branco e preto, que já cobre o Réveillon)",
+          "resolvido": true
+        },
+        {
+          "id": "mila-calca-preta",
+          "texto": "Calça preta (vai usar a que já tem)",
+          "resolvido": true
+        }
+      ]
+    },
+    {
+      "grupo": "Celina",
+      "itens": [
+        {
+          "id": "celina-biquinis",
+          "texto": "2 biquínis (priorizar tecido macio/confortável por conta da pele sensível)",
+          "resolvido": false
+        },
+        {
+          "id": "celina-golinha",
+          "texto": "Camisa com golinha — falta no look de 04/01",
+          "resolvido": false
+        },
+        {
+          "id": "celina-moletom-reveillon",
+          "texto": "Blusinha aquecidinha e fofinha, tipo moletomzinho, pra noite de Réveillon (algodão macio e respirável)",
+          "resolvido": false
+        },
+        {
+          "id": "celina-samba",
+          "texto": "Tênis Sambinha (Adidas Samba) — comprar lá na viagem",
+          "resolvido": false
+        }
+      ]
+    },
+    {
+      "grupo": "As Três",
+      "itens": [
+        {
+          "id": "tres-termica",
+          "texto": "Blusa térmica branca interna (segunda pele) — 1 pra cada. Pra Celina, priorizar tecido bem macio/sem costura que irrite a pele sensível",
+          "resolvido": false
+        }
+      ]
+    },
+    {
+      "grupo": "A Confirmar",
+      "itens": [
+        {
+          "id": "confirmar-offwhite",
+          "texto": "Blusa off-white manga comprida (de lã ou rendinha) — H&M",
+          "resolvido": false
+        }
+      ]
+    }
+  ]
+}
