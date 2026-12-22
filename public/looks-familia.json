@@ -374,34 +374,31 @@
           "fotos": []
         },
         "malu": {
-          "status": "Em Montagem",
-          "pecas": "Regata amarela de alcinha e saia jeans com babado. Falta: casaco amarelo.",
+          "status": "Definido",
+          "pecas": "Calça jeans wide leg clara, jaqueta/moletom azul-marinho estilo college com \"H\" amarelo e listras amarelas, blusa rosa-clara.",
           "notas": "Café do Grinch pela manhã + Islands of Adventure.",
-          "pendencias": [
-            "Falta Casaco Amarelo"
-          ],
+          "pendencias": [],
           "fotos": [
-            "looks/malu-2027-01-02.jpg"
+            "looks/malu-2027-01-03.jpg"
           ]
         },
         "mila": {
-          "status": "Em Montagem",
-          "pecas": "Regata amarela, calça azul-marinho e jaqueta jeans. Falta: camisa de manga longa azul-marinho.",
+          "status": "Definido",
+          "pecas": "Camiseta branca com Edwiges (Harry Potter), calça jeans preta/escura e jaqueta college azul-marinho e vinho. Complemento do look: moletom cinza com estampa Hogwarts (brasão).",
           "notas": "Café do Grinch pela manhã + Islands of Adventure.",
-          "pendencias": [
-            "Falta Camisa Manga Longa Marinho"
-          ],
+          "pendencias": [],
           "fotos": [
-            "looks/mila-2027-01-02.jpg"
+            "looks/mila-2027-01-03.jpg",
+            "looks/mila-2027-01-03-complemento-moletom-hogwarts.jpg"
           ]
         },
         "celina": {
           "status": "Definido",
-          "pecas": "Camiseta amarela, calça jeans e jaqueta puffer azul-marinho com estrelinhas.",
+          "pecas": "Jaqueta college azul-marinho e vinho com listras amarelas, blusa cinza com gola polo branca e calça branca.",
           "notas": "Café do Grinch pela manhã + Islands of Adventure. Pele sensível: tecidos macios e respiráveis.",
           "pendencias": [],
           "fotos": [
-            "looks/celina-2027-01-02.jpg"
+            "looks/celina-2027-01-03.jpg"
           ]
         }
       }
@@ -424,31 +421,34 @@
           "fotos": []
         },
         "malu": {
-          "status": "Definido",
-          "pecas": "Calça jeans wide leg clara, jaqueta/moletom azul-marinho estilo college com \"H\" amarelo e listras amarelas, blusa rosa-clara.",
-          "notas": "",
-          "pendencias": [],
+          "status": "Em Montagem",
+          "pecas": "Regata amarela de alcinha e saia jeans com babado. Falta: casaco amarelo.",
+          "notas": "Universal Studios · Minion Land.",
+          "pendencias": [
+            "Falta Casaco Amarelo"
+          ],
           "fotos": [
-            "looks/malu-2027-01-03.jpg"
+            "looks/malu-2027-01-02.jpg"
           ]
         },
         "mila": {
-          "status": "Definido",
-          "pecas": "Camiseta branca com Edwiges (Harry Potter), calça jeans preta/escura e jaqueta college azul-marinho e vinho. Complemento do look: moletom cinza com estampa Hogwarts (brasão).",
-          "notas": "",
-          "pendencias": [],
+          "status": "Em Montagem",
+          "pecas": "Regata amarela, calça azul-marinho e jaqueta jeans. Falta: camisa de manga longa azul-marinho.",
+          "notas": "Universal Studios · Minion Land.",
+          "pendencias": [
+            "Falta Camisa Manga Longa Marinho"
+          ],
           "fotos": [
-            "looks/mila-2027-01-03.jpg",
-            "looks/mila-2027-01-03-complemento-moletom-hogwarts.jpg"
+            "looks/mila-2027-01-02.jpg"
           ]
         },
         "celina": {
           "status": "Definido",
-          "pecas": "Jaqueta college azul-marinho e vinho com listras amarelas, blusa cinza com gola polo branca e calça branca.",
-          "notas": "Pele sensível: priorizar tecidos macios e respiráveis.",
+          "pecas": "Camiseta amarela, calça jeans e jaqueta puffer azul-marinho com estrelinhas.",
+          "notas": "Universal Studios · Minion Land. Pele sensível: priorizar tecidos macios e respiráveis.",
           "pendencias": [],
           "fotos": [
-            "looks/celina-2027-01-03.jpg"
+            "looks/celina-2027-01-02.jpg"
           ]
         }
       }
@@ -698,13 +698,7 @@
           "fotos": [
             "looks/celina-casa-conjunto-floral.jpg"
           ]
-        }
-      ]
-    },
-    {
-      "id": "a-confirmar",
-      "titulo": "A Confirmar Dona",
-      "itens": [
+        },
         {
           "titulo": "Conjunto Moletom Azul Com Flores",
           "pecas": "Conjunto de moletom azul-claro com flores off-white: blusa de manga comprida com cordão na barra + calça/legging combinando.",
@@ -763,7 +757,7 @@
         },
         {
           "id": "malu-casaco-amarelo",
-          "texto": "Casaco amarelo — falta no look de 02/01",
+          "texto": "Casaco amarelo — falta no look de 03/01",
           "resolvido": false
         },
         {
@@ -828,7 +822,7 @@
         },
         {
           "id": "mila-manga-marinho",
-          "texto": "Camisa manga longa azul-marinho — falta no look de 02/01",
+          "texto": "Camisa manga longa azul-marinho — falta no look de 03/01",
           "resolvido": false
         },
         {
