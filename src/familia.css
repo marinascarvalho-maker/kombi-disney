@@ -1,0 +1,119 @@
+.familia-app .tabbar {
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+}
+.familia-app .tabbar button { font-size: 0.46rem; }
+.familia-app .tabbar img { width: 20px; height: 20px; }
+
+.looks-lede { margin: 0 0 10px; }
+.looks-modos,
+.looks-membros {
+  position: static;
+  margin-bottom: 8px;
+}
+.looks-membros { margin: 4px 0 10px; }
+
+.look-day { margin: 14px 0 18px; }
+.look-day-head h2 {
+  font-family: Fredoka, Nunito, sans-serif;
+  font-size: 1.35rem;
+  margin: 0 0 4px;
+}
+.look-grupo {
+  margin: 4px 0 0;
+  font-weight: 800;
+}
+.look-grid { display: grid; gap: 10px; }
+.look-card { margin: 10px 0; }
+.look-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.look-card h3 {
+  margin: 0;
+  font-family: Fredoka, Nunito, sans-serif;
+  font-size: 1.15rem;
+}
+.look-pecas { margin: 8px 0 0; font-weight: 800; }
+.look-vazio { color: var(--muted); font-weight: 700; }
+.look-notas { margin: 6px 0 0; color: var(--muted); }
+.look-status-ok { background: var(--tint-verde); box-shadow: inset 0 -3px 0 var(--verde); }
+.look-status-montagem { background: var(--tint-laranja); box-shadow: inset 0 -3px 0 var(--laranja); }
+.look-status-definir { background: var(--tint-amarelo); box-shadow: inset 0 -3px 0 var(--amarelo); }
+
+.look-foto {
+  display: block;
+  width: 100%;
+  margin: 10px 0 0;
+  padding: 0;
+  border: 0;
+  background: #000;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.look-foto img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: center 18%;
+}
+
+.look-membro-nome {
+  font-family: Fredoka, Nunito, sans-serif;
+  font-size: 1.4rem;
+  margin: 16px 0 6px;
+}
+
+.looks-compras { margin-top: 18px; }
+.looks-compras summary {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  font-family: Fredoka, Nunito, sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.looks-compras .dica-grupo { margin-top: 12px; }
+.looks-compras .dica-grupo h3 {
+  margin: 0 0 6px;
+  font-family: Fredoka, Nunito, sans-serif;
+}
+
+.looks-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: rgb(0 0 0 / 94%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: calc(16px + env(safe-area-inset-top)) 16px calc(16px + env(safe-area-inset-bottom));
+}
+.looks-lightbox img {
+  max-width: min(100%, 480px);
+  max-height: calc(100dvh - 96px);
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 16px;
+}
+.looks-lightbox-close {
+  align-self: flex-end;
+  margin-bottom: 10px;
+  border: 0;
+  background: var(--amarelo);
+  color: #1A1400;
+  border-radius: 999px;
+  min-height: 44px;
+  padding: 8px 16px;
+  font-weight: 800;
+}
+
+@media (max-width: 360px) {
+  .familia-app .tabbar button { font-size: 0.42rem; }
+  .familia-app .tabbar img { width: 18px; height: 18px; }
+}

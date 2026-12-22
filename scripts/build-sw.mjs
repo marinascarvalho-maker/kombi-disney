@@ -82,6 +82,11 @@ async function networkFirst(request) {
   const cached = await matchAny(request)
   if (cached) return cached
   if (request.mode === 'navigate') {
+    const path = new URL(request.url).pathname
+    if (path.endsWith('/familia.html') || path.endsWith('/familia')) {
+      const familia = await matchAny(new URL('./familia.html', self.registration.scope).href)
+      if (familia) return familia
+    }
     const index = await matchAny(new URL('./index.html', self.registration.scope).href)
     const root = await matchAny(new URL('./', self.registration.scope).href)
     if (index) return index
@@ -97,7 +102,9 @@ self.addEventListener('fetch', (event) => {
   if (url.protocol !== 'http:' && url.protocol !== 'https:') return
   const fresh = url.pathname.endsWith('viagem.json')
     || url.pathname.endsWith('como-chegar.json')
+    || url.pathname.endsWith('looks-familia.json')
     || url.pathname.endsWith('index.html')
+    || url.pathname.endsWith('familia.html')
     || url.pathname.endsWith('sw.js')
     || url.pathname.endsWith('/')
   if (url.hostname === 'api.open-meteo.com' || fresh) {

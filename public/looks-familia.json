@@ -1,0 +1,368 @@
+{
+  "titulo": "Looks da Família",
+  "atualizado_em": "2026-12-22",
+  "membros": [
+    {
+      "id": "marina",
+      "nome": "Marina",
+      "idade": null,
+      "notas": ""
+    },
+    {
+      "id": "gama",
+      "nome": "Gama",
+      "idade": null,
+      "notas": ""
+    },
+    {
+      "id": "malu",
+      "nome": "Malu",
+      "idade": 13,
+      "notas": ""
+    },
+    {
+      "id": "mila",
+      "nome": "Mila",
+      "idade": 10,
+      "notas": ""
+    },
+    {
+      "id": "celina",
+      "nome": "Celina",
+      "idade": 6,
+      "notas": "Pele sensível / dermatite atópica: priorizar tecidos macios e respiráveis."
+    }
+  ],
+  "dias": [
+    {
+      "data": "2026-12-26",
+      "looks": {
+        "marina": {
+          "status": "Definido",
+          "pecas": "Camisa Preta oficial da viagem (P) + look confortável de voo",
+          "notas": "Fardinha preta da viagem no embarque. Prefira peças folgadas para o voo longo.",
+          "foto": null
+        },
+        "gama": {
+          "status": "Definido",
+          "pecas": "Camisa Preta oficial da viagem (G) + look confortável de voo",
+          "notas": "Fardinha preta da viagem no embarque. Prefira peças folgadas para o voo longo.",
+          "foto": null
+        },
+        "malu": {
+          "status": "Definido",
+          "pecas": "Camisa Preta oficial da viagem (14) + look confortável de voo",
+          "notas": "Fardinha preta da viagem no embarque. Prefira peças folgadas para o voo longo.",
+          "foto": null
+        },
+        "mila": {
+          "status": "Definido",
+          "pecas": "Camisa Preta oficial da viagem (12) + look confortável de voo",
+          "notas": "Fardinha preta da viagem no embarque. Prefira peças folgadas para o voo longo.",
+          "foto": null
+        },
+        "celina": {
+          "status": "Definido",
+          "pecas": "Camisa Preta oficial da viagem (6) + look confortável de voo",
+          "notas": "Fardinha preta da viagem no embarque. Pele sensível: conferir se a camisa é macia e se a etiqueta não incomoda.",
+          "foto": null
+        }
+      }
+    },
+    {
+      "data": "2026-12-27",
+      "looks": {
+        "marina": { "status": "A Definir", "pecas": "", "notas": "Look livre. Card pronto para preencher.", "foto": null },
+        "gama": { "status": "A Definir", "pecas": "", "notas": "Look livre. Card pronto para preencher.", "foto": null },
+        "malu": { "status": "A Definir", "pecas": "", "notas": "Look livre. Card pronto para preencher.", "foto": null },
+        "mila": { "status": "A Definir", "pecas": "", "notas": "Look livre. Card pronto para preencher.", "foto": null },
+        "celina": { "status": "A Definir", "pecas": "", "notas": "Look livre. Pele sensível: priorizar tecidos macios e respiráveis.", "foto": null }
+      }
+    },
+    {
+      "data": "2026-12-28",
+      "looks": {
+        "marina": {
+          "status": "Definido",
+          "pecas": "Camisa Conforto Off-White com ribana vermelha oficial da viagem (P), inicial M / Mickey",
+          "notas": "Look combinado do Magic Kingdom: off-white com vermelho.",
+          "foto": null
+        },
+        "gama": {
+          "status": "Definido",
+          "pecas": "Camisa Conforto Off-White com ribana vermelha oficial da viagem (G), inicial GF / Mickey",
+          "notas": "Look combinado do Magic Kingdom: off-white com vermelho.",
+          "foto": null
+        },
+        "malu": {
+          "status": "Definido",
+          "pecas": "Camisa Conforto Off-White com ribana vermelha oficial da viagem (12), inicial M / Mickey",
+          "notas": "Look combinado do Magic Kingdom: off-white com vermelho.",
+          "foto": null
+        },
+        "mila": {
+          "status": "Definido",
+          "pecas": "Camisa Conforto Off-White com ribana vermelha oficial da viagem (10), inicial M / Minnie",
+          "notas": "Look combinado do Magic Kingdom: off-white com vermelho.",
+          "foto": null
+        },
+        "celina": {
+          "status": "Definido",
+          "pecas": "Camisa Conforto Off-White com ribana vermelha oficial da viagem (6), inicial C / Minnie",
+          "notas": "Look combinado do Magic Kingdom. Pele sensível: conferir toque do tecido e da ribana.",
+          "foto": null
+        }
+      }
+    },
+    {
+      "data": "2026-12-29",
+      "looks": {
+        "marina": { "status": "A Definir", "pecas": "", "notas": "Look livre. Card pronto para preencher.", "foto": null },
+        "gama": { "status": "A Definir", "pecas": "", "notas": "Look livre. Card pronto para preencher.", "foto": null },
+        "malu": { "status": "A Definir", "pecas": "", "notas": "Look livre. Card pronto para preencher.", "foto": null },
+        "mila": { "status": "A Definir", "pecas": "", "notas": "Look livre. Card pronto para preencher.", "foto": null },
+        "celina": { "status": "A Definir", "pecas": "", "notas": "Look livre. Pele sensível: priorizar tecidos macios e respiráveis.", "foto": null }
+      }
+    },
+    {
+      "data": "2026-12-30",
+      "looks": {
+        "marina": { "status": "A Definir", "pecas": "", "notas": "Look livre. Card pronto para preencher.", "foto": null },
+        "gama": { "status": "A Definir", "pecas": "", "notas": "Look livre. Card pronto para preencher.", "foto": null },
+        "malu": { "status": "A Definir", "pecas": "", "notas": "Look livre. Card pronto para preencher.", "foto": null },
+        "mila": { "status": "A Definir", "pecas": "", "notas": "Look livre. Card pronto para preencher.", "foto": null },
+        "celina": { "status": "A Definir", "pecas": "", "notas": "Look livre. Pele sensível: priorizar tecidos macios e respiráveis.", "foto": null }
+      }
+    },
+    {
+      "data": "2026-12-31",
+      "looks": {
+        "marina": {
+          "status": "A Definir",
+          "pecas": "",
+          "notas": "Noite fria no Réveillon / The Lights Fest. Levar camada térmica.",
+          "foto": null
+        },
+        "gama": {
+          "status": "A Definir",
+          "pecas": "",
+          "notas": "Noite fria no Réveillon / The Lights Fest. Levar camada térmica.",
+          "foto": null
+        },
+        "malu": {
+          "status": "Em Montagem",
+          "pecas": "Moletom de Réveillon",
+          "notas": "Ainda falta confirmar o moletom da noite. Noite fria: prever camada térmica.",
+          "foto": null
+        },
+        "mila": {
+          "status": "Definido",
+          "pecas": "Moletom preto / branco e preto já comprado",
+          "notas": "O moletom de frio já cobre o Réveillon. Noite fria: prever camada extra se precisar.",
+          "foto": null
+        },
+        "celina": {
+          "status": "Em Montagem",
+          "pecas": "Moletom de Réveillon",
+          "notas": "Priorizar algodão macio e respirável pela pele sensível. Noite fria: camada térmica sem costura que irrite.",
+          "foto": null
+        }
+      }
+    },
+    {
+      "data": "2027-01-01",
+      "looks": {
+        "marina": { "status": "A Definir", "pecas": "", "notas": "Look livre. Card pronto para preencher.", "foto": null },
+        "gama": { "status": "A Definir", "pecas": "", "notas": "Look livre. Card pronto para preencher.", "foto": null },
+        "malu": { "status": "A Definir", "pecas": "", "notas": "Look livre. Card pronto para preencher.", "foto": null },
+        "mila": { "status": "A Definir", "pecas": "", "notas": "Look livre. Card pronto para preencher.", "foto": null },
+        "celina": { "status": "A Definir", "pecas": "", "notas": "Look livre. Pele sensível: priorizar tecidos macios e respiráveis.", "foto": null }
+      }
+    },
+    {
+      "data": "2027-01-02",
+      "looks": {
+        "marina": {
+          "status": "A Definir",
+          "pecas": "",
+          "notas": "Café do Grinch pela manhã (tema natalino opcional) + Islands of Adventure.",
+          "foto": null
+        },
+        "gama": {
+          "status": "A Definir",
+          "pecas": "",
+          "notas": "Café do Grinch pela manhã (tema natalino opcional) + Islands of Adventure.",
+          "foto": null
+        },
+        "malu": {
+          "status": "Definido",
+          "pecas": "Moletom azul-marinho Hogwarts (letra H amarela + Edwiges) com golinha polo branca por baixo + calça jeans wide leg clara rasgada nos joelhos + tênis branco estilo Samba",
+          "notas": "Levar blusinha fininha por baixo para o caso de calor à tarde. Checar o conforto do tênis para o dia inteiro no parque.",
+          "foto": "looks/malu-hogwarts.jpg"
+        },
+        "mila": {
+          "status": "Em Montagem",
+          "pecas": "Tema Harry Potter",
+          "notas": "Aguardando a blusa vinho, cinza ou parecida com referência a Harry Potter.",
+          "foto": null
+        },
+        "celina": {
+          "status": "A Definir",
+          "pecas": "",
+          "notas": "Café do Grinch pela manhã (tema natalino opcional) + Islands of Adventure. Pele sensível: tecidos macios e respiráveis.",
+          "foto": null
+        }
+      }
+    },
+    {
+      "data": "2027-01-03",
+      "looks": {
+        "marina": { "status": "A Definir", "pecas": "", "notas": "Look livre no Universal Studios. Card pronto para preencher.", "foto": null },
+        "gama": { "status": "A Definir", "pecas": "", "notas": "Look livre no Universal Studios. Card pronto para preencher.", "foto": null },
+        "malu": {
+          "status": "Em Montagem",
+          "pecas": "Tema Minions",
+          "notas": "Look a montar para o Universal Studios.",
+          "foto": null
+        },
+        "mila": {
+          "status": "Em Montagem",
+          "pecas": "Tema Minions",
+          "notas": "Look a montar para o Universal Studios.",
+          "foto": null
+        },
+        "celina": { "status": "A Definir", "pecas": "", "notas": "Look livre no Universal Studios. Pele sensível: priorizar tecidos macios e respiráveis.", "foto": null }
+      }
+    },
+    {
+      "data": "2027-01-04",
+      "looks": {
+        "marina": {
+          "status": "Definido",
+          "pecas": "Pijama oficial do Mickey pela manhã: Pijama Inglês M + Short XGG",
+          "notas": "Café da Manhã Privado com Mickey e Minnie em Casa.",
+          "foto": null
+        },
+        "gama": {
+          "status": "Definido",
+          "pecas": "Pijama oficial do Mickey pela manhã: Pijama Conforto GG + Short XGG",
+          "notas": "Café da Manhã Privado com Mickey e Minnie em Casa.",
+          "foto": null
+        },
+        "malu": {
+          "status": "Definido",
+          "pecas": "Pijama oficial do Mickey pela manhã (12)",
+          "notas": "Café da Manhã Privado com Mickey e Minnie em Casa.",
+          "foto": null
+        },
+        "mila": {
+          "status": "Definido",
+          "pecas": "Pijama oficial do Mickey pela manhã (10)",
+          "notas": "Café da Manhã Privado com Mickey e Minnie em Casa.",
+          "foto": null
+        },
+        "celina": {
+          "status": "Definido",
+          "pecas": "Pijama oficial do Mickey pela manhã (6)",
+          "notas": "Café da Manhã Privado com Mickey e Minnie em Casa. Pele sensível: conferir se o pijama é macio.",
+          "foto": null
+        }
+      }
+    },
+    {
+      "data": "2027-01-05",
+      "looks": {
+        "marina": { "status": "A Definir", "pecas": "", "notas": "Look livre. Card pronto para preencher.", "foto": null },
+        "gama": { "status": "A Definir", "pecas": "", "notas": "Look livre. Card pronto para preencher.", "foto": null },
+        "malu": { "status": "A Definir", "pecas": "", "notas": "Look livre. Card pronto para preencher.", "foto": null },
+        "mila": { "status": "A Definir", "pecas": "", "notas": "Look livre. Card pronto para preencher.", "foto": null },
+        "celina": { "status": "A Definir", "pecas": "", "notas": "Look livre. Pele sensível: priorizar tecidos macios e respiráveis.", "foto": null }
+      }
+    },
+    {
+      "data": "2027-01-06",
+      "looks": {
+        "marina": { "status": "A Definir", "pecas": "", "notas": "Look livre. Card pronto para preencher.", "foto": null },
+        "gama": { "status": "A Definir", "pecas": "", "notas": "Look livre. Card pronto para preencher.", "foto": null },
+        "malu": { "status": "A Definir", "pecas": "", "notas": "Look livre. Card pronto para preencher.", "foto": null },
+        "mila": { "status": "A Definir", "pecas": "", "notas": "Look livre. Card pronto para preencher.", "foto": null },
+        "celina": { "status": "A Definir", "pecas": "", "notas": "Look livre. Pele sensível: priorizar tecidos macios e respiráveis.", "foto": null }
+      }
+    },
+    {
+      "data": "2027-01-07",
+      "looks": {
+        "marina": { "status": "A Definir", "pecas": "", "notas": "Look livre na volta. Card pronto para preencher.", "foto": null },
+        "gama": { "status": "A Definir", "pecas": "", "notas": "Look livre na volta. Card pronto para preencher.", "foto": null },
+        "malu": { "status": "A Definir", "pecas": "", "notas": "Look livre na volta. Card pronto para preencher.", "foto": null },
+        "mila": { "status": "A Definir", "pecas": "", "notas": "Look livre na volta. Card pronto para preencher.", "foto": null },
+        "celina": { "status": "A Definir", "pecas": "", "notas": "Look livre na volta. Pele sensível: priorizar tecidos macios e respiráveis.", "foto": null }
+      }
+    }
+  ],
+  "compras": [
+    {
+      "grupo": "Marina",
+      "itens": [
+        { "id": "marina-biquinis", "texto": "2 biquínis", "resolvido": false },
+        { "id": "marina-maquiagens", "texto": "Maquiagens — Amazon", "resolvido": false }
+      ]
+    },
+    {
+      "grupo": "Gama",
+      "itens": [
+        { "id": "gama-banho", "texto": "2 roupas de banho (sungas/bermudas de banho)", "resolvido": false }
+      ]
+    },
+    {
+      "grupo": "Malu",
+      "itens": [
+        { "id": "malu-biquinis", "texto": "2 biquínis", "resolvido": false },
+        { "id": "malu-saia-plissada", "texto": "Saia branca plissada nova", "resolvido": false },
+        { "id": "malu-polo-bear", "texto": "Moletom Polo Bear da Ralph Lauren (comprar lá em Orlando)", "resolvido": false },
+        { "id": "malu-moletom-reveillon", "texto": "Moletom bonitinho pra noite de Réveillon (a confirmar se ainda precisa)", "resolvido": false },
+        { "id": "malu-meia-fume", "texto": "1 meia fumê", "resolvido": false },
+        { "id": "malu-meia-cinza", "texto": "1 meia cinza", "resolvido": false },
+        { "id": "malu-trico", "texto": "Tricô off-white (loja a confirmar)", "resolvido": false },
+        { "id": "malu-saia-jeans", "texto": "Saia jeans (já comprou)", "resolvido": true }
+      ]
+    },
+    {
+      "grupo": "Mila",
+      "itens": [
+        { "id": "mila-biquinis", "texto": "2 biquínis", "resolvido": false },
+        { "id": "mila-conjuntos", "texto": "2 a 3 conjuntinhos de moletinho levinho (calça e blusa, pra ficar em casa confortável)", "resolvido": false },
+        { "id": "mila-blusinhas", "texto": "2 a 3 blusinhas curtas (pra combinar com as calças dos conjuntinhos)", "resolvido": false },
+        { "id": "mila-shorts", "texto": "2 shortinhos (incluindo 1 shortinho jeans)", "resolvido": false },
+        { "id": "mila-harry", "texto": "Blusa com referência a Harry Potter (vinho, cinza ou parecida — olhar/comprar lá)", "resolvido": false },
+        { "id": "mila-casaco-preto", "texto": "Casaco preto versátil (encaminhado — só confirmar se fechou)", "resolvido": false },
+        { "id": "mila-meia-fume", "texto": "1 meia fumê", "resolvido": false },
+        { "id": "mila-meia-cinza", "texto": "1 meia cinza", "resolvido": false },
+        { "id": "mila-manga-marinho", "texto": "Blusa de manga comprida azul-marinho — H&M", "resolvido": false },
+        { "id": "mila-moletons", "texto": "Moletons de frio (já comprou 2: rosinha e preto/branco e preto, que já cobre o Réveillon)", "resolvido": true },
+        { "id": "mila-calca-preta", "texto": "Calça preta (vai usar a que já tem)", "resolvido": true }
+      ]
+    },
+    {
+      "grupo": "Celina",
+      "itens": [
+        { "id": "celina-biquinis", "texto": "2 biquínis (priorizar tecido macio/confortável por conta da pele sensível)", "resolvido": false },
+        { "id": "celina-moletom-reveillon", "texto": "Blusinha aquecidinha e fofinha, tipo moletomzinho, pra noite de Réveillon (algodão macio e respirável)", "resolvido": false },
+        { "id": "celina-samba", "texto": "Tênis Sambinha (Adidas Samba) — comprar lá na viagem", "resolvido": false }
+      ]
+    },
+    {
+      "grupo": "As Três",
+      "itens": [
+        { "id": "tres-termica", "texto": "Blusa térmica branca interna (segunda pele) — 1 pra cada. Pra Celina, priorizar tecido bem macio/sem costura que irrite a pele sensível", "resolvido": false }
+      ]
+    },
+    {
+      "grupo": "A Confirmar",
+      "itens": [
+        { "id": "confirmar-offwhite", "texto": "Blusa off-white manga comprida (de lã ou rendinha) — H&M", "resolvido": false },
+        { "id": "confirmar-golinha", "texto": "Camisa de golinha fofa — H&M", "resolvido": false }
+      ]
+    }
+  ]
+}

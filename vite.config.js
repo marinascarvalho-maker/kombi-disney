@@ -7,6 +7,12 @@ export default defineConfig({
     assetsDir: 'assets',
     sourcemap: false,
     emptyOutDir: true,
+    rollupOptions: {
+      input: {
+        main: 'index.html',
+        familia: 'familia.html',
+      },
+    },
   },
   server: {
     host: '127.0.0.1',
