@@ -414,7 +414,7 @@
      "lugar": null,
      "quem": null,
      "quem_texto": "19 pessoas",
-     "detalhe": "Opções de jantar depois do ICE!, às 18h45, para 19 pessoas.\n1. LongHorn Steakhouse — ~5 min do Gaylord Palms, East Kissimmee, 5351 W Irlo Bronson Memorial Hwy, (407) 396-9556. Obs.: não aceita reserva com antecedência (fila no dia / ligar pro gerente para grupo grande).\n2. Jantar Dentro do Gaylord Palms — destaque para Villa de Flora (buffet mediterrâneo/internacional, ideal para crianças e grupo grande; (407) 586-1114), ou MOOR / Wreckers Sports Bar (grupos 10+: PalmsRestaurantSales@GaylordHotels.com).",
+     "detalhe": "Opções de Jantar (18h45 · 19 pessoas):\n1. LongHorn Steakhouse (~5 min do Gaylord Palms · obs.: não reserva com antecedência).\n2. Jantar dentro do Gaylord Palms: Old Hickory Steakhouse ou MOOR.",
      "link": null,
      "periodo": "noite",
      "nome": "Opções de Jantar (18h45 · 19 pessoas)",
@@ -2853,16 +2853,17 @@
     "itens": [
      {
       "titulo": "LongHorn Steakhouse",
-      "detalhe": "~5 min do Gaylord Palms, East Kissimmee — 5351 W Irlo Bronson Memorial Hwy. Obs.: não aceita reserva com antecedência (fila no dia / ligar pro gerente para grupo grande).",
+      "detalhe": "~5 min do Gaylord Palms · obs.: não reserva com antecedência.",
       "contatos": [
        { "tipo": "tel", "rotulo": "(407) 396-9556", "valor": "+1 407 396-9556" }
       ]
      },
      {
       "titulo": "Jantar Dentro do Gaylord Palms",
-      "detalhe": "Destaque para Villa de Flora (buffet mediterrâneo/internacional, ideal para crianças e grupo grande). Também MOOR ou Wreckers Sports Bar. Grupos 10+.",
+      "detalhe": "Old Hickory Steakhouse ou MOOR.",
       "contatos": [
-       { "tipo": "tel", "rotulo": "Villa de Flora (407) 586-1114", "valor": "+1 407 586-1114" },
+       { "tipo": "tel", "rotulo": "Old Hickory (407) 586-1600", "valor": "+1 407 586-1600" },
+       { "tipo": "tel", "rotulo": "MOOR (407) 586-1101", "valor": "+1 407 586-1101" },
        { "tipo": "mailto", "rotulo": "PalmsRestaurantSales@GaylordHotels.com", "valor": "PalmsRestaurantSales@GaylordHotels.com" }
       ]
      }
@@ -3326,6 +3327,187 @@
        "nome": "Spray Fixador Milani",
        "preco": "US$ 10,99",
        "detalhe": "Make It Last Original 24h (indicação baratinha!)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "target-beleza-anadelavegam",
+   "categoria": "Target",
+   "badge": "Target Beauty Studio · Parte 2",
+   "titulo": "Achadinhos de Beleza na Target",
+   "loja": "Target Beauty Studio",
+   "resumo": "Lista do reel da @anadelavegam com achadinhos de higiene, skincare, maquiagem, corpo, cabelo e sono na Target. Preços de referência quando o vídeo mostrou o valor.",
+   "instagram": "https://www.instagram.com/reel/Dd30UiEBV77/",
+   "credito": "@anadelavegam",
+   "imagem": "./dicas/target-achadinhos.jpg",
+   "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Target%2C+3200+Rolling+Oaks+Blvd%2C+Kissimmee%2C+FL+34747&travelmode=driving",
+   "maps_rotulo": "Ver Target Mais Perto",
+   "itens": [
+    {
+     "grupo": "Higiene Bucal",
+     "produtos": [
+      {
+       "nome": "Kit Completo TheraBreath",
+       "detalhe": "Enxaguante Icy Mint, pasta Whitening, sachês de viagem e pastilhas"
+      },
+      {
+       "nome": "Raspador de Língua",
+       "detalhe": "Para completar a rotina de higiene bucal"
+      },
+      {
+       "nome": "Fios Dentais Grin",
+       "detalhe": "Com estojinho"
+      },
+      {
+       "nome": "Crest 3D Whitestrips",
+       "detalhe": "1 Hour Express"
+      },
+      {
+       "nome": "Listerine Cool Mint",
+       "detalhe": "Sachês de bolso"
+      },
+      {
+       "nome": "Colgate Wisp",
+       "preco": "US$ 5,99",
+       "detalhe": "Escovinhas descartáveis, não precisa de água"
+      },
+      {
+       "nome": "Estojo up&up para Placa ou Aparelho",
+       "preco": "US$ 3,99",
+       "detalhe": "Estojo ventilado"
+      }
+     ]
+    },
+    {
+     "grupo": "Skincare",
+     "produtos": [
+      {
+       "nome": "Água Micelar Garnier",
+       "detalhe": "Tampa verde, com ácido hialurônico e aloe"
+      },
+      {
+       "nome": "Tônico Thayers",
+       "detalhe": "Rose Petal"
+      },
+      {
+       "nome": "Sabonete Facial Prequel Gleanser"
+      },
+      {
+       "nome": "Toalhinhas Descartáveis Clean Skin Club",
+       "preco": "US$ 5,99"
+      }
+     ]
+    },
+    {
+     "grupo": "Maquiagem & Perfumes",
+     "produtos": [
+      {
+       "nome": "Adesivos de Espinha Starface"
+      },
+      {
+       "nome": "Hero Mighty Patch Invisible+",
+       "preco": "US$ 12,99"
+      },
+      {
+       "nome": "Gelatina de Colágeno Mimi Time"
+      },
+      {
+       "nome": "Physicians Formula Butter Glow Bronzing Serum",
+       "detalhe": "Dupe do Victoria Beckham"
+      },
+      {
+       "nome": "Paleta about-face Highlighting Pearls"
+      },
+      {
+       "nome": "Primer e.l.f. Power Grip"
+      },
+      {
+       "nome": "Gel de Sobrancelha Maybelline Super Lock"
+      },
+      {
+       "nome": "Lip Stain Peel-Off Sacheu"
+      },
+      {
+       "nome": "Perfumes e Body Mists fine'ry",
+       "detalhe": "Inspirações de importados, como Desert Spirit e Not Another Cherry"
+      }
+     ]
+    },
+    {
+     "grupo": "Corpo & Olhos",
+     "produtos": [
+      {
+       "nome": "Vaseline Bastão Corporal"
+      },
+      {
+       "nome": "Vaseline Mini Lip Therapy",
+       "preco": "US$ 1,99"
+      },
+      {
+       "nome": "Vaseline Óleo Iluminador Radiant X Golden Hour"
+      },
+      {
+       "nome": "Aquaphor Pomada"
+      },
+      {
+       "nome": "Aquaphor Máscaras de Pé"
+      },
+      {
+       "nome": "Colírio Lumify Preservative Free",
+       "preco": "US$ 22,49",
+       "detalhe": "Pegar a versão sem conservantes"
+      },
+      {
+       "nome": "Colírio Bausch & Lomb",
+       "preco": "US$ 3,49"
+      }
+     ]
+    },
+    {
+     "grupo": "Cabelo & Sono",
+     "produtos": [
+      {
+       "nome": "Toalhas de Microfibra up&up"
+      },
+      {
+       "nome": "Shampoo Seco Batiste Dark Hair",
+       "preco": "US$ 10,49",
+       "detalhe": "Não deixa branco"
+      },
+      {
+       "nome": "L'Oréal Ever Pure",
+       "detalhe": "Linha sem sulfato"
+      },
+      {
+       "nome": "Máscara de Seda com Peso Nodpod"
+      },
+      {
+       "nome": "Royal Tape",
+       "detalhe": "Mouth tape"
+      }
+     ]
+    },
+    {
+     "grupo": "Bônus (Muito Procurados)",
+     "produtos": [
+      {
+       "nome": "Vela Boy Smells",
+       "detalhe": "Vanilla Era"
+      },
+      {
+       "nome": "Magic Molecule Skin Spray"
+      },
+      {
+       "nome": "Bastão Antifrizz Slick Hair Co."
+      },
+      {
+       "nome": "Piranhas Machete",
+       "preco": "US$ 35"
+      },
+      {
+       "nome": "Sarely Lip Combo 5 em 1"
       }
      ]
     }

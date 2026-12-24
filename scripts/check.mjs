@@ -248,6 +248,25 @@ assert.equal(targetDica.imagem, './dicas/target-achadinhos.jpg')
 assert.equal(targetDica.instagram, 'https://www.instagram.com/reel/DcCT00gK4HW/')
 assert.equal(targetDica.itens.flatMap((grupo) => grupo.produtos).length, 17)
 assert.equal(readFileSync('public/dicas/target-achadinhos.jpg').length > 1000, true)
+const belezaTarget = viagem.dicasCompras.find((dica) => dica.id === 'target-beleza-anadelavegam')
+assert.equal(belezaTarget.categoria, 'Target')
+assert.equal(belezaTarget.titulo, 'Achadinhos de Beleza na Target')
+assert.equal(titleCasePt(belezaTarget.titulo), 'Achadinhos de Beleza na Target')
+assert.equal(belezaTarget.instagram, 'https://www.instagram.com/reel/Dd30UiEBV77/')
+assert.equal(belezaTarget.credito, '@anadelavegam')
+assert.deepEqual(belezaTarget.itens.map((grupo) => grupo.grupo), [
+  'Higiene Bucal',
+  'Skincare',
+  'Maquiagem & Perfumes',
+  'Corpo & Olhos',
+  'Cabelo & Sono',
+  'Bônus (Muito Procurados)',
+])
+assert.equal(belezaTarget.itens.flatMap((grupo) => grupo.produtos).some((item) => item.nome === 'Kit Completo TheraBreath'), true)
+assert.equal(belezaTarget.itens.flatMap((grupo) => grupo.produtos).some((item) => item.nome === 'Colírio Lumify Preservative Free' && /sem conservantes/.test(item.detalhe || '')), true)
+assert.equal(belezaTarget.itens.flatMap((grupo) => grupo.produtos).some((item) => item.nome === 'Sarely Lip Combo 5 em 1'), true)
+assert.equal(JSON.stringify(belezaTarget).includes('Villa de Flora'), false)
+assert.equal(JSON.stringify(belezaTarget).toLowerCase().includes('buffet'), false)
 const indexHtml = readFileSync('index.html', 'utf8')
 assert.match(indexHtml, /https:\/\/marinascarvalho-maker\.github\.io\/kombi-disney\/kombi-apple-icon-v4\.png/)
 assert.match(indexHtml, /apple-touch-icon-precomposed/)
@@ -418,23 +437,21 @@ assert.equal(jantar27.quem_texto, '19 pessoas')
 assert.equal(titleCasePt(jantar27.nome), 'Opções de Jantar (18h45 · 19 Pessoas)')
 assert.match(jantar27.detalhe, /LongHorn Steakhouse/)
 assert.match(jantar27.detalhe, /~5 min do Gaylord Palms/)
-assert.match(jantar27.detalhe, /5351 W Irlo Bronson Memorial Hwy/)
-assert.match(jantar27.detalhe, /\(407\) 396-9556/)
-assert.match(jantar27.detalhe, /não aceita reserva com antecedência/)
-assert.match(jantar27.detalhe, /Jantar Dentro do Gaylord Palms/)
-assert.match(jantar27.detalhe, /Villa de Flora/)
-assert.match(jantar27.detalhe, /\(407\) 586-1114/)
+assert.match(jantar27.detalhe, /Jantar dentro do Gaylord Palms/)
+assert.match(jantar27.detalhe, /Old Hickory Steakhouse/)
 assert.match(jantar27.detalhe, /MOOR/)
-assert.match(jantar27.detalhe, /Wreckers Sports Bar/)
-assert.match(jantar27.detalhe, /PalmsRestaurantSales@GaylordHotels.com/)
+assert.match(jantar27.detalhe, /não reserva com antecedência/)
+assert.equal(/Villa de Flora|buffet|Wreckers/i.test(jantar27.detalhe), false)
 assert.equal(dia27.itens.some((item) => /Opção 1|Opção 2|Celebration/.test(item.nome)), false)
 assert.equal(dia27.lembretes_do_dia.some((texto) => /Opções de Jantar às 18h45/.test(texto) && /19 pessoas/.test(texto)), true)
 const pend27 = viagem.pendencias_reservas.grupos.find((grupo) => grupo.id === '2026-12-27')
 assert.equal(pend27.itens.length, 2)
 assert.equal(pend27.itens[0].titulo, 'LongHorn Steakhouse')
 assert.equal(pend27.itens[1].titulo, 'Jantar Dentro do Gaylord Palms')
-assert.match(pend27.itens[0].detalhe, /não aceita reserva com antecedência/)
-assert.match(pend27.itens[1].detalhe, /Villa de Flora/)
+assert.match(pend27.itens[0].detalhe, /não reserva com antecedência/)
+assert.match(pend27.itens[1].detalhe, /Old Hickory Steakhouse ou MOOR/)
+assert.equal(/Villa de Flora|buffet|Wreckers/i.test(JSON.stringify(pend27)), false)
+assert.equal(/Villa de Flora|buffet/i.test(JSON.stringify(dia27)), false)
 assert.equal(JSON.stringify(dia27).includes('15 pessoas'), false)
 assert.equal(JSON.stringify(dia27).includes('Celebration'), false)
 assert.equal(dia27.itens.some((item) => item.nome === 'Voltar pra Casa e Descansar Cedo'), true)
@@ -473,7 +490,8 @@ for (const needle of [
   '(407) 939-3463',
   '(407) 224-3663',
   '(407) 396-9556',
-  '(407) 586-1114',
+  '(407) 586-1600',
+  '(407) 586-1101',
   'PalmsRestaurantSales@GaylordHotels.com',
   'colcele@crg1905.com',
   'ReggianosOfCelebration@aol.com',
