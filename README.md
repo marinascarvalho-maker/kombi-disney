@@ -58,7 +58,7 @@ Quem tinha o código antigo salvo no celular vai precisar digitar o novo. “Sai
 
 ## App da família (Looks)
 
-A família da Marina tem um segundo endereço, separado do app do grupo: `familia.html`. Ele mostra o mesmo roteiro e acrescenta a aba **Looks**, com os looks por dia e por membro e a lista de compras. Os dados ficam em `public/looks-familia.json`; as fotos, em `public/looks/`. O `index.html` do grupo não aponta para essa página.
+A família da Marina tem um segundo endereço, separado do app do grupo: `familia.html`. Ele mostra o mesmo roteiro e acrescenta as abas **Looks** e **Wishlist**. Looks traz os looks por dia e por membro e a lista de compras de roupa; os dados ficam em `public/looks-familia.json` e as fotos, em `public/looks/`. A Wishlist de Compras fica em `public/wishlist-familia.json` e só aparece nesse link da família. O `index.html` do grupo não aponta para essa página e não mostra a Wishlist.
 
 ## Publicar no GitHub Pages
 

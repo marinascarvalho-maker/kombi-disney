@@ -1,0 +1,32 @@
+{
+  "titulo": "Wishlist de Compras",
+  "atualizado_em": "2026-12-24",
+  "pessoas": ["Marina", "Gama", "Malu", "Mila", "Celina", "Geral"],
+  "itens": [
+    {
+      "id": "computador-marina",
+      "item": "Computador",
+      "pessoa": "Marina"
+    },
+    {
+      "id": "mochila-gama",
+      "item": "Mochila",
+      "pessoa": "Gama"
+    },
+    {
+      "id": "birken-mila",
+      "item": "Birken?",
+      "pessoa": "Mila"
+    },
+    {
+      "id": "mochila-celina",
+      "item": "Mochila",
+      "pessoa": "Celina"
+    },
+    {
+      "id": "ralph-lauren-malu",
+      "item": "Camisa / Suéter Ralph Lauren",
+      "pessoa": "Malu"
+    }
+  ]
+}

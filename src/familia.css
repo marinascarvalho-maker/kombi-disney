@@ -1,8 +1,8 @@
 .familia-app .tabbar {
-  grid-template-columns: repeat(8, minmax(0, 1fr));
+  grid-template-columns: repeat(9, minmax(0, 1fr));
 }
-.familia-app .tabbar button { font-size: 0.46rem; }
-.familia-app .tabbar img { width: 20px; height: 20px; }
+.familia-app .tabbar button { font-size: 0.4rem; }
+.familia-app .tabbar img { width: 18px; height: 18px; }
 
 .looks-lede { margin: 0 0 10px; }
 .looks-modos,
@@ -152,7 +152,37 @@
 }
 .looks-lightbox-nav span { font-weight: 800; }
 
+.wishlist-contador { margin: 12px 0; }
+.wishlist-contador h2,
+.wishlist-form-card h2 {
+  font-family: Fredoka, Nunito, sans-serif;
+  font-size: 1.2rem;
+  margin: 0 0 6px;
+}
+.wishlist-contador-linha { margin: 0; font-weight: 800; }
+.wishlist-grupo { margin-top: 14px; }
+.wishlist-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  align-items: stretch;
+  margin-bottom: 8px;
+}
+.wishlist-row .dica-item { margin: 0; }
+.wishlist-remove {
+  border: 0;
+  background: var(--tint-vermelho);
+  color: var(--ink);
+  border-radius: 14px;
+  min-width: 84px;
+  min-height: 48px;
+  padding: 8px 10px;
+  font-weight: 800;
+}
+.wishlist-form-card { margin-top: 18px; }
+.wishlist-form .btn-red { margin-top: 4px; }
+
 @media (max-width: 360px) {
-  .familia-app .tabbar button { font-size: 0.42rem; }
-  .familia-app .tabbar img { width: 18px; height: 18px; }
+  .familia-app .tabbar button { font-size: 0.36rem; }
+  .familia-app .tabbar img { width: 16px; height: 16px; }
 }

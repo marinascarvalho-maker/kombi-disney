@@ -103,6 +103,7 @@ self.addEventListener('fetch', (event) => {
   const fresh = url.pathname.endsWith('viagem.json')
     || url.pathname.endsWith('como-chegar.json')
     || url.pathname.endsWith('looks-familia.json')
+    || url.pathname.endsWith('wishlist-familia.json')
     || url.pathname.endsWith('index.html')
     || url.pathname.endsWith('familia.html')
     || url.pathname.endsWith('sw.js')
