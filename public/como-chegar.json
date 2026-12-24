@@ -96,12 +96,12 @@
         },
         {
           "nome": "Disney Springs",
-          "subtitulo": "Dia 29/12 · Almoço e Passeio",
+          "subtitulo": "Tarde/Noite de 04/01 · Almoço Tardio ou Jantar",
           "endereco": "1486 Buena Vista Drive, Lake Buena Vista, FL 32830, USA",
           "distancia_km": 24.6,
           "distancia_mi": 15.3,
           "tempo_carro": "~28 min",
-          "observacao": "No roteiro de 29/12: ir logo cedo e almoçar por lá. Opções pra grupo grande: Maria & Enzo's, Homecomin' e Raglan Road; Splitsville como bônus. Estacionamento nas garagens do Disney Springs.",
+          "observacao": "No roteiro de 04/01, depois da despedida da família da Thaís: almoço tardio ou jantar pro restante da família (11 pessoas). Opções: Maria & Enzo's, Homecomin' e Raglan Road; Splitsville como bônus. Estacionamento nas garagens do Disney Springs.",
           "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Disney+Springs%2C+1486+Buena+Vista+Dr%2C+Lake+Buena+Vista%2C+FL+32830&travelmode=driving",
           "waze_url": "https://waze.com/ul?ll=28.3705684,-81.5193588&navigate=yes"
         }
@@ -325,23 +325,23 @@
         },
         {
           "nome": "The Florida Mall",
-          "subtitulo": "Tarde de 04/01 · Crayola e Dopamine Land",
+          "subtitulo": "Dia 29/12 · Crayola, Dopamine Land, Apple e Primark",
           "endereco": "8001 S Orange Blossom Trail, Orlando, FL 32809, USA",
           "distancia_km": 39.0,
           "distancia_mi": 24.3,
           "tempo_carro": "~39 min",
-          "observacao": "No roteiro de 04/01, depois da despedida da família da Thaís: Crayola Experience ou Dopamine Land, com o Mall at Millenia bem perto.",
+          "observacao": "No roteiro de 29/12: Crayola Experience, Dopamine Land, Apple e Primark, com o Mall at Millenia bem perto pro almoço no The Cheesecake Factory.",
           "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=The+Florida+Mall%2C+8001+S+Orange+Blossom+Trl%2C+Orlando%2C+FL+32809&travelmode=driving",
           "waze_url": "https://waze.com/ul?ll=28.445924,-81.395509&navigate=yes"
         },
         {
           "nome": "The Mall at Millenia",
-          "subtitulo": "The Cheesecake Factory (04/01)",
+          "subtitulo": "The Cheesecake Factory (29/12)",
           "endereco": "4200 Conroy Rd, Orlando, FL 32839, USA",
           "distancia_km": 39.9,
           "distancia_mi": 24.8,
           "tempo_carro": "~38 min",
-          "observacao": "Almoço ou jantar no The Cheesecake Factory, no dia 04/01, bem perto do Florida Mall.",
+          "observacao": "Almoço no The Cheesecake Factory, no dia 29/12, a ~12 min do Florida Mall. Telefone: (407) 226-0333.",
           "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=The+Mall+at+Millenia%2C+4200+Conroy+Rd%2C+Orlando%2C+FL+32839&travelmode=driving",
           "waze_url": "https://waze.com/ul?ll=28.4859448,-81.4310557&navigate=yes"
         },
@@ -396,7 +396,7 @@
           "distancia_km": 27.1,
           "distancia_mi": 16.8,
           "tempo_carro": "~26 min",
-          "observacao": "Parquinho inclusivo. O roteiro de 04/01 passou a ser Florida Mall / Millenia; este parque fica como opção perto de casa.",
+          "observacao": "Parquinho inclusivo. O roteiro de 04/01 passou a ser Disney Springs à tarde/noite; este parque fica como opção perto de casa.",
           "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Horizon+West+Regional+Park%2C+4715+Hamlin+Groves+Trl%2C+Winter+Garden%2C+FL+34787&travelmode=driving",
           "waze_url": "https://waze.com/ul?ll=28.481482,-81.619999&navigate=yes"
         },

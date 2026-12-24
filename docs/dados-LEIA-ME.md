@@ -47,7 +47,7 @@ As figurinhas foram recortadas das imagens de referência que a Marina mandou (P
 - The Florida Mall (29/12 e 06/01: típico 10h–21h, horário de feriado não publicado). Em 05/01 a Crayola abre 10h–18h (confirmado).
 - Five Below Flamingo Crossings (31/12: abre 9h, fechamento a confirmar; coordenada aproximada)
 - The Lights Fest (31/12: portões 16h confirmados; horário de soltura e de fim de 2026 ainda não publicados)
-- Dr. P. Phillips Community Park (04/01)
+- Dr. P. Phillips Community Park (opção perto de casa; o 04/01 à tarde/noite é Disney Springs)
 - Grand Floridian, Narcoossee's e 1900 Park Fare (06/01: horário do restaurante; os fogos do Magic são às 20h)
 - Ulta Beauty: unidade não definida, ficou fora dos lugares
 - Opções extras (St. Augustine, Boxi Park, Winter Garden, Celebration, Grande Lakes, Lake Eola, Kennedy): sem horário por data, só o texto de `opcoes_extras`
