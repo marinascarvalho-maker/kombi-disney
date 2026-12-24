@@ -219,7 +219,7 @@
    "titulo": "Chegada",
    "tipo": "viagem",
    "look_do_dia": {
-    "texto": "Todo Mundo de Preto: Camisa ou Moletom Preto, Fardinha da Viagem",
+    "texto": "Todo Mundo de Preto — Look Oficial da Viagem (Casaco / Moletom da Viagem)",
     "emoji": "🖤"
    },
    "itens": [
@@ -246,7 +246,7 @@
      "detalhe": "Tempo curto e muito corrido para almoço! É necessário sair da área de embarque doméstico para ir à praça de alimentação (e depois seguir para o embarque internacional). Organizem-se pra não perder tempo.",
      "link": null,
      "periodo": "almoço",
-     "nome": "Atenção: Conexão Corrida em Recife",
+     "nome": "Atenção: Conexão Corrida para Almoço",
      "emoji": "⚠️",
      "categoria": "alerta",
      "status": "PENDENTE"
@@ -323,7 +323,7 @@
     }
    ],
    "lembretes_do_dia": [
-    "Atenção: Conexão Corrida em Recife — tempo curto para almoço entre o AD4656 e o AD8710",
+    "Atenção: Conexão Corrida para Almoço — tempo curto para almoço entre o AD4656 e o AD8710",
     "Pousa às 20h: ajuste o relógio (Orlando = Fortaleza − 2h)",
     "Leve casaco na bagagem de mão: pode estar frio à noite"
    ],
@@ -409,37 +409,38 @@
      "status": "CONFIRMADO"
     },
     {
-     "hora": null,
+     "hora": "18:45",
      "ingresso": null,
-     "lugar": "gaylord-palms",
+     "lugar": null,
      "quem": null,
-     "quem_texto": null,
-     "detalhe": "Opção 1 — Jantar no Gaylord Palms ou LongHorn Steakhouse por Perto.\nJantar cedo no próprio Gaylord Palms: Wreckers, Old Hickory, MOOR ou Villa de Flora.\nOu sair do Gaylord direto pro LongHorn Steakhouse:\n• Kissimmee na US-192 — 5351 W Irlo Bronson Memorial Hwy, ~5 min do Gaylord, tel. (407) 396-9556, abre 11h–22h, aceita Call Ahead Waiting.\n• West Kissimmee — 8150 W Irlo Bronson Memorial Hwy, já no caminho de volta pra casa, tel. (407) 390-1084.",
+     "quem_texto": "19 pessoas",
+     "detalhe": "Opções de jantar depois do ICE!, às 18h45, para 19 pessoas.\n1. LongHorn Steakhouse — ~5 min do Gaylord Palms, East Kissimmee, 5351 W Irlo Bronson Memorial Hwy, (407) 396-9556. Obs.: não aceita reserva com antecedência (fila no dia / ligar pro gerente para grupo grande).\n2. Jantar Dentro do Gaylord Palms — destaque para Villa de Flora (buffet mediterrâneo/internacional, ideal para crianças e grupo grande; (407) 586-1114), ou MOOR / Wreckers Sports Bar (grupos 10+: PalmsRestaurantSales@GaylordHotels.com).",
      "link": null,
-     "periodo": "fim do dia",
-     "nome": "Opção 1 — Jantar no Gaylord Palms ou LongHorn Steakhouse por Perto",
+     "periodo": "noite",
+     "nome": "Opções de Jantar (18h45 · 19 pessoas)",
      "emoji": "🥩",
      "categoria": "comida",
-     "status": "SUGESTÃO"
+     "status": "PENDENTE"
     },
     {
      "hora": null,
-     "ingresso": "grátis",
-     "lugar": "celebration",
+     "ingresso": null,
+     "lugar": null,
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Opção 2 — Celebration + Jantar por Lá.\nNeve do Now Snowing às 18h, 19h, 20h e 21h, gratuito.\nSugestões de jantar:\n• Columbia Restaurant — 649 Front St, espanhol/cubano, 11h–21h.\n• Reggiano's of Celebration — 691 Front St, italiano/pizza à beira do lago, 12h–22h, salas pra grupos, (321) 378-8080.\n• Celebration Town Tavern — pub familiar ao lado da Market Street, aceita sem reserva.",
+     "detalhe": "Depois do jantar, voltar pra casa e descansar cedo: no dia 28/12 o Magic Kingdom começa cedo.",
      "link": null,
-     "periodo": "fim do dia",
-     "nome": "Opção 2 — Celebration + Jantar por Lá",
-     "emoji": "❄️",
-     "categoria": "comida",
-     "status": "SUGESTÃO"
+     "periodo": "noite",
+     "nome": "Voltar pra Casa e Descansar Cedo",
+     "emoji": "🏡",
+     "categoria": "casa",
+     "status": "CONFIRMADO"
     }
    ],
    "lembretes_do_dia": [
     "ICE! às 16h: chegar 15 min antes e levar casaco",
-    "No fim do dia, escolher uma das 2 opções de jantar"
+    "Opções de Jantar às 18h45 para 19 pessoas: LongHorn Steakhouse ou jantar dentro do Gaylord Palms",
+    "Depois do jantar, voltar pra casa e descansar cedo pro Magic Kingdom"
    ],
    "clima_normal": {
     "dia": "27/12",
@@ -1015,7 +1016,7 @@
      "lugar": "celebration",
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Se não tiverem ido no dia 27/12. A neve Now Snowing vai até 31/12, mas a cidade continua encantadora e iluminada.\nSugestões de jantar lá perto:\n• Columbia Restaurant — 649 Front St.\n• Reggiano's of Celebration — 691 Front St.\n• Celebration Town Tavern.",
+     "detalhe": "Celebration no fim do dia. A neve Now Snowing vai até 31/12, mas a cidade continua encantadora e iluminada.\nSugestões de jantar lá perto:\n• Columbia Restaurant — 649 Front St.\n• Reggiano's of Celebration — 691 Front St.\n• Celebration Town Tavern.",
      "link": null,
      "periodo": "fim do dia",
      "nome": "Celebration + Jantar por Lá",
@@ -2563,12 +2564,6 @@
    "site": "https://www.experiencekissimmee.com/event/now-snowing-nightly/32042",
    "telefone_publico": null,
    "horarios": {
-    "2026-12-27": {
-     "abre": null,
-     "fecha": null,
-     "obs": "Now Snowing às 18h, 19h, 20h e 21h, gratuito",
-     "status": "confirmado"
-    },
     "2027-01-01": {
      "abre": null,
      "fecha": null,
@@ -2854,36 +2849,21 @@
    },
    {
     "id": "2026-12-27",
-    "titulo": "27/12 — Jantar Depois do ICE! (Falta Decidir)",
+    "titulo": "27/12 — Opções de Jantar (18h45 · 19 Pessoas)",
     "itens": [
      {
-      "titulo": "Gaylord Palms (Grupos 10+)",
-      "detalhe": "Old Hickory, MOOR, Villa de Flora e Wreckers.",
-      "contatos": [
-       { "tipo": "mailto", "rotulo": "PalmsRestaurantSales@GaylordHotels.com", "valor": "PalmsRestaurantSales@GaylordHotels.com" },
-       { "tipo": "tel", "rotulo": "Old Hickory (407) 586-1600", "valor": "+1 407 586-1600" },
-       { "tipo": "tel", "rotulo": "MOOR (407) 586-1101", "valor": "+1 407 586-1101" },
-       { "tipo": "tel", "rotulo": "Villa de Flora (407) 586-1114", "valor": "+1 407 586-1114" },
-       { "tipo": "tel", "rotulo": "Wreckers (407) 586-1330", "valor": "+1 407 586-1330" }
-      ]
-     },
-     {
       "titulo": "LongHorn Steakhouse",
-      "detalhe": "Lista de espera por telefone, sem reserva.",
+      "detalhe": "~5 min do Gaylord Palms, East Kissimmee — 5351 W Irlo Bronson Memorial Hwy. Obs.: não aceita reserva com antecedência (fila no dia / ligar pro gerente para grupo grande).",
       "contatos": [
-       { "tipo": "tel", "rotulo": "East Kissimmee (5351 W Irlo Bronson) (407) 396-9556", "valor": "+1 407 396-9556" },
-       { "tipo": "tel", "rotulo": "West Kissimmee (8150 W Irlo Bronson) (407) 390-1084", "valor": "+1 407 390-1084" }
+       { "tipo": "tel", "rotulo": "(407) 396-9556", "valor": "+1 407 396-9556" }
       ]
      },
      {
-      "titulo": "Celebration",
-      "detalhe": "Columbia Restaurant, Reggiano's e Celebration Town Tavern.",
+      "titulo": "Jantar Dentro do Gaylord Palms",
+      "detalhe": "Destaque para Villa de Flora (buffet mediterrâneo/internacional, ideal para crianças e grupo grande). Também MOOR ou Wreckers Sports Bar. Grupos 10+.",
       "contatos": [
-       { "tipo": "tel", "rotulo": "Columbia Restaurant (407) 566-1505", "valor": "+1 407 566-1505" },
-       { "tipo": "mailto", "rotulo": "colcele@crg1905.com", "valor": "colcele@crg1905.com" },
-       { "tipo": "tel", "rotulo": "Reggiano's (321) 378-8080", "valor": "+1 321 378-8080" },
-       { "tipo": "mailto", "rotulo": "ReggianosOfCelebration@aol.com", "valor": "ReggianosOfCelebration@aol.com" },
-       { "tipo": "tel", "rotulo": "Celebration Town Tavern (407) 566-2526", "valor": "+1 407 566-2526" }
+       { "tipo": "tel", "rotulo": "Villa de Flora (407) 586-1114", "valor": "+1 407 586-1114" },
+       { "tipo": "mailto", "rotulo": "PalmsRestaurantSales@GaylordHotels.com", "valor": "PalmsRestaurantSales@GaylordHotels.com" }
       ]
      }
     ]
@@ -2972,7 +2952,7 @@
    },
    {
     "id": "2027-01-01",
-    "titulo": "01/01 — Celebration (Se Não Forem Dia 27)",
+    "titulo": "01/01 — Celebration",
     "itens": [
      {
       "titulo": "Falta Decidir e Reservar Jantar",
@@ -3441,7 +3421,7 @@
     ]
    }
   ],
-  "roupa_do_dia": "Looks combinados: na ida, em 26/12, todo mundo de preto, com camisa ou moletom preto, a fardinha da viagem. No Magic Kingdom, em 28/12: todo mundo de off-white, ou off-white com vermelho. No EPCOT, em 30/12: Todos de Preto (Look da Viagem), pras fotos em família. Nos demais dias, inclusive na volta em 07/01, o look é livre."
+  "roupa_do_dia": "Looks combinados: na ida, em 26/12, todo mundo de preto, com o casaco / moletom da viagem, o look oficial da viagem. No Magic Kingdom, em 28/12: todo mundo de off-white, ou off-white com vermelho. No EPCOT, em 30/12: Todos de Preto (Look da Viagem), pras fotos em família. Nos demais dias, inclusive na volta em 07/01, o look é livre."
  },
  "opcoes_extras": [
   {

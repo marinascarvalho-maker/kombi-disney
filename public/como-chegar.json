@@ -457,12 +457,12 @@
         },
         {
           "nome": "Celebration Town Center",
-          "subtitulo": "27/12 ou 01/01 · Jantar e Passeio",
+          "subtitulo": "01/01 · Jantar e Passeio",
           "endereco": "Celebration Town Center, 610 Sycamore St, Kissimmee, FL 34747, USA",
           "distancia_km": 20.4,
           "distancia_mi": 12.7,
           "tempo_carro": "~23 min",
-          "observacao": "Opção de fim de dia em 27/12, com neve Now Snowing às 18h, 19h, 20h e 21h. Também entra em 01/01, se a família não tiver ido no dia 27. Jantar: Columbia Restaurant, Reggiano's of Celebration e Celebration Town Tavern.",
+          "observacao": "Entra em 01/01. A neve Now Snowing vai até 31/12, mas a cidade continua iluminada. Jantar: Columbia Restaurant, Reggiano's of Celebration e Celebration Town Tavern.",
           "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Celebration+Town+Center%2C+Celebration%2C+FL+34747&travelmode=driving",
           "waze_url": "https://waze.com/ul?ll=28.3186111,-81.5393759&navigate=yes"
         },

@@ -105,10 +105,25 @@ a { color: var(--link); font-weight: 800; }
   filter: drop-shadow(0 6px 10px color-mix(in srgb, var(--rosa) 35%, transparent));
   animation: floaty 4.5s ease-in-out infinite;
 }
-.top-text { min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.top-text { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 6px; }
 .clock { margin: 0; font-weight: 800; font-size: 0.95rem; color: var(--ink); }
-.who, .text-btn, .btn, .btn-ghost, .btn-red, .map-btn, .day-chip, .filter, .subnav button, .tabbar button {
+.who, .text-btn, .btn, .btn-ghost, .btn-red, .map-btn, .day-chip, .filter, .subnav button, .tabbar button, .menu-btn, .menu-close, .menu-list button {
   touch-action: manipulation;
+}
+.menu-btn {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  border-radius: 16px;
+  font-size: 1.55rem;
+  line-height: 1;
+  font-weight: 800;
+  box-shadow: var(--shadow);
+  display: grid;
+  place-items: center;
 }
 .who {
   align-self: flex-start;
@@ -629,33 +644,6 @@ details.fonte summary { min-height: 44px; display: flex; align-items: center; fo
   box-shadow: var(--shadow);
 }
 
-.dica-destaque {
-  width: 100%;
-  display: grid;
-  grid-template-columns: 92px 1fr;
-  gap: 12px;
-  align-items: center;
-  margin: 12px 0;
-  padding: 10px;
-  border: 1px solid var(--line);
-  border-radius: 20px;
-  text-align: left;
-  color: var(--ink);
-  background: var(--card);
-  box-shadow: inset 6px 0 0 var(--amarelo), var(--shadow);
-}
-.dica-destaque img {
-  width: 92px;
-  height: 92px;
-  object-fit: cover;
-  border-radius: 14px;
-}
-.dica-destaque strong {
-  display: block;
-  margin-top: 4px;
-  font-family: Fredoka, Nunito, sans-serif;
-  font-size: 1.15rem;
-}
 .dica-card { padding: 0 0 14px; overflow: hidden; }
 .dica-foto { position: relative; }
 .dica-foto img {
@@ -744,39 +732,144 @@ details.fonte summary { min-height: 44px; display: flex; align-items: center; fo
 .dica-item-preco { color: var(--pend-ink); font-weight: 800; }
 .dica-item-detalhe { color: var(--muted); font-size: 0.92rem; }
 
-.tabbar {
+.tabbar-wrap {
   flex: none;
-  display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
+  position: relative;
   background: var(--card);
   border-top: 1px solid var(--line);
   box-shadow: 0 -6px 16px color-mix(in srgb, var(--rosa) 12%, transparent);
-  padding-bottom: env(safe-area-inset-bottom);
 }
+.tabbar-wrap::before,
+.tabbar-wrap::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: env(safe-area-inset-bottom);
+  width: 22px;
+  pointer-events: none;
+  z-index: 2;
+}
+.tabbar-wrap::before {
+  left: 0;
+  background: linear-gradient(90deg, var(--card), transparent);
+}
+.tabbar-wrap::after {
+  right: 0;
+  background: linear-gradient(270deg, var(--card), transparent);
+}
+.tabbar {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  padding: 6px 10px calc(8px + env(safe-area-inset-bottom));
+  touch-action: pan-x;
+}
+.tabbar::-webkit-scrollbar { display: none; }
 .tabbar button {
+  flex: 0 0 88px;
+  width: 88px;
   border: 0;
   background: transparent;
   color: var(--ink);
-  min-height: 62px;
+  min-height: 78px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 2px;
-  font-size: 0.5rem;
+  gap: 4px;
+  font-size: 0.78rem;
   font-weight: 800;
-  padding: 4px 0 6px;
-  min-width: 0;
+  padding: 6px 4px 8px;
 }
 .tabbar button span {
-  line-height: 1.05;
+  line-height: 1.1;
   text-align: center;
-  white-space: nowrap;
-  letter-spacing: -0.03em;
+  white-space: normal;
 }
-.tabbar img { width: 22px; height: 22px; object-fit: contain; }
+.tabbar img { width: 36px; height: 36px; object-fit: contain; }
 .tabbar button[aria-current="page"] { color: var(--accent-text); }
-.tabbar button[aria-current="page"] img { background: var(--amarelo); border-radius: 10px; }
+.tabbar button[aria-current="page"] img { background: var(--amarelo); border-radius: 12px; }
+
+.menu-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  justify-content: flex-end;
+}
+.menu-backdrop {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  background: color-mix(in srgb, var(--ink) 38%, transparent);
+}
+.menu-drawer {
+  position: relative;
+  z-index: 1;
+  width: min(320px, 86%);
+  height: 100%;
+  background: var(--cream);
+  color: var(--ink);
+  border-left: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  padding: calc(12px + env(safe-area-inset-top)) 12px calc(12px + env(safe-area-inset-bottom));
+  overflow: auto;
+}
+.menu-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.menu-head h2 {
+  margin: 0;
+  font-family: Fredoka, Nunito, sans-serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+}
+.menu-close {
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  border-radius: 14px;
+  font-size: 1.7rem;
+  line-height: 1;
+  font-weight: 800;
+  box-shadow: var(--shadow);
+}
+.menu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.menu-list button {
+  width: 100%;
+  min-height: 58px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  font-weight: 800;
+  font-size: 1.05rem;
+  text-align: left;
+  box-shadow: var(--shadow);
+}
+.menu-list img { width: 36px; height: 36px; object-fit: contain; flex: none; }
+.menu-list button[aria-current="page"] {
+  background: var(--rosa);
+  color: var(--accent-ink);
+}
 
 .xl { font-size: 19px; }
 .xl .item h3, .xl .day-name { font-size: 1.35rem; }
@@ -792,8 +885,8 @@ details.fonte summary { min-height: 44px; display: flex; align-items: center; fo
 @media (max-width: 360px) {
   .logo { width: 76px; height: 76px; }
   .num { font-size: 5rem; }
-  .tabbar button { font-size: 0.46rem; }
-  .tabbar img { width: 20px; height: 20px; }
+  .tabbar button { flex-basis: 84px; width: 84px; font-size: 0.74rem; }
+  .tabbar img { width: 34px; height: 34px; }
 }
 @media (min-width: 520px) {
   body { padding: 12px 0; background: var(--soft); }
