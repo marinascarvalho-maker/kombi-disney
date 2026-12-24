@@ -1,7 +1,7 @@
 import { clothingAdvice } from './lib/clothes.js'
 import { distanceLine, fmtClock, nextItemIndex, currentItemIndex, openState } from './lib/hours.js'
 import { attendance, findIconFile } from './lib/people.js'
-import { asset, cap, esc, fillRoute, ingressoLabel, joinNames, safeIcon, safeTel, safeUrl, stableId, statusClass, statusLabel, titleCasePt } from './lib/text.js'
+import { asset, cap, esc, fillRoute, ingressoLabel, joinNames, safeIcon, safeMailto, safeTel, safeUrl, stableId, statusClass, statusLabel, titleCasePt } from './lib/text.js'
 import { countdownLabel, formatLong, formatTemp, fortalezaNow, orlandoNow, reminderUrgency, tripPhase, URGENCY_LABEL } from './lib/time.js'
 import { wmo } from './lib/weather.js'
 
@@ -345,11 +345,13 @@ function renderItem(item, index, day, state, c, marks) {
   const place = placeById(state.data, item.lugar)
   const mark = marks.get(index) || ''
   const who = attendance(item, day, state.personId)
-  const classes = ['item', mark && `is-${mark}`, who === 'in' ? 'is-in' : '', who === 'out' ? 'is-out' : '']
+  const alerta = item.categoria === 'alerta'
+  const classes = ['item', alerta && 'is-alerta', mark && `is-${mark}`, who === 'in' ? 'is-in' : '', who === 'out' ? 'is-out' : '']
     .filter(Boolean)
     .join(' ')
-  const ribbon =
-    mark === 'next' ? '<p class="ribbon">A Seguir</p>' : mark === 'now' ? '<p class="ribbon">Agora</p>' : ''
+  const ribbon = alerta
+    ? '<p class="ribbon ribbon-alerta">Atenção</p>'
+    : mark === 'next' ? '<p class="ribbon">A Seguir</p>' : mark === 'now' ? '<p class="ribbon">Agora</p>' : ''
   const when = item.hora ? fmtClock(item.hora) : PERIODO[item.periodo] || '—'
   const leg = state.data.status_legenda?.[item.status] || item.status
   const names = whoNames(item, state.data)
@@ -544,7 +546,7 @@ function renderProgramacaoGeral(state) {
       .map((name) => {
         const rows = groups[name].map((item) => {
           const when = item.hora ? fmtClock(item.hora) : PERIODO[item.periodo] || name
-          return `<li class="prog-item">
+          return `<li class="prog-item${item.categoria === 'alerta' ? ' is-alerta' : ''}">
             <time>${esc(when)}</time>
             <div>
               <p class="prog-name">${esc(item.emoji || '')} ${esc(titleCasePt(item.nome))}</p>
@@ -709,6 +711,7 @@ function renderLembretes(state, c) {
   const tab = state.lemTab || 'lembretes'
   const tabs = [
     ['lembretes', 'Lembretes'],
+    ['pendencias', 'Pendências'],
     ['mala', 'Mala de Frio'],
     ['compras', 'Dicas de Compras'],
     ['uteis', 'Úteis'],
@@ -718,6 +721,7 @@ function renderLembretes(state, c) {
   return `<div class="title-row">${img(STICK.laco)}<h1>Lembretes</h1></div>
     <div class="subnav" role="tablist">${tabs}</div>
     ${tab === 'lembretes' ? renderReminderTab(state, c) : ''}
+    ${tab === 'pendencias' ? renderPendencias(state) : ''}
     ${tab === 'mala' ? renderMala(state) : ''}
     ${tab === 'compras' ? renderCompras(state) : ''}
     ${tab === 'uteis' ? renderUteis(state, c) : ''}`
@@ -726,10 +730,53 @@ function renderLembretes(state, c) {
 function renderReminderTab(state, c) {
   const items = reminderModels(state.data, c.todayISO, state.done)
   const done = items.filter((item) => item.done).length
-  return `<p>${done} de ${items.length} marcados neste celular.</p>
+  return `<section class="card callout pendencias-atalho">
+      <h2>Pendências e Reservas</h2>
+      <p>Telefones e e-mails oficiais, agrupados por dia, para o que ainda falta decidir ou reservar.</p>
+      <p><button type="button" class="btn-red" data-lem="pendencias">Abrir Pendências e Reservas</button></p>
+    </section>
+    <p>${done} de ${items.length} marcados neste celular.</p>
     <button type="button" class="btn-red" data-ics="lembretes">Adicionar ao Calendário</button>
     <p class="fine">O arquivo .ics leva só os lembretes com data. Os de “quanto antes” ficam de fora.</p>
     ${renderChecks(items, 'data-done')}`
+}
+
+function contatoHref(contato) {
+  if (contato?.tipo === 'tel') return safeTel(contato.valor || contato.rotulo)
+  if (contato?.tipo === 'mailto') return safeMailto(contato.valor || contato.rotulo)
+  if (contato?.tipo === 'url') return safeUrl(contato.valor)
+  return ''
+}
+
+function renderContato(contato) {
+  const href = contatoHref(contato)
+  const label = contato?.rotulo || contato?.valor || ''
+  if (!href || !label) return ''
+  const extra = contato.tipo === 'url' ? ' target="_blank" rel="noopener noreferrer"' : ''
+  const kind = contato.tipo === 'mailto' ? 'E-mail' : contato.tipo === 'url' ? 'Abrir' : 'Ligar'
+  return `<a class="contato-btn contato-${esc(contato.tipo)}" href="${esc(href)}"${extra}>${esc(kind)} · ${esc(label)}</a>`
+}
+
+function renderPendencias(state) {
+  const data = state.data.pendencias_reservas || {}
+  const grupos = Array.isArray(data.grupos) ? data.grupos : []
+  const blocks = grupos.map((grupo) => {
+    const itens = (grupo.itens || []).map((item) => {
+      const contatos = (item.contatos || []).map(renderContato).filter(Boolean).join('')
+      return `<article class="pendencia-item">
+        <h3>${esc(item.titulo || '')}</h3>
+        ${item.detalhe ? `<p>${esc(item.detalhe)}</p>` : ''}
+        ${contatos ? `<div class="contato-row">${contatos}</div>` : ''}
+      </article>`
+    }).join('')
+    return `<section class="card pendencia-grupo">
+      <h2>${esc(grupo.titulo || '')}</h2>
+      ${itens}
+    </section>`
+  }).join('')
+  return `<h2>${esc(data.titulo || 'Pendências e Reservas')}</h2>
+    <p>${esc(data.intro || 'O que ainda falta decidir ou reservar, com os contatos oficiais.')}</p>
+    ${blocks || '<p class="fine">Nenhuma pendência cadastrada.</p>'}`
 }
 
 function renderMala(state) {

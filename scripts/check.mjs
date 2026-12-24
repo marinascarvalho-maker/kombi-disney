@@ -5,7 +5,7 @@ import { decryptJson } from '../src/lib/crypto.js'
 import { currentItemIndex, nextItemIndex, openState } from '../src/lib/hours.js'
 import { buildIcs } from '../src/lib/ics.js'
 import { attendance, findIconFile } from '../src/lib/people.js'
-import { fillRoute, ingressoLabel, statusLabel, titleCasePt } from '../src/lib/text.js'
+import { fillRoute, ingressoLabel, safeMailto, safeTel, statusLabel, titleCasePt } from '../src/lib/text.js'
 import { countdownLabel, fortalezaNow, orlandoNow, orlandoWallToDate, tripPhase } from '../src/lib/time.js'
 
 const viagem = JSON.parse(readFileSync('public/viagem.json', 'utf8'))
@@ -113,6 +113,9 @@ assert.match(findIconFile({ personagem_favorito: '', icone_personagem: 'olaf' },
 const href = fillRoute('https://maps.example/?destination={lat},{lng}', 28.1, -81.2)
 assert.equal(href, 'https://maps.example/?destination=28.1,-81.2')
 assert.equal(fillRoute('javascript:alert(1)', 1, 2), '')
+assert.equal(safeTel('(407) 939-3463'), 'tel:4079393463')
+assert.equal(safeMailto('hello@raglanroad.com'), 'mailto:hello@raglanroad.com')
+assert.equal(safeMailto('javascript:alert(1)'), '')
 
 const ics = buildIcs([{ date: '2026-12-28', time: '10:00', summary: 'Teste da Kombi', description: 'sem endereço' }])
 assert.match(ics, /DTSTART:20261228T150000Z/)
@@ -313,6 +316,70 @@ assert.equal(viagem.dias.find((day) => day.data === '2027-01-02').itens.some((it
 assert.equal(viagem.dias.find((day) => day.data === '2027-01-03').itens.some((item) => /Finnegan/.test(item.detalhe || '') && /Lombard/.test(item.detalhe || '')), true)
 assert.equal(viagem.dias.find((day) => day.data === '2027-01-04').itens.some((item) => item.hora === '14:00'), true)
 assert.equal(viagem.dias.find((day) => day.data === '2027-01-07').itens.some((item) => /AD8709/.test(item.nome)), true)
+const dia26 = viagem.dias.find((day) => day.data === '2026-12-26')
+const idxAd4656 = dia26.itens.findIndex((item) => /AD4656/.test(item.nome))
+const idxAlerta = dia26.itens.findIndex((item) => item.nome === 'Atenção: Conexão Corrida em Recife')
+const idxAd8710 = dia26.itens.findIndex((item) => /AD8710/.test(item.nome))
+assert.equal(idxAd4656 >= 0 && idxAlerta === idxAd4656 + 1 && idxAd8710 === idxAlerta + 1, true)
+assert.equal(dia26.itens[idxAlerta].categoria, 'alerta')
+assert.match(dia26.itens[idxAlerta].detalhe, /praça de alimentação/)
+assert.match(dia26.itens[idxAlerta].detalhe, /embarque internacional/)
+assert.equal(titleCasePt(dia26.itens[idxAlerta].nome), 'Atenção: Conexão Corrida em Recife')
+assert.equal(JSON.stringify(viagem).includes('thecheesecakefactory.com/locations/orlando-mall-at-millenia'), false)
+assert.equal(viagem.dias.find((day) => day.data === '2027-01-04').itens.find((item) => item.nome === 'The Cheesecake Factory').link, 'https://locations.thecheesecakefactory.com/fl/orlando-56.html')
+assert.equal(viagem.pendencias_reservas.titulo, 'Pendências e Reservas')
+assert.deepEqual(
+  viagem.pendencias_reservas.grupos.map((grupo) => grupo.titulo),
+  [
+    'Canais Gerais',
+    '27/12 — Jantar Depois do ICE! (Falta Decidir)',
+    '28/12 — Magic Kingdom',
+    '29/12 — Almoço no Disney Springs (15 Pessoas — Falta Escolher e Reservar)',
+    '30/12 — EPCOT',
+    '01/01 — Celebration (Se Não Forem Dia 27)',
+    '02/01 — Islands of Adventure',
+    '03/01 — Universal Studios',
+    '04/01 — Aniversário da Thaís',
+    '06/01 — Minneola + Jantar de Despedida',
+  ],
+)
+for (const grupo of viagem.pendencias_reservas.grupos) {
+  assert.equal(grupo.titulo, grupo.titulo.trim())
+  assert.match(grupo.titulo, /[A-ZÁÉÍÓÚÂÊÔÃÕ]/)
+  for (const item of grupo.itens) {
+    assert.equal(Boolean(item.titulo), true)
+    assert.match(item.titulo, /^[A-ZÁÉÍÓÚÂÊÔÃÕ0-9'’]/)
+  }
+}
+const pendenciasJson = JSON.stringify(viagem.pendencias_reservas)
+for (const needle of [
+  '(407) 939-3463',
+  '(407) 224-3663',
+  'PalmsRestaurantSales@GaylordHotels.com',
+  '(407) 586-1600',
+  '(407) 396-9556',
+  '(407) 390-1084',
+  'colcele@crg1905.com',
+  'ReggianosOfCelebration@aol.com',
+  '(407) 566-2526',
+  'https://www.mariaandenzos.com/group-dining',
+  'hello@raglanroad.com',
+  '(407) 226-0333',
+  'groupsorl@crayolaexperience.com',
+  'https://dopaminelandexperience.com/orlando/large-groups/',
+  '+1 940 765-3002',
+  '(352) 432-4902',
+  '(352) 243-9608',
+]) {
+  assert.equal(pendenciasJson.includes(needle), true, needle)
+}
+assert.match(readFileSync('src/render.js', 'utf8'), /data-lem="pendencias"/)
+assert.match(readFileSync('src/render.js', 'utf8'), /Pendências e Reservas/)
+assert.match(readFileSync('src/main.js', 'utf8'), /scrollPageToTop/)
+assert.match(readFileSync('src/familia.js', 'utf8'), /scrollPageToTop/)
+assert.match(readFileSync('src/lib/scroll.js', 'utf8'), /window\.scrollTo\(\{ top: 0, behavior: 'smooth' \}\)/)
+assert.equal(readFileSync('src/main.js', 'utf8').includes('anchorDays: true'), false)
+assert.equal(readFileSync('src/familia.js', 'utf8').includes('anchorDays: true'), false)
 const jan4 = viagem.dias.find((day) => day.data === '2027-01-04')
 const cafeJan4 = jan4.itens.find((item) => item.periodo === 'manhã' && item.categoria === 'comida')
 assert.equal(cafeJan4.nome, 'Café da Manhã Privado com Mickey e Minnie em Casa')

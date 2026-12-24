@@ -305,6 +305,18 @@ a { color: #7EC8FF; font-weight: 800; }
 .item { padding: 10px 12px; margin: 10px 0; position: relative; }
 .item.is-next { background: var(--tint-rosa); box-shadow: inset 6px 0 0 var(--rosa), var(--shadow); }
 .item.is-now { background: var(--tint-amarelo); }
+.item.is-alerta {
+  background: #3A2208;
+  box-shadow: inset 6px 0 0 var(--amarelo), 0 0 0 2px var(--amarelo), var(--shadow);
+}
+.item.is-alerta h3 { color: var(--amarelo); }
+.ribbon-alerta { background: var(--amarelo); color: #1A1400; }
+.prog-item.is-alerta {
+  background: #3A2208;
+  border-radius: 12px;
+  padding: 8px;
+  box-shadow: inset 4px 0 0 var(--amarelo);
+}
 .item.is-past { background: color-mix(in srgb, var(--ink) 4%, var(--cream)); }
 .item.is-in { box-shadow: inset 7px 0 0 var(--amarelo), var(--shadow); }
 .item.is-next.is-in { box-shadow: inset 7px 0 0 var(--rosa), var(--shadow); }
@@ -495,6 +507,31 @@ details.fonte summary { min-height: 44px; display: flex; align-items: center; fo
 .flights li { padding: 8px 0; border-bottom: 2px solid var(--tint-rosa); }
 .rules { padding-left: 18px; }
 .callout { background: var(--tint-amarelo); }
+.pendencias-atalho { margin-bottom: 14px; }
+.pendencia-grupo h2 { margin-bottom: 10px; }
+.pendencia-item { padding: 10px 0; border-top: 1px solid var(--line); }
+.pendencia-item:first-of-type { border-top: 0; padding-top: 0; }
+.pendencia-item h3 {
+  margin: 0 0 4px;
+  font-family: Fredoka, Nunito, sans-serif;
+  font-size: 1.05rem;
+}
+.pendencia-item p { margin: 0 0 8px; }
+.contato-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.contato-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 14px;
+  background: var(--tint-azul);
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 800;
+  box-shadow: var(--shadow);
+}
+.contato-mailto { background: var(--tint-rosa); }
+.contato-url { background: var(--tint-turquesa); }
 .prog-switch {
   display: grid;
   grid-template-columns: 1fr 1fr;

@@ -238,6 +238,20 @@
      "status": "CONFIRMADO"
     },
     {
+     "hora": "11:30",
+     "ingresso": null,
+     "lugar": null,
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Tempo curto e muito corrido para almoço! É necessário sair da área de embarque doméstico para ir à praça de alimentação (e depois seguir para o embarque internacional). Organizem-se pra não perder tempo.",
+     "link": null,
+     "periodo": "almoço",
+     "nome": "Atenção: Conexão Corrida em Recife",
+     "emoji": "⚠️",
+     "categoria": "alerta",
+     "status": "PENDENTE"
+    },
+    {
      "hora": "13:10",
      "ingresso": "já tem passagem",
      "lugar": "mco",
@@ -309,6 +323,7 @@
     }
    ],
    "lembretes_do_dia": [
+    "Atenção: Conexão Corrida em Recife — tempo curto para almoço entre o AD4656 e o AD8710",
     "Pousa às 20h: ajuste o relógio (Orlando = Fortaleza − 2h)",
     "Leve casaco na bagagem de mão: pode estar frio à noite"
    ],
@@ -1214,8 +1229,8 @@
       "tia-valeria"
      ],
      "quem_texto": null,
-     "detalhe": "Almoço ou jantar no Mall at Millenia, bem perto do Florida Mall. Grupo grande: chegar cedo ou entrar na fila virtual pelo app.",
-     "link": "https://www.thecheesecakefactory.com/locations/orlando-mall-at-millenia",
+     "detalhe": "Almoço ou jantar no Mall at Millenia, bem perto do Florida Mall. Grupo grande: chegar cedo ou entrar na fila virtual pelo app. Telefone: (407) 226-0333.",
+     "link": "https://locations.thecheesecakefactory.com/fl/orlando-56.html",
      "periodo": "almoço",
      "nome": "The Cheesecake Factory",
      "emoji": "🍰",
@@ -2017,7 +2032,7 @@
     "2026-12-29": {
      "abre": "11:00",
      "fecha": "21:00",
-     "obs": "horário regular de seg–sex (site do shopping); Cheesecake Factory: chegar na abertura, 11h, sem reserva pra grupo grande",
+     "obs": "horário regular de seg–sex (site do shopping); Cheesecake Factory: chegar na abertura, 11h, sem reserva pra grupo grande · (407) 226-0333",
      "fonte": "mallatmillenia.com",
      "status": "confirmado"
     }
@@ -2780,6 +2795,266 @@
    "obs": "Missa na cafeteria da Narcoossee Middle School. Domingo em português: 9h. 01/01: horário não publicado."
   }
  ],
+ "pendencias_reservas": {
+  "titulo": "Pendências e Reservas",
+  "intro": "O que ainda falta decidir ou reservar, agrupado por dia. Toque no telefone para ligar ou no e-mail para escrever.",
+  "grupos": [
+   {
+    "id": "canais-gerais",
+    "titulo": "Canais Gerais",
+    "itens": [
+     {
+      "titulo": "Disney Dining",
+      "detalhe": "Restaurantes, personagens e pacotes de fogos. App My Disney Experience; pra 15 pessoas, ligar ou dividir em 2 reservas e pedir mesas juntas.",
+      "contatos": [
+       { "tipo": "tel", "rotulo": "(407) 939-3463", "valor": "+1 407 939-3463" }
+      ]
+     },
+     {
+      "titulo": "Universal Dining",
+      "detalhe": "Restaurantes e café com personagens. 224-FOOD.",
+      "contatos": [
+       { "tipo": "tel", "rotulo": "(407) 224-3663", "valor": "+1 407 224-3663" }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-12-27",
+    "titulo": "27/12 — Jantar Depois do ICE! (Falta Decidir)",
+    "itens": [
+     {
+      "titulo": "Gaylord Palms (Grupos 10+)",
+      "detalhe": "Old Hickory, MOOR, Villa de Flora e Wreckers.",
+      "contatos": [
+       { "tipo": "mailto", "rotulo": "PalmsRestaurantSales@GaylordHotels.com", "valor": "PalmsRestaurantSales@GaylordHotels.com" },
+       { "tipo": "tel", "rotulo": "Old Hickory (407) 586-1600", "valor": "+1 407 586-1600" },
+       { "tipo": "tel", "rotulo": "MOOR (407) 586-1101", "valor": "+1 407 586-1101" },
+       { "tipo": "tel", "rotulo": "Villa de Flora (407) 586-1114", "valor": "+1 407 586-1114" },
+       { "tipo": "tel", "rotulo": "Wreckers (407) 586-1330", "valor": "+1 407 586-1330" }
+      ]
+     },
+     {
+      "titulo": "LongHorn Steakhouse",
+      "detalhe": "Lista de espera por telefone, sem reserva.",
+      "contatos": [
+       { "tipo": "tel", "rotulo": "East Kissimmee (5351 W Irlo Bronson) (407) 396-9556", "valor": "+1 407 396-9556" },
+       { "tipo": "tel", "rotulo": "West Kissimmee (8150 W Irlo Bronson) (407) 390-1084", "valor": "+1 407 390-1084" }
+      ]
+     },
+     {
+      "titulo": "Celebration",
+      "detalhe": "Columbia Restaurant, Reggiano's e Celebration Town Tavern.",
+      "contatos": [
+       { "tipo": "tel", "rotulo": "Columbia Restaurant (407) 566-1505", "valor": "+1 407 566-1505" },
+       { "tipo": "mailto", "rotulo": "colcele@crg1905.com", "valor": "colcele@crg1905.com" },
+       { "tipo": "tel", "rotulo": "Reggiano's (321) 378-8080", "valor": "+1 321 378-8080" },
+       { "tipo": "mailto", "rotulo": "ReggianosOfCelebration@aol.com", "valor": "ReggianosOfCelebration@aol.com" },
+       { "tipo": "tel", "rotulo": "Celebration Town Tavern (407) 566-2526", "valor": "+1 407 566-2526" }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-12-28",
+    "titulo": "28/12 — Magic Kingdom",
+    "itens": [
+     {
+      "titulo": "Bibbidi Bobbidi Boutique",
+      "detalhe": "Ainda não fechado. Memoir procurando vaga · My Disney Experience.",
+      "contatos": []
+     },
+     {
+      "titulo": "Lightning Lane Multi Pass",
+      "detalhe": "Memoir compra ~25/12.",
+      "contatos": []
+     },
+     {
+      "titulo": "Jantar com Vista pros Fogos (Falta Escolher e Reservar)",
+      "detalhe": "California Grill, Narcoossee's, 'Ohana ou Fireworks Dessert Party: Seats & Sweets.",
+      "contatos": [
+       { "tipo": "tel", "rotulo": "Disney (407) 939-3463", "valor": "+1 407 939-3463" }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-12-29",
+    "titulo": "29/12 — Almoço no Disney Springs (15 Pessoas — Falta Escolher e Reservar)",
+    "itens": [
+     {
+      "titulo": "Maria & Enzo's",
+      "detalhe": "Grupos pelo site oficial.",
+      "contatos": [
+       { "tipo": "tel", "rotulo": "(407) 560-8466", "valor": "+1 407 560-8466" },
+       { "tipo": "url", "rotulo": "Reservas para Grupos", "valor": "https://www.mariaandenzos.com/group-dining" }
+      ]
+     },
+     {
+      "titulo": "Chef Art Smith's Homecomin'",
+      "detalhe": "",
+      "contatos": [
+       { "tipo": "tel", "rotulo": "(407) 560-0100", "valor": "+1 407 560-0100" }
+      ]
+     },
+     {
+      "titulo": "Raglan Road",
+      "detalhe": "",
+      "contatos": [
+       { "tipo": "tel", "rotulo": "(407) 938-0300", "valor": "+1 407 938-0300" },
+       { "tipo": "mailto", "rotulo": "hello@raglanroad.com", "valor": "hello@raglanroad.com" }
+      ]
+     },
+     {
+      "titulo": "Splitsville (Bônus com Boliche)",
+      "detalhe": "",
+      "contatos": [
+       { "tipo": "tel", "rotulo": "(407) 938-7467", "valor": "+1 407 938-7467" }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2026-12-30",
+    "titulo": "30/12 — EPCOT",
+    "itens": [
+     {
+      "titulo": "Akershus (Almoço com Princesas)",
+      "detalhe": "Pendente. Memoir buscando vaga.",
+      "contatos": [
+       { "tipo": "tel", "rotulo": "Disney (407) 939-3463", "valor": "+1 407 939-3463" }
+      ]
+     },
+     {
+      "titulo": "Almoço Alternativo Democrático (Falta Decidir)",
+      "detalhe": "Garden Grill, Via Napoli, La Crêperie de Paris ou Coral Reef (abre às 16h).",
+      "contatos": []
+     },
+     {
+      "titulo": "Jantar com Vista pro Luminous (Falta Escolher e Reservar)",
+      "detalhe": "Rose & Crown, Spice Road Table ou Shiki-Sai.",
+      "contatos": [
+       { "tipo": "tel", "rotulo": "Disney (407) 939-3463", "valor": "+1 407 939-3463" }
+      ]
+     },
+     {
+      "titulo": "Lightning Lane Multi Pass",
+      "detalhe": "Memoir compra ~27/12.",
+      "contatos": []
+     }
+    ]
+   },
+   {
+    "id": "2027-01-01",
+    "titulo": "01/01 — Celebration (Se Não Forem Dia 27)",
+    "itens": [
+     {
+      "titulo": "Falta Decidir e Reservar Jantar",
+      "detalhe": "Columbia, Reggiano's ou Celebration Town Tavern.",
+      "contatos": [
+       { "tipo": "tel", "rotulo": "Columbia (407) 566-1505", "valor": "+1 407 566-1505" },
+       { "tipo": "mailto", "rotulo": "colcele@crg1905.com", "valor": "colcele@crg1905.com" },
+       { "tipo": "tel", "rotulo": "Reggiano's (321) 378-8080", "valor": "+1 321 378-8080" },
+       { "tipo": "mailto", "rotulo": "ReggianosOfCelebration@aol.com", "valor": "ReggianosOfCelebration@aol.com" },
+       { "tipo": "tel", "rotulo": "Celebration Town Tavern (407) 566-2526", "valor": "+1 407 566-2526" }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2027-01-02",
+    "titulo": "02/01 — Islands of Adventure",
+    "itens": [
+     {
+      "titulo": "Café da Manhã com o Grinch",
+      "detalhe": "Ainda não garantido. Falta pagar.",
+      "contatos": [
+       { "tipo": "tel", "rotulo": "Universal (407) 224-3663", "valor": "+1 407 224-3663" }
+      ]
+     },
+     {
+      "titulo": "Refeição Sentada (Falta Escolher e Reservar)",
+      "detalhe": "Mythos, Confisco Grille, Toothsome Chocolate Emporium ou NBC Sports Grill & Brew.",
+      "contatos": [
+       { "tipo": "tel", "rotulo": "Universal (407) 224-3663", "valor": "+1 407 224-3663" }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2027-01-03",
+    "titulo": "03/01 — Universal Studios",
+    "itens": [
+     {
+      "titulo": "Refeição Sentada (Falta Escolher e Reservar)",
+      "detalhe": "Finnegan's, Lombard's, Bigfire, The Cowfish ou Vivo Italian Kitchen.",
+      "contatos": [
+       { "tipo": "tel", "rotulo": "Universal (407) 224-3663", "valor": "+1 407 224-3663" }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2027-01-04",
+    "titulo": "04/01 — Aniversário da Thaís",
+    "itens": [
+     {
+      "titulo": "Café da Manhã Privado com Mickey e Minnie em Casa",
+      "detalhe": "Em aberto. Magic Le Petit.",
+      "contatos": [
+       { "tipo": "tel", "rotulo": "WhatsApp +1 (940) 765-3002", "valor": "+1 940 765-3002" }
+      ]
+     },
+     {
+      "titulo": "The Cheesecake Factory (Mall at Millenia)",
+      "detalhe": "Página oficial da unidade no Mall at Millenia.",
+      "contatos": [
+       { "tipo": "tel", "rotulo": "(407) 226-0333", "valor": "+1 407 226-0333" },
+       { "tipo": "url", "rotulo": "Site Oficial", "valor": "https://locations.thecheesecakefactory.com/fl/orlando-56.html" }
+      ]
+     },
+     {
+      "titulo": "Crayola Experience",
+      "detalhe": "Grupos pelo e-mail oficial.",
+      "contatos": [
+       { "tipo": "tel", "rotulo": "(407) 757-1700", "valor": "+1 407 757-1700" },
+       { "tipo": "mailto", "rotulo": "groupsorl@crayolaexperience.com", "valor": "groupsorl@crayolaexperience.com" }
+      ]
+     },
+     {
+      "titulo": "Dopamine Land",
+      "detalhe": "Ingressos online pela Fever. Grupos de 11+ pessoas.",
+      "contatos": [
+       { "tipo": "url", "rotulo": "Grupos no Dopamine Land", "valor": "https://dopaminelandexperience.com/orlando/large-groups/" }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2027-01-06",
+    "titulo": "06/01 — Minneola + Jantar de Despedida",
+    "itens": [
+     {
+      "titulo": "Almoço Perto da Mara (Falta Decidir)",
+      "detalhe": "LongHorn Clermont, Olive Garden Clermont, Ford's Garage Hamlin ou Cracker Barrel Clermont.",
+      "contatos": [
+       { "tipo": "tel", "rotulo": "LongHorn Clermont (352) 432-4902", "valor": "+1 352 432-4902" },
+       { "tipo": "tel", "rotulo": "Olive Garden Clermont (352) 242-0582", "valor": "+1 352 242-0582" },
+       { "tipo": "tel", "rotulo": "Ford's Garage Hamlin (407) 887-3673", "valor": "+1 407 887-3673" },
+       { "tipo": "tel", "rotulo": "Cracker Barrel Clermont (352) 243-9608", "valor": "+1 352 243-9608" }
+      ]
+     },
+     {
+      "titulo": "Jantar de Despedida com Vista pros Fogos (Falta Escolher e Reservar)",
+      "detalhe": "Narcoossee's, Topolino's Terrace ou California Grill.",
+      "contatos": [
+       { "tipo": "tel", "rotulo": "Disney (407) 939-3463", "valor": "+1 407 939-3463" }
+      ]
+     }
+    ]
+   }
+  ]
+ },
  "lembretes": [
   {
    "data": "quanto antes",
