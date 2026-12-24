@@ -139,7 +139,11 @@ for (const day of viagem.dias) {
   assert.equal(day.titulo, titleCasePt(day.titulo), day.data)
 }
 const lookByDate = Object.fromEntries(viagem.dias.map((day) => [day.data, day.look_do_dia?.texto]))
-assert.equal(lookByDate['2026-12-26'], 'Todo Mundo de Preto: Camisa ou Moletom Preto, Fardinha da Viagem')
+assert.equal(lookByDate['2026-12-26'], 'Todo Mundo de Preto — Look Oficial da Viagem (Casaco / Moletom da Viagem)')
+assert.equal(titleCasePt(lookByDate['2026-12-26']), 'Todo Mundo de Preto — Look Oficial da Viagem (Casaco / Moletom da Viagem)')
+assert.equal(/camisa/i.test(lookByDate['2026-12-26']), false)
+assert.equal(/camisa/i.test(viagem.compras.roupa_do_dia), false)
+assert.match(viagem.compras.roupa_do_dia, /casaco \/ moletom da viagem/)
 assert.equal(lookByDate['2026-12-28'], 'Todo Mundo de Off-White (ou Off-White com Vermelho)')
 assert.equal(lookByDate['2026-12-30'], 'Todos de Preto (Look da Viagem)')
 assert.equal(viagem.dias.find((day) => day.data === '2026-12-30').itens.find((item) => item.nome === 'Fotos em Família com Fotógrafo').hora, '13:00')
@@ -218,6 +222,14 @@ function looksNote30() {
 const sw = readFileSync('scripts/build-sw.mjs', 'utf8')
 assert.match(sw, /kombi-v7-/)
 assert.match(readFileSync('src/render.js', 'utf8'), /\['dicas', 'Dicas'/)
+assert.equal(readFileSync('src/render.js', 'utf8').includes('dica-destaque'), false)
+assert.equal(readFileSync('src/render.js', 'utf8').includes('renderDicaDestaque'), false)
+assert.match(readFileSync('src/render.js', 'utf8'), /data-menu-open/)
+assert.match(readFileSync('src/styles.css', 'utf8'), /\.tabbar \{[\s\S]*overflow-x:\s*auto/)
+assert.match(readFileSync('src/styles.css', 'utf8'), /scrollbar-width:\s*none/)
+assert.match(readFileSync('src/lib/scroll.js', 'utf8'), /scrollIntoView\(\{ inline: 'center', block: 'nearest', behavior: 'smooth' \}\)/)
+assert.equal(viagem.dias.flatMap((day) => day.itens).filter((item) => item.ingresso === 'já tem passagem').length, 3)
+assert.match(readFileSync('src/render.js', 'utf8'), /já tem passagem/)
 assert.equal(Array.isArray(viagem.dicasCompras), true)
 assert.equal(viagem.dicasCompras.length >= 1, true)
 const tommy = viagem.dicasCompras.find((dica) => dica.id === 'tommy-loop-kissimmee')
@@ -236,6 +248,25 @@ assert.equal(targetDica.imagem, './dicas/target-achadinhos.jpg')
 assert.equal(targetDica.instagram, 'https://www.instagram.com/reel/DcCT00gK4HW/')
 assert.equal(targetDica.itens.flatMap((grupo) => grupo.produtos).length, 17)
 assert.equal(readFileSync('public/dicas/target-achadinhos.jpg').length > 1000, true)
+const belezaTarget = viagem.dicasCompras.find((dica) => dica.id === 'target-beleza-anadelavegam')
+assert.equal(belezaTarget.categoria, 'Target')
+assert.equal(belezaTarget.titulo, 'Achadinhos de Beleza na Target')
+assert.equal(titleCasePt(belezaTarget.titulo), 'Achadinhos de Beleza na Target')
+assert.equal(belezaTarget.instagram, 'https://www.instagram.com/reel/Dd30UiEBV77/')
+assert.equal(belezaTarget.credito, '@anadelavegam')
+assert.deepEqual(belezaTarget.itens.map((grupo) => grupo.grupo), [
+  'Higiene Bucal',
+  'Skincare',
+  'Maquiagem & Perfumes',
+  'Corpo & Olhos',
+  'Cabelo & Sono',
+  'Bônus (Muito Procurados)',
+])
+assert.equal(belezaTarget.itens.flatMap((grupo) => grupo.produtos).some((item) => item.nome === 'Kit Completo TheraBreath'), true)
+assert.equal(belezaTarget.itens.flatMap((grupo) => grupo.produtos).some((item) => item.nome === 'Colírio Lumify Preservative Free' && /sem conservantes/.test(item.detalhe || '')), true)
+assert.equal(belezaTarget.itens.flatMap((grupo) => grupo.produtos).some((item) => item.nome === 'Sarely Lip Combo 5 em 1'), true)
+assert.equal(JSON.stringify(belezaTarget).includes('Villa de Flora'), false)
+assert.equal(JSON.stringify(belezaTarget).toLowerCase().includes('buffet'), false)
 const indexHtml = readFileSync('index.html', 'utf8')
 assert.match(indexHtml, /https:\/\/marinascarvalho-maker\.github\.io\/kombi-disney\/kombi-apple-icon-v4\.png/)
 assert.match(indexHtml, /apple-touch-icon-precomposed/)
@@ -259,6 +290,9 @@ assert.equal(looksFamilia.dias.length, 13)
 assert.equal(looksFamilia.dias[0].data, '2026-12-26')
 assert.equal(looksFamilia.dias.at(-1).data, '2027-01-07')
 assert.equal(looksFamilia.dias.find((dia) => dia.data === '2026-12-26').looks.malu.status, 'A Definir')
+assert.equal(/camisa/i.test(JSON.stringify(looksFamilia.dias.find((dia) => dia.data === '2026-12-26'))), false)
+assert.match(looksFamilia.dias.find((dia) => dia.data === '2026-12-26').looks.marina.pecas, /Casaco \/ Moletom Preto/)
+assert.match(looksFamilia.dias.find((dia) => dia.data === '2026-12-26').looks.gama.pecas, /Casaco \/ Moletom Preto/)
 assert.equal(looksFamilia.dias.find((dia) => dia.data === '2026-12-26').looks.marina.status, 'A Separar')
 assert.equal(looksFamilia.dias.every((dia) => dia.looks.marina.status === 'A Separar' && dia.looks.gama.status === 'A Separar'), true)
 assert.deepEqual(looksFamilia.dias.find((dia) => dia.data === '2027-01-02').looks.malu.fotos, ['looks/malu-2027-01-03.jpg'])
@@ -386,13 +420,45 @@ assert.equal(viagem.dias.find((day) => day.data === '2027-01-04').itens.some((it
 assert.equal(viagem.dias.find((day) => day.data === '2027-01-07').itens.some((item) => /AD8709/.test(item.nome)), true)
 const dia26 = viagem.dias.find((day) => day.data === '2026-12-26')
 const idxAd4656 = dia26.itens.findIndex((item) => /AD4656/.test(item.nome))
-const idxAlerta = dia26.itens.findIndex((item) => item.nome === 'Atenção: Conexão Corrida em Recife')
+const idxAlerta = dia26.itens.findIndex((item) => item.nome === 'Atenção: Conexão Corrida para Almoço')
 const idxAd8710 = dia26.itens.findIndex((item) => /AD8710/.test(item.nome))
 assert.equal(idxAd4656 >= 0 && idxAlerta === idxAd4656 + 1 && idxAd8710 === idxAlerta + 1, true)
 assert.equal(dia26.itens[idxAlerta].categoria, 'alerta')
 assert.match(dia26.itens[idxAlerta].detalhe, /praça de alimentação/)
 assert.match(dia26.itens[idxAlerta].detalhe, /embarque internacional/)
-assert.equal(titleCasePt(dia26.itens[idxAlerta].nome), 'Atenção: Conexão Corrida em Recife')
+assert.equal(titleCasePt(dia26.itens[idxAlerta].nome), 'Atenção: Conexão Corrida para Almoço')
+assert.equal(dia26.lembretes_do_dia.some((texto) => texto.includes('Atenção: Conexão Corrida para Almoço')), true)
+assert.equal(JSON.stringify(viagem).includes('Conexão Corrida em Recife'), false)
+const dia27 = viagem.dias.find((day) => day.data === '2026-12-27')
+const jantar27 = dia27.itens.find((item) => item.nome === 'Opções de Jantar (18h45 · 19 pessoas)')
+assert.equal(jantar27.hora, '18:45')
+assert.equal(jantar27.status, 'PENDENTE')
+assert.equal(jantar27.quem_texto, '19 pessoas')
+assert.equal(titleCasePt(jantar27.nome), 'Opções de Jantar (18h45 · 19 Pessoas)')
+assert.match(jantar27.detalhe, /LongHorn Steakhouse/)
+assert.match(jantar27.detalhe, /~5 min do Gaylord Palms/)
+assert.match(jantar27.detalhe, /Jantar dentro do Gaylord Palms/)
+assert.match(jantar27.detalhe, /Old Hickory Steakhouse/)
+assert.match(jantar27.detalhe, /MOOR/)
+assert.match(jantar27.detalhe, /não reserva com antecedência/)
+assert.equal(/Villa de Flora|buffet|Wreckers/i.test(jantar27.detalhe), false)
+assert.equal(dia27.itens.some((item) => /Opção 1|Opção 2|Celebration/.test(item.nome)), false)
+assert.equal(dia27.lembretes_do_dia.some((texto) => /Opções de Jantar às 18h45/.test(texto) && /19 pessoas/.test(texto)), true)
+const pend27 = viagem.pendencias_reservas.grupos.find((grupo) => grupo.id === '2026-12-27')
+assert.equal(pend27.itens.length, 2)
+assert.equal(pend27.itens[0].titulo, 'LongHorn Steakhouse')
+assert.equal(pend27.itens[1].titulo, 'Jantar Dentro do Gaylord Palms')
+assert.match(pend27.itens[0].detalhe, /não reserva com antecedência/)
+assert.match(pend27.itens[1].detalhe, /Old Hickory Steakhouse ou MOOR/)
+assert.equal(/Villa de Flora|buffet|Wreckers/i.test(JSON.stringify(pend27)), false)
+assert.equal(/Villa de Flora|buffet/i.test(JSON.stringify(dia27)), false)
+assert.equal(JSON.stringify(dia27).includes('15 pessoas'), false)
+assert.equal(JSON.stringify(dia27).includes('Celebration'), false)
+assert.equal(dia27.itens.some((item) => item.nome === 'Voltar pra Casa e Descansar Cedo'), true)
+assert.equal(JSON.stringify(viagem.dias.find((day) => day.data === '2027-01-01')).includes('Se não tiverem ido no dia 27/12'), false)
+assert.equal(viagem.dias.find((day) => day.data === '2027-01-01').itens.some((item) => item.nome === 'Celebration + Jantar por Lá'), true)
+assert.equal(JSON.stringify(viagem).includes('Se Não Forem Dia 27'), false)
+assert.equal(JSON.stringify(viagem).includes('Se não tiverem ido no dia 27'), false)
 assert.equal(JSON.stringify(viagem).includes('thecheesecakefactory.com/locations/orlando-mall-at-millenia'), false)
 assert.equal(viagem.dias.find((day) => day.data === '2026-12-29').itens.find((item) => item.nome === 'The Cheesecake Factory').link, 'https://locations.thecheesecakefactory.com/fl/orlando-56.html')
 assert.equal(viagem.pendencias_reservas.titulo, 'Pendências e Reservas')
@@ -400,11 +466,11 @@ assert.deepEqual(
   viagem.pendencias_reservas.grupos.map((grupo) => grupo.titulo),
   [
     'Canais Gerais',
-    '27/12 — Jantar Depois do ICE! (Falta Decidir)',
+    '27/12 — Opções de Jantar (18h45 · 19 Pessoas)',
     '28/12 — Magic Kingdom',
     '29/12 — The Cheesecake Factory + Ingressos Crayola Experience / Dopamine Land',
     '30/12 — EPCOT',
-    '01/01 — Celebration (Se Não Forem Dia 27)',
+    '01/01 — Celebration',
     '02/01 — Islands of Adventure',
     '03/01 — Universal Studios',
     '04/01 — Aniversário da Thaís + Disney Springs (11 Pessoas — Falta Escolher e Reservar)',
@@ -423,10 +489,10 @@ const pendenciasJson = JSON.stringify(viagem.pendencias_reservas)
 for (const needle of [
   '(407) 939-3463',
   '(407) 224-3663',
-  'PalmsRestaurantSales@GaylordHotels.com',
-  '(407) 586-1600',
   '(407) 396-9556',
-  '(407) 390-1084',
+  '(407) 586-1600',
+  '(407) 586-1101',
+  'PalmsRestaurantSales@GaylordHotels.com',
   'colcele@crg1905.com',
   'ReggianosOfCelebration@aol.com',
   '(407) 566-2526',

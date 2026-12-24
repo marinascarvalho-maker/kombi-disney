@@ -92,6 +92,16 @@ function ingressoClass(text) {
   return 'chip-soft'
 }
 
+function mostraIngresso(ingresso) {
+  if (!ingresso) return false
+  return String(ingresso).trim().toLocaleLowerCase('pt-BR') !== 'já tem passagem'
+}
+
+function ingressoChip(ingresso) {
+  if (!mostraIngresso(ingresso)) return ''
+  return `<span class="chip ${ingressoClass(ingresso)}">${esc(ingressoLabel(ingresso))}</span>`
+}
+
 function ctx(state) {
   const orlando = orlandoNow(state.now)
   const fortaleza = fortalezaNow(state.now)
@@ -236,12 +246,14 @@ function renderTop(state, c) {
   const sim = state.simulated
     ? `<p class="sim">Data simulada: ${esc(simText(state.simulated))}. <a href="${esc(clearSim())}">Ver hoje de verdade</a></p>`
     : ''
+  const menuOpen = Boolean(state.menuOpen)
   return `<header class="top">
     <div class="top-text">
       <p class="clock" data-clock>${esc(clockText(c))}</p>
       <button type="button" class="who" data-nav="pessoas">${esc(who)}</button>
       ${sim}
     </div>
+    <button type="button" class="menu-btn" data-menu-open aria-label="Abrir Menu" aria-expanded="${menuOpen ? 'true' : 'false'}" aria-controls="menu-secoes">☰</button>
   </header>`
 }
 
@@ -253,12 +265,29 @@ function clearSim() {
   return `${url.pathname}${url.search}${url.hash}`
 }
 
-function renderTabs(state) {
-  const buttons = TABS.map(([id, label, icon]) => {
+function tabButtons(state) {
+  return TABS.map(([id, label, icon]) => {
     const on = state.view === id ? ' aria-current="page"' : ''
     return `<button type="button" data-nav="${id}"${on}>${img(icon)}<span>${label}</span></button>`
   }).join('')
-  return `<nav class="tabbar" aria-label="Seções">${buttons}</nav>`
+}
+
+function renderTabs(state) {
+  return `<div class="tabbar-wrap"><nav class="tabbar" aria-label="Seções">${tabButtons(state)}</nav></div>`
+}
+
+function renderMenu(state) {
+  if (!state.menuOpen) return ''
+  return `<div class="menu-layer">
+    <button type="button" class="menu-backdrop" data-menu-close aria-label="Fechar Menu"></button>
+    <aside class="menu-drawer" id="menu-secoes" role="dialog" aria-modal="true" aria-label="Menu">
+      <div class="menu-head">
+        <h2>Menu</h2>
+        <button type="button" class="menu-close" data-menu-close aria-label="Fechar Menu">×</button>
+      </div>
+      <nav class="menu-list" aria-label="Seções">${tabButtons(state)}</nav>
+    </aside>
+  </div>`
 }
 
 function renderDayChips(state, c) {
@@ -367,7 +396,7 @@ function renderItem(item, index, day, state, c, marks) {
         <h3><span class="emo">${esc(item.emoji || '')}</span>${esc(titleCasePt(item.nome))}</h3>
         <div class="chips">
           ${item.status ? `<span class="chip ${statusClass(item.status)}" title="${esc(titleCasePt(leg))}">${esc(statusLabel(item.status))}</span>` : ''}
-          ${item.ingresso ? `<span class="chip ${ingressoClass(item.ingresso)}">${esc(ingressoLabel(item.ingresso))}</span>` : ''}
+          ${ingressoChip(item.ingresso)}
           ${pastChip}
           ${youChip}
         </div>
@@ -514,12 +543,11 @@ function renderHoje(state, c) {
   const shortcut = onFocus
     ? '<p class="prog-shortcut"><button type="button" class="btn-red" data-prog="geral">Ver Programação Geral</button></p>'
     : ''
-  const dicaDestaque = renderDicaDestaque(state)
   const selector = renderProgSwitch(state)
 
   const poster = `<img class="poster" src="${esc(asset('kombi-disney-banner.jpg'))}" alt="Kombi Disney" />`
-  if (state.progGeral) return `${poster}${selector}${dicaDestaque}${renderProgramacaoGeral(state)}`
-  return `${poster}${selector}${dicaDestaque}${hero}${slim}${shortcut}${upcoming}${revisit}${renderSchedule(day, state, c)}`
+  if (state.progGeral) return `${poster}${selector}${renderProgramacaoGeral(state)}`
+  return `${poster}${selector}${hero}${slim}${shortcut}${upcoming}${revisit}${renderSchedule(day, state, c)}`
 }
 
 function renderProgSwitch(state) {
@@ -552,7 +580,7 @@ function renderProgramacaoGeral(state) {
               <p class="prog-name">${esc(item.emoji || '')} ${esc(titleCasePt(item.nome))}</p>
               <div class="chips">
                 ${item.status ? `<span class="chip ${statusClass(item.status)}">${esc(statusLabel(item.status))}</span>` : ''}
-                ${item.ingresso ? `<span class="chip ${ingressoClass(item.ingresso)}">${esc(ingressoLabel(item.ingresso))}</span>` : ''}
+                ${ingressoChip(item.ingresso)}
               </div>
             </div>
           </li>`
@@ -803,29 +831,6 @@ function dicaImagem(path) {
 
 function dicasLista(state) {
   return Array.isArray(state.data?.dicasCompras) ? state.data.dicasCompras : []
-}
-
-function nomeCurtoDica(dica) {
-  const titulo = String(dica?.titulo || '')
-  if (/tommy/i.test(titulo)) return 'Tommy Hilfiger'
-  if (/target/i.test(titulo) || dica?.categoria === 'Target') return 'Target'
-  return dica?.categoria || titleCasePt(titulo)
-}
-
-function renderDicaDestaque(state) {
-  const dicas = dicasLista(state)
-  if (!dicas.length) return ''
-  const imgPath = dicaImagem(dicas[0].imagem)
-  const count = dicas.length === 1 ? '1 dica salva' : `${dicas.length} dicas salvas`
-  const nomes = dicas.map(nomeCurtoDica).filter(Boolean).join(', ')
-  return `<button type="button" class="dica-destaque" data-nav="dicas">
-    ${imgPath ? `<img src="${esc(asset(imgPath))}" alt="" />` : ''}
-    <span>
-      <span class="dica-badge">Dicas de Compras</span>
-      <strong>${esc(count)}</strong>
-      <span>${esc(nomes)}</span>
-    </span>
-  </button>`
 }
 
 function renderDicaItens(dica, state) {
@@ -1188,6 +1193,7 @@ export function renderApp(state) {
       <div class="sheet">${renderView(state, c)}</div>
     </main>
     ${renderTabs(state)}
+    ${renderMenu(state)}
   </div>`
 }
 

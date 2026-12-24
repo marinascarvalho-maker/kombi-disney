@@ -6,7 +6,7 @@ import '@fontsource/fredoka/latin-700.css'
 import './styles.css'
 import './familia.css'
 import { buildIcs, downloadText, eventsFromDay, eventsFromReminders } from './lib/ics.js'
-import { scrollPageToTop } from './lib/scroll.js'
+import { centerActiveTab, scrollPageToTop } from './lib/scroll.js'
 import { asset } from './lib/text.js'
 import { orlandoNow, orlandoWallToDate, tripPhase } from './lib/time.js'
 import { METEO_TTL, parseForecast, readMeteoCache, writeMeteoCache } from './lib/weather.js'
@@ -62,6 +62,7 @@ const state = {
   wishlistExtra: [],
   wishlistNome: '',
   wishlistPessoa: 'Marina',
+  menuOpen: false,
 }
 
 let renderKey = ''
@@ -231,6 +232,7 @@ function render({ force = false, anchorDays = false } = {}) {
       document.getElementById(`place-${id}`)?.scrollIntoView({ block: 'start' })
     })
   }
+  if (!keep) centerActiveTab()
   document.title = state.view === 'wishlist'
     ? 'Wishlist de Compras · Kombi Disney'
     : familiaPageTitle(state, pageTitle(state).replace('Kombi Disney', 'Kombi Disney · Família'))
@@ -246,8 +248,15 @@ function enhanceFamilia() {
   if (tabbar && !tabbar.querySelector('[data-nav="wishlist"]')) {
     tabbar.insertAdjacentHTML('beforeend', wishlistTabButton(state.view === 'wishlist'))
   }
+  const menuList = document.querySelector('.menu-list')
+  if (menuList && !menuList.querySelector('[data-nav="looks"]')) {
+    menuList.insertAdjacentHTML('beforeend', looksTabButton(state.view === 'looks'))
+  }
+  if (menuList && !menuList.querySelector('[data-nav="wishlist"]')) {
+    menuList.insertAdjacentHTML('beforeend', wishlistTabButton(state.view === 'wishlist'))
+  }
   if (state.view === 'looks' || state.view === 'wishlist') {
-    tabbar?.querySelectorAll('button').forEach((btn) => {
+    document.querySelectorAll('.tabbar button, .menu-list button').forEach((btn) => {
       if (btn.dataset.nav === state.view) btn.setAttribute('aria-current', 'page')
       else btn.removeAttribute('aria-current')
     })
@@ -374,9 +383,21 @@ function onClick(event) {
     event.preventDefault()
     return
   }
-  const target = event.target.closest('button[data-nav], button[data-day], [data-delta], [data-filter], [data-chegar-filter], [data-dicas-filter], [data-prog], [data-person], [data-done], [data-mala], [data-pdone], [data-dica-item], [data-lem], [data-ics], [data-install], [data-dismiss-install], [data-reload], [data-xl], [data-copy], [data-copy-endereco], [data-focus-place], [data-looks-mode], [data-looks-member], [data-looks-foto], [data-looks-foto-nav], [data-looks-close], [data-compra], [data-wishlist], [data-wishlist-remove]')
+  const target = event.target.closest('button[data-nav], button[data-day], [data-delta], [data-filter], [data-chegar-filter], [data-dicas-filter], [data-prog], [data-person], [data-done], [data-mala], [data-pdone], [data-dica-item], [data-lem], [data-ics], [data-install], [data-dismiss-install], [data-reload], [data-xl], [data-copy], [data-copy-endereco], [data-focus-place], [data-looks-mode], [data-looks-member], [data-looks-foto], [data-looks-foto-nav], [data-looks-close], [data-compra], [data-wishlist], [data-wishlist-remove], [data-menu-open], [data-menu-close]')
   if (!target || !state.data) {
     if (target?.hasAttribute('data-reload')) location.reload()
+    return
+  }
+  if (target.hasAttribute('data-menu-open')) {
+    state.menuOpen = true
+    render({ force: true })
+    document.querySelector('.menu-close')?.focus()
+    return
+  }
+  if (target.hasAttribute('data-menu-close')) {
+    state.menuOpen = false
+    render({ force: true })
+    document.querySelector('.menu-btn')?.focus()
     return
   }
   if (target.hasAttribute('data-looks-close')) {
@@ -433,6 +454,7 @@ function onClick(event) {
     return
   }
   if (target.dataset.nav) {
+    const fromMenu = Boolean(target.closest('.menu-drawer'))
     if (VIEWS.includes(target.dataset.nav)) state.view = target.dataset.nav
     if (target.dataset.lem) state.lemTab = target.dataset.lem
     if (target.dataset.nav === 'hoje') state.progGeral = false
@@ -441,7 +463,10 @@ function onClick(event) {
       state.looksFotoAlt = ''
       state.looksGaleria = []
     }
+    state.menuOpen = false
     render({ force: true })
+    if (fromMenu) scrollPageToTop()
+    centerActiveTab()
     return
   }
   if (target.dataset.dicasFilter) {
@@ -572,8 +597,8 @@ function onChange(event) {
 
 function onTouchStart(event) {
   touch = null
-  if (state.view !== 'hoje' || state.progGeral) return
-  if (event.target.closest('.days, .tabbar, input, textarea, select, a, button')) return
+  if (state.menuOpen || state.view !== 'hoje' || state.progGeral) return
+  if (event.target.closest('.days, .tabbar, .tabbar-wrap, .menu-layer, input, textarea, select, a, button')) return
   const point = event.changedTouches[0]
   touch = { x: point.clientX, y: point.clientY }
 }
@@ -739,7 +764,13 @@ function bind() {
     if (state.deferred) render({ force: true })
   })
   document.addEventListener('keydown', (event) => {
-    if (!state.data || state.view !== 'hoje') return
+    if (event.key === 'Escape' && state.menuOpen) {
+      state.menuOpen = false
+      render({ force: true })
+      document.querySelector('.menu-btn')?.focus()
+      return
+    }
+    if (!state.data || state.menuOpen || state.view !== 'hoje') return
     const tag = document.activeElement?.tagName
     if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return
     if (event.key === 'ArrowRight') shiftDay(1)

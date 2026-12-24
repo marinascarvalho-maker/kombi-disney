@@ -1,9 +1,3 @@
-.familia-app .tabbar {
-  grid-template-columns: repeat(9, minmax(0, 1fr));
-}
-.familia-app .tabbar button { font-size: 0.4rem; }
-.familia-app .tabbar img { width: 18px; height: 18px; }
-
 .looks-lede { margin: 0 0 10px; }
 .looks-modos,
 .looks-membros {
@@ -182,7 +176,3 @@
 .wishlist-form-card { margin-top: 18px; }
 .wishlist-form .btn-red { margin-top: 4px; }
 
-@media (max-width: 360px) {
-  .familia-app .tabbar button { font-size: 0.36rem; }
-  .familia-app .tabbar img { width: 16px; height: 16px; }
-}
