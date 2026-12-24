@@ -73,7 +73,8 @@ assert.equal(mk.itens[currentItemIndex(mk.itens, 8 * 60 + 30)].hora, '08:00')
 
 const jan5 = viagem.dias.find((day) => day.data === '2027-01-05')
 const nextJan = nextItemIndex(jan5.itens, 16 * 60)
-assert.equal(jan5.itens[nextJan].hora, '16:30')
+assert.equal(jan5.itens[nextJan].hora, '19:30')
+assert.equal(jan5.itens.some((item) => item.hora === '16:00'), true)
 
 const aberto = openState({ abre: '08:00', fecha: '23:00', status: 'confirmado' }, 10 * 60, true)
 assert.match(aberto.text, /Aberto agora/)
@@ -137,8 +138,9 @@ for (const day of viagem.dias) {
 const lookByDate = Object.fromEntries(viagem.dias.map((day) => [day.data, day.look_do_dia?.texto]))
 assert.equal(lookByDate['2026-12-26'], 'Todo Mundo de Preto: Camisa ou Moletom Preto, Fardinha da Viagem')
 assert.equal(lookByDate['2026-12-28'], 'Todo Mundo de Off-White (ou Off-White com Vermelho)')
+assert.equal(lookByDate['2026-12-30'], 'Todos de Preto (Look da Viagem)')
 for (const day of viagem.dias) {
-  if (day.data === '2026-12-26' || day.data === '2026-12-28') continue
+  if (day.data === '2026-12-26' || day.data === '2026-12-28' || day.data === '2026-12-30') continue
   assert.equal(day.look_do_dia?.texto, 'Livre', day.data)
 }
 assert.match(viagem.compras.roupa_do_dia, /preto/)
@@ -182,13 +184,30 @@ assert.equal(locaisChegar.length, 49)
 const missas = viagem.lugares.filter((place) => place.categoria === 'missa')
 assert.equal(missas.length, 4)
 assert.deepEqual(missas.map((place) => place.id), ['st-faustina', 'mary-queen', 'resurrection-wg', 'st-cabrini'])
-for (const [data, nome] of [
-  ['2026-12-27', 'Missa Católica (Opcional · Tio Gama)'],
-  ['2027-01-01', 'Missa de Ano Novo (Opcional · Tio Gama)'],
-  ['2027-01-03', 'Missa Católica (Opcional · Tio Gama)'],
-]) {
+for (const data of ['2026-12-27', '2027-01-01', '2027-01-03']) {
   const day = viagem.dias.find((item) => item.data === data)
-  assert.equal(day.itens.some((item) => item.nome === nome && item.status === 'SUGESTÃO'), true, data)
+  const missa = day.itens.find((item) => item.nome === 'Horários da Missa Católica')
+  assert.equal(Boolean(missa), true, data)
+  assert.equal(missa.status, 'SUGESTÃO')
+  assert.equal(missa.quem, null)
+  assert.equal(missa.quem_texto, null)
+  assert.match(missa.detalhe, /St\. Faustina Catholic Church/)
+  assert.match(missa.detalhe, /Mary, Queen of the Universe Shrine/)
+  assert.equal(/Tio Gama/.test(JSON.stringify(missa)), false, data)
+}
+assert.equal(JSON.stringify(viagem.dias).includes('Opcional · Tio Gama'), false)
+assert.equal(JSON.stringify(viagem.dias).includes('Dazzling Nights'), false)
+assert.equal(viagem.dias.find((day) => day.data === '2026-12-31').itens.some((item) => item.hora === '14:15' || item.hora === '16:00'), false)
+assert.equal(viagem.dias.find((day) => day.data === '2026-12-31').itens.some((item) => item.hora === '18:00'), true)
+assert.equal(viagem.dias.find((day) => day.data === '2026-12-31').itens.some((item) => item.hora === '19:30'), true)
+assert.match(viagem.dias.find((day) => day.data === '2026-12-28').itens.find((item) => item.nome.includes('Bibbidi')).nome, /Ainda Não Fechado/)
+assert.match(viagem.dias.find((day) => day.data === '2027-01-02').itens.find((item) => item.nome.includes('Grinch')).nome, /Ainda Não Garantido/)
+assert.match(viagem.dias.find((day) => day.data === '2027-01-04').itens.find((item) => item.nome.includes('Mickey e Minnie')).detalhe, /Em Aberto \/ A Confirmar/)
+assert.equal(looksNote30(), true)
+function looksNote30() {
+  const looks = JSON.parse(readFileSync('public/looks-familia.json', 'utf8'))
+  const dia = looks.dias.find((item) => item.data === '2026-12-30')
+  return ['marina', 'gama', 'malu', 'mila', 'celina'].every((id) => /Todos de Preto \(Look da Viagem\)/.test(dia.looks[id].notas || ''))
 }
 const sw = readFileSync('scripts/build-sw.mjs', 'utf8')
 assert.match(sw, /kombi-v7-/)
@@ -284,8 +303,13 @@ assert.match(sw, /familia\.html/)
 assert.match(sw, /looks-familia\.json/)
 assert.match(sw, /networkFirst/)
 assert.match(sw, /cache: 'no-store'/)
-assert.equal(JSON.stringify(viagem).includes("Topolino"), false)
-assert.equal(JSON.stringify(chegar).includes("Topolino"), false)
+assert.equal(JSON.stringify(viagem).includes("Topolino"), true)
+assert.match(viagem.dias.find((day) => day.data === '2027-01-06').titulo, /Minneola/)
+assert.match(viagem.dias.find((day) => day.data === '2027-01-05').titulo, /Manhã de Compras/)
+assert.equal(viagem.dias.find((day) => day.data === '2027-01-02').itens.some((item) => /Mythos/.test(item.detalhe || '') && /Confisco/.test(item.detalhe || '')), true)
+assert.equal(viagem.dias.find((day) => day.data === '2027-01-03').itens.some((item) => /Finnegan/.test(item.detalhe || '') && /Lombard/.test(item.detalhe || '')), true)
+assert.equal(viagem.dias.find((day) => day.data === '2027-01-04').itens.some((item) => item.hora === '14:00'), true)
+assert.equal(viagem.dias.find((day) => day.data === '2027-01-07').itens.some((item) => /AD8709/.test(item.nome)), true)
 const jan4 = viagem.dias.find((day) => day.data === '2027-01-04')
 const cafeJan4 = jan4.itens.find((item) => item.periodo === 'manhã' && item.categoria === 'comida')
 assert.equal(cafeJan4.nome, 'Café da Manhã Privado com Mickey e Minnie em Casa')

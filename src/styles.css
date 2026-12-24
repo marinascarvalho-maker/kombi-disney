@@ -335,6 +335,7 @@ a { color: #7EC8FF; font-weight: 800; }
   line-height: 1.25;
   font-weight: 700;
 }
+.item p, .notes li { white-space: pre-line; }
 .emo { margin-right: 4px; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
 .chip {

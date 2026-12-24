@@ -1,8 +1,8 @@
 {
  "app": {
   "nome": "Kombi Disney",
-  "versao_dados": "2026-12-13",
-  "atualizado_em": "2026-12-13T14:30:00-03:00",
+  "versao_dados": "2026-12-24",
+  "atualizado_em": "2026-12-24T01:30:00-03:00",
   "fuso_viagem": "America/New_York",
   "fuso_familia": "America/Fortaleza",
   "diferenca_horas": "Orlando = Fortaleza − 2h",
@@ -330,7 +330,7 @@
   {
    "data": "2026-12-27",
    "dia_semana": "dom",
-   "titulo": "Supermercado, Churrasco + ICE!",
+   "titulo": "Casa, Supermercado + ICE!",
    "tipo": "casa",
    "look_do_dia": {
     "texto": "Livre",
@@ -341,14 +341,12 @@
      "hora": null,
      "ingresso": null,
      "lugar": null,
-     "quem": [
-      "tio-gama"
-     ],
-     "quem_texto": "Opcional · Tio Gama",
-     "detalhe": "Horário sugerido: 7h30 ou 9h30. St. Faustina (7 min da casa, inglês: 7h30, 9h30, 11h30) ou Mary, Queen of the Universe (26 min, perto do Outlet Vineland, inglês: 8h e 10h). Em português: Resurrection (32 min, 12h) ou St. Cabrini (54 min, 9h). A missa em português das 16h na Mary, Queen coincide com o ICE!.",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "St. Faustina Catholic Church — Mais Perto da Casa · ~7 min\nInglês: 7h30, 9h30 e 11h30.\n\nMary, Queen of the Universe Shrine — Missa em Português\nPortuguês: 16h. Inglês: 8h, 10h e 12h.\nAtenção: a missa em português das 16h coincide com o ICE!.",
      "link": null,
      "periodo": "manhã",
-     "nome": "Missa Católica (Opcional · Tio Gama)",
+     "nome": "Horários da Missa Católica",
      "emoji": "⛪",
      "categoria": "missa",
      "status": "SUGESTÃO"
@@ -359,11 +357,11 @@
      "lugar": null,
      "quem": null,
      "quem_texto": null,
-     "detalhe": null,
+     "detalhe": "Manhã e início da tarde mais leves, em casa, antes do ICE!.",
      "link": null,
      "periodo": "manhã",
-     "nome": "Manhã tranquila em casa",
-     "emoji": "😴",
+     "nome": "Ficar em Casa",
+     "emoji": "🏡",
      "categoria": "casa",
      "status": "CONFIRMADO"
     },
@@ -373,27 +371,13 @@
      "lugar": "walmart-cagan",
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Opções: Walmart (~5 min), Publix (~5 min) ou Target (~12 min)",
+     "detalhe": "Ir aos supermercados: Walmart (~5 min), Publix (~5 min) e Target (~12 min).",
      "link": null,
      "periodo": "manhã",
-     "nome": "Supermercado: carne do churrasco e compras da semana",
+     "nome": "Supermercados: Walmart, Publix e Target",
      "emoji": "🛒",
      "categoria": "compras",
      "status": "SUGESTÃO"
-    },
-    {
-     "hora": null,
-     "ingresso": null,
-     "lugar": null,
-     "quem": null,
-     "quem_texto": null,
-     "detalhe": null,
-     "link": null,
-     "periodo": "almoço",
-     "nome": "Churrasco em família na casa",
-     "emoji": "🍖",
-     "categoria": "comida",
-     "status": "CONFIRMADO"
     },
     {
      "hora": "16:00",
@@ -401,30 +385,47 @@
      "lugar": "gaylord-palms",
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Horário marcado: chegar 15 min antes (~25 min de carro). Lá dentro fica a cerca de −13 °C (9 °F): o local empresta casacos, mas vá de calça, meia grossa e luva. Estacionamento à parte. Clarinha e Matheus não precisam de ingresso.",
+     "detalhe": "Ingresso comprado. Horário marcado: chegar 15 min antes (~25 min de carro). Lá dentro fica a cerca de −13 °C (9 °F): o local empresta casacos, mas vá de calça, meia grossa e luva. Estacionamento à parte. Clarinha e Matheus não precisam de ingresso.",
      "link": "https://christmasatgaylordpalms.com",
      "periodo": "tarde",
-     "nome": "ICE! featuring The Polar Express (Gaylord Palms)",
+     "nome": "ICE! no Gaylord Palms",
      "emoji": "❄️",
      "categoria": "natal",
      "status": "CONFIRMADO"
     },
     {
      "hora": null,
-     "ingresso": "grátis",
+     "ingresso": null,
      "lugar": "gaylord-palms",
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Grátis: átrios com 3 milhões de luzes, árvore de 18 m, Christmas Tree Trail e show #LIT (19h50 e 21h15). Pagos: Snow Flow (US$ 28,22, mín. 1,07 m), kit de gingerbread (desde US$ 13,99). Jantar: Wreckers (mais descontraído pras crianças), Old Hickory, MOOR ou Villa de Flora.",
+     "detalhe": "Opção 1 — Jantar no Gaylord Palms ou LongHorn Steakhouse por Perto.\nJantar cedo no próprio Gaylord Palms: Wreckers, Old Hickory, MOOR ou Villa de Flora.\nOu sair do Gaylord direto pro LongHorn Steakhouse:\n• Kissimmee na US-192 — 5351 W Irlo Bronson Memorial Hwy, ~5 min do Gaylord, tel. (407) 396-9556, abre 11h–22h, aceita Call Ahead Waiting.\n• West Kissimmee — 8150 W Irlo Bronson Memorial Hwy, já no caminho de volta pra casa, tel. (407) 390-1084.",
      "link": null,
      "periodo": "fim do dia",
-     "nome": "Passeio de Natal no Gaylord Palms",
-     "emoji": "🎄",
-     "categoria": "natal",
+     "nome": "Opção 1 — Jantar no Gaylord Palms ou LongHorn Steakhouse por Perto",
+     "emoji": "🥩",
+     "categoria": "comida",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": "grátis",
+     "lugar": "celebration",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Opção 2 — Celebration + Jantar por Lá.\nNeve do Now Snowing às 18h, 19h, 20h e 21h, gratuito.\nSugestões de jantar:\n• Columbia Restaurant — 649 Front St, espanhol/cubano, 11h–21h.\n• Reggiano's of Celebration — 691 Front St, italiano/pizza à beira do lago, 12h–22h, salas pra grupos, (321) 378-8080.\n• Celebration Town Tavern — pub familiar ao lado da Market Street, aceita sem reserva.",
+     "link": null,
+     "periodo": "fim do dia",
+     "nome": "Opção 2 — Celebration + Jantar por Lá",
+     "emoji": "❄️",
+     "categoria": "comida",
      "status": "SUGESTÃO"
     }
    ],
-   "lembretes_do_dia": [],
+   "lembretes_do_dia": [
+    "ICE! às 16h: chegar 15 min antes e levar casaco",
+    "No fim do dia, escolher uma das 2 opções de jantar"
+   ],
    "clima_normal": {
     "dia": "27/12",
     "max_media": 23.4,
@@ -456,13 +457,27 @@
      "lugar": "magic-kingdom",
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Ingresso Disney + Guia Virtual Memoir (WhatsApp). Parque 8h–23h. Estacionar no TTC e pegar barca/monotrilho.",
+     "detalhe": "Chegar cedo, às 8h. Ingresso Disney + Guia Virtual Memoir (WhatsApp). Parque 8h–23h. Estacionar no TTC e pegar barca/monotrilho.",
      "link": null,
      "periodo": "dia todo",
      "nome": "Magic Kingdom",
      "emoji": "🏰",
      "categoria": "parque",
      "status": "CONFIRMADO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": "magic-kingdom",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Almoço no próprio Magic Kingdom ou numa opção rápida na rua, conforme o ritmo do grupo.",
+     "link": null,
+     "periodo": "almoço",
+     "nome": "Almoço no Parque ou na Rua",
+     "emoji": "🍔",
+     "categoria": "comida",
+     "status": "SUGESTÃO"
     },
     {
      "hora": "12:00",
@@ -484,13 +499,27 @@
      "lugar": "magic-kingdom",
      "quem": null,
      "quem_texto": null,
-     "detalhe": null,
+     "detalhe": "Fogos de Natal às 20h.",
      "link": null,
      "periodo": "noite",
-     "nome": "Fogos de Natal",
+     "nome": "Fogos de Natal: Minnie's Wonderful Christmastime Fireworks",
      "emoji": "🎆",
      "categoria": "show",
      "status": "CONFIRMADO"
+    },
+    {
+     "hora": null,
+     "ingresso": "falta reservar",
+     "lugar": "magic-kingdom",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Verificar disponibilidade / lista de espera.\nDentro do parque não há jantar à mesa com vista pros fogos. A opção interna é o Magic Kingdom Fireworks Dessert Party: Seats & Sweets (sobremesas, US$ 124–134 adulto / US$ 74 criança 3–9).\nPra jantar completo com vista, nos hotéis ao lado:\n• California Grill — Contemporary Resort, 15º andar. Menu 3 pratos US$ 99 adulto / US$ 42 criança, música do show e deque de observação.\n• Narcoossee's — Grand Floridian, frutos do mar, vista da lagoa.\n• 'Ohana — Polynesian, jantar em família US$ 69 adulto / US$ 46 criança. Obra externa em 2026 pode bloquear parte da vista.",
+     "link": null,
+     "periodo": "noite",
+     "nome": "Jantar com Vista pros Fogos",
+     "emoji": "🍽️",
+     "categoria": "comida",
+     "status": "SUGESTÃO"
     },
     {
      "hora": null,
@@ -516,10 +545,10 @@
       "clarinha"
      ],
      "quem_texto": null,
-     "detalhe": "Memoir procurando vaga",
+     "detalhe": "Ainda Não Fechado / Não Confirmado. Memoir procurando vaga.",
      "link": null,
      "periodo": "dia",
-     "nome": "Bibbidi Bobbidi Boutique",
+     "nome": "Bibbidi Bobbidi Boutique — Ainda Não Fechado / Não Confirmado",
      "emoji": "👸",
      "categoria": "reserva",
      "status": "PENDENTE"
@@ -547,8 +576,8 @@
   {
    "data": "2026-12-29",
    "dia_semana": "ter",
-   "titulo": "Descanso + Shopping",
-   "tipo": "compras",
+   "titulo": "Disney Springs",
+   "tipo": "passeio",
    "look_do_dia": {
     "texto": "Livre",
     "emoji": "👕"
@@ -556,76 +585,36 @@
    "itens": [
     {
      "hora": null,
-     "ingresso": null,
-     "lugar": null,
+     "ingresso": "grátis",
+     "lugar": "disney-springs",
      "quem": null,
      "quem_texto": null,
-     "detalhe": null,
+     "detalhe": "Sair cedo de casa e ir direto pro Disney Springs. Estacionamento grátis nas garagens Lime e Orange. Dá pra ver o Christmas Tree Stroll (até 03/01).",
      "link": null,
      "periodo": "manhã",
-     "nome": "Dormir até mais tarde e descansar",
-     "emoji": "😴",
-     "categoria": "casa",
-     "status": "CONFIRMADO"
-    },
-    {
-     "hora": "11:00",
-     "ingresso": null,
-     "lugar": "mall-millenia",
-     "quem": null,
-     "quem_texto": null,
-     "detalhe": "Não reserva pra grupo grande (só até 6 pelo app). Chegar na abertura (11h) ou entrar na fila virtual pelo app.",
-     "link": "https://www.thecheesecakefactory.com/locations/orlando-mall-at-millenia",
-     "periodo": "almoço",
-     "nome": "The Cheesecake Factory (Mall at Millenia)",
-     "emoji": "🍰",
-     "categoria": "comida",
-     "status": "SUGESTÃO"
-    },
-    {
-     "hora": null,
-     "ingresso": null,
-     "lugar": "florida-mall",
-     "quem": null,
-     "quem_texto": null,
-     "detalhe": "Florida Mall ~40 min da casa (~14 min do Millenia). Kipling na suíte 216 do Florida Mall. Apple nos dois.",
-     "link": null,
-     "periodo": "tarde",
-     "nome": "Shopping: The Florida Mall (principal) ou Mall at Millenia",
+     "nome": "Ir Logo Cedo pro Disney Springs",
      "emoji": "🛍️",
-     "categoria": "compras",
+     "categoria": "passeio",
      "status": "SUGESTÃO"
     },
     {
      "hora": null,
-     "ingresso": "falta comprar",
-     "lugar": "florida-mall",
+     "ingresso": null,
+     "lugar": "disney-springs",
      "quem": null,
      "quem_texto": null,
-     "detalhe": "25+ atividades · US$ 30,99 + taxa (US$ 3 a menos online) · até 2 anos grátis · 10h–20h nesta data · grupo de 15+ tem desconto reservando antes · 3–4 h",
-     "link": "https://www.crayolaexperience.com/orlando/",
-     "periodo": "tarde",
-     "nome": "Crayola Experience (Florida Mall)",
-     "emoji": "🖍️",
-     "categoria": "atracao",
-     "status": "SUGESTÃO"
-    },
-    {
-     "hora": null,
-     "ingresso": "falta comprar",
-     "lugar": "florida-mall",
-     "quem": null,
-     "quem_texto": null,
-     "detalhe": "Imersiva, nova (abriu 20/11/2026) · US$ 22 (11+) e US$ 16 (3–10) · horário marcado 10h–19h · meia obrigatória · ~45 min",
-     "link": "https://dopaminelandexperience.com/orlando/",
-     "periodo": "tarde",
-     "nome": "Dopamine Land (Florida Mall)",
-     "emoji": "🌈",
-     "categoria": "atracao",
+     "detalhe": "Grupo grande (15 pessoas): ligar direto pro restaurante.\n1. Maria & Enzo's — italiano amplo estilo estação de trem, mesas redondas grandes, terraço pro lago.\n2. Chef Art Smith's Homecomin' — comida sulista americana, famoso frango frito, ótimo pra grupo grande.\n3. Raglan Road — pub irlandês enorme com música ao vivo e dançarinos, animado pras crianças.\nBônus: Splitsville, com boliche pras crianças.",
+     "link": null,
+     "periodo": "almoço",
+     "nome": "Almoço no Disney Springs",
+     "emoji": "🍝",
+     "categoria": "comida",
      "status": "SUGESTÃO"
     }
    ],
-   "lembretes_do_dia": [],
+   "lembretes_do_dia": [
+    "Grupo de 15 pessoas: ligar direto pro restaurante pra reservar o almoço"
+   ],
    "clima_normal": {
     "dia": "29/12",
     "max_media": 23.7,
@@ -644,11 +633,11 @@
   {
    "data": "2026-12-30",
    "dia_semana": "qua",
-   "titulo": "Epcot",
+   "titulo": "EPCOT",
    "tipo": "parque",
    "look_do_dia": {
-    "texto": "Livre",
-    "emoji": "👕"
+    "texto": "Todos de Preto (Look da Viagem)",
+    "emoji": "🖤"
    },
    "itens": [
     {
@@ -657,10 +646,10 @@
      "lugar": "epcot",
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Ingresso Disney + Guia Virtual Memoir. Parque 9h–21h. Último dia do Festival of the Holidays.",
+     "detalhe": "Dia todo no EPCOT, a partir das 9h. Ingresso Disney + Guia Virtual Memoir. Parque 9h–21h. Último dia do Festival of the Holidays.",
      "link": null,
      "periodo": "dia todo",
-     "nome": "Epcot",
+     "nome": "EPCOT",
      "emoji": "🌐",
      "categoria": "parque",
      "status": "CONFIRMADO"
@@ -680,14 +669,56 @@
       "bebel",
       "clarinha"
      ],
-     "quem_texto": "famílias da Thaís e da Marina (avós a decidir)",
-     "detalhe": "Memoir buscando reserva",
+     "quem_texto": "Famílias da Thaís e da Marina (avós a decidir)",
+     "detalhe": "Almoço com princesas — pendente de reserva. Memoir buscando reserva.",
      "link": null,
      "periodo": "almoço",
-     "nome": "Almoço com princesas no Akershus",
+     "nome": "Akershus Royal Banquet Hall",
      "emoji": "👑",
      "categoria": "reserva",
      "status": "PENDENTE"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": "epcot",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Alternativa Democrática pra quem não quiser só princesas — ótimo pra meninos e meninas:\n1. Garden Grill — restaurante giratório com Mickey fazendeiro, Chip, Dale e Pluto. US$ 62 adulto / US$ 43 criança.\n2. Via Napoli — pizza italiana em forno a lenha de meio metro pra dividir.\n3. La Crêperie de Paris — ao lado da atração Remy's Ratatouille Adventure, galettes e crepes. O animatrônico do Chef Remy não passa mais nas mesas do Chefs de France.\nCoral Reef, com aquário gigante, abre às 16h — ótima opção pro fim da tarde/jantar.",
+     "link": null,
+     "periodo": "almoço",
+     "nome": "Alternativa Democrática pro Almoço",
+     "emoji": "🍽️",
+     "categoria": "comida",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": "15:00",
+     "ingresso": null,
+     "lugar": "epcot",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Sugestão de look: Todos de Preto (Look da Viagem).",
+     "link": null,
+     "periodo": "tarde",
+     "nome": "Fotos em Família com Fotógrafo",
+     "emoji": "📸",
+     "categoria": "passeio",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": "falta reservar",
+     "lugar": "epcot",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Jantar com Vista pros Fogos (Luminous, 21h15). Pacotes com vista:\n• Rose & Crown Fireworks Dining Package — pátio à beira da lagoa, US$ 92 adulto / US$ 41 criança já com taxas e gorjeta.\n• Spice Road Table — Marrocos, varanda coberta, US$ 81 / US$ 31.\n• Shiki-Sai — Japão, US$ 120 / US$ 60 + taxas.",
+     "link": null,
+     "periodo": "noite",
+     "nome": "Jantar com Vista pros Fogos",
+     "emoji": "🎆",
+     "categoria": "comida",
+     "status": "SUGESTÃO"
     },
     {
      "hora": "21:15",
@@ -719,6 +750,7 @@
     }
    ],
    "lembretes_do_dia": [
+    "Look do dia: Todos de Preto (Look da Viagem), pras fotos em família às 15h",
     "Ano passado, neste dia, a mínima foi 6 °C: casaco pra noite do Luminous"
    ],
    "clima_normal": {
@@ -739,7 +771,7 @@
   {
    "data": "2026-12-31",
    "dia_semana": "qui",
-   "titulo": "Compras + Lanternas e Réveillon",
+   "titulo": "Réveillon no Lights Fest",
    "tipo": "evento",
    "look_do_dia": {
     "texto": "Livre",
@@ -749,16 +781,16 @@
     {
      "hora": null,
      "ingresso": null,
-     "lugar": "walmart-cagan",
+     "lugar": null,
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Walmart (~5 min) · Five Below Flamingo Crossings (~15 min) · Ulta: unidade a confirmar",
+     "detalhe": "Dia mais leve e livre por causa da virada: as crianças descansam em casa.",
      "link": null,
      "periodo": "manhã",
-     "nome": "Compras perto de casa e no caminho",
-     "emoji": "🛒",
-     "categoria": "compras",
-     "status": "SUGESTÃO"
+     "nome": "Dia Leve em Casa",
+     "emoji": "😴",
+     "categoria": "casa",
+     "status": "CONFIRMADO"
     },
     {
      "hora": null,
@@ -766,52 +798,52 @@
      "lugar": "vineland-outlets",
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Hoje abre 10h–18h · tem Kipling · outlet → casa ~28 min",
+     "detalhe": "Se os adultos quiserem: compras rápidas perto de casa, no outlet ou nas lojas, pela manhã. Vineland Premium Outlets abre 10h–18h. Walmart (~5 min) e Five Below (~15 min) também ficam perto.",
      "link": null,
      "periodo": "manhã",
-     "nome": "Orlando Vineland Premium Outlets",
-     "emoji": "🏷️",
+     "nome": "Compras Rápidas Perto de Casa",
+     "emoji": "🛒",
      "categoria": "compras",
      "status": "SUGESTÃO"
     },
     {
-     "hora": "13:30",
+     "hora": null,
      "ingresso": null,
      "lugar": null,
      "quem": null,
      "quem_texto": null,
-     "detalhe": null,
+     "detalhe": "Almoço em casa, pedindo Olive Garden, pra evitar uma saída pesada com as crianças.",
      "link": null,
-     "periodo": "tarde",
-     "nome": "Voltar pra casa: almoço e descanso",
-     "emoji": "🏡",
-     "categoria": "casa",
-     "status": "CONFIRMADO"
+     "periodo": "almoço",
+     "nome": "Pedir Almoço do Olive Garden em Casa",
+     "emoji": "🍝",
+     "categoria": "comida",
+     "status": "SUGESTÃO"
     },
     {
-     "hora": "14:15",
+     "hora": "18:00",
      "ingresso": null,
      "lugar": "lights-fest",
      "quem": null,
      "quem_texto": null,
-     "detalhe": "~1h20 sem trânsito; contar 1h30–1h45 no Réveillon",
+     "detalhe": "Sair de casa às 18h00 (entre 18h00 e 18h30) pra chegar ao The Lights Fest por volta das 19h30.",
      "link": null,
-     "periodo": "tarde",
-     "nome": "Sair pra Dade City (entre 14h15 e 15h)",
+     "periodo": "noite",
+     "nome": "Saída de Casa pro Lights Fest",
      "emoji": "🚗",
      "categoria": "carro",
      "status": "CONFIRMADO"
     },
     {
-     "hora": "16:00",
+     "hora": "19:30",
      "ingresso": "já tem ingresso",
      "lugar": "lights-fest",
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Portões às 16h · soltar as lanternas quando escurecer · estacionamento US$ 30 por carro na chegada. Há um pedido à organização aguardando resposta: conferir com a Marina.",
+     "detalhe": "IMPORTANTE: o The Lights Fest é 100% ao ar livre em esquema de piquenique. NÃO há restaurante nem mesas, apenas food trucks e lanches rápidos pro jantar. Providenciar e levar cangas, mantas ou cadeiras dobráveis para sentar!\nChegada por volta das 19h30. Soltar as lanternas quando escurecer. Estacionamento US$ 30 por carro na chegada. Há um pedido à organização aguardando resposta: conferir com a Marina.",
      "link": null,
      "periodo": "noite",
-     "nome": "The Lights Fest — lanternas na água",
+     "nome": "The Lights Fest — Lanternas na Água",
      "emoji": "🏮",
      "categoria": "evento",
      "status": "CONFIRMADO"
@@ -825,13 +857,15 @@
      "detalhe": null,
      "link": null,
      "periodo": "noite",
-     "nome": "Voltar pra virada em casa",
+     "nome": "Voltar pra Virada em Casa",
      "emoji": "🥂",
      "categoria": "casa",
      "status": "CONFIRMADO"
     }
    ],
    "lembretes_do_dia": [
+    "IMPORTANTE: o The Lights Fest é 100% ao ar livre em esquema de piquenique. NÃO há restaurante nem mesas, apenas food trucks e lanches rápidos pro jantar. Providenciar e levar cangas, mantas ou cadeiras dobráveis para sentar!",
+    "Sair de casa às 18h00–18h30 pra chegar por volta das 19h30",
     "Ano passado, neste dia, a mínima foi 2 °C: casaco, touca e luva pro evento ao ar livre",
     "Lojas fecham mais cedo no dia 31"
    ],
@@ -853,7 +887,7 @@
   {
    "data": "2027-01-01",
    "dia_semana": "sex",
-   "titulo": "Churrasco + Dazzling Nights",
+   "titulo": "Ano Novo em Casa + Celebration",
    "tipo": "casa",
    "look_do_dia": {
     "texto": "Livre",
@@ -861,17 +895,15 @@
    },
    "itens": [
     {
-     "hora": "09:30",
+     "hora": null,
      "ingresso": null,
      "lugar": "st-faustina",
-     "quem": [
-      "tio-gama"
-     ],
-     "quem_texto": "Opcional · Tio Gama",
-     "detalhe": "St. Faustina, 7 min da casa, em inglês. Horário de 01/01/2027 confirmado no boletim oficial; 11h30 em espanhol. Em português: confirmar o horário de 01/01 na Mary, Queen of the Universe pelo tel. (407) 239-6600. Na Resurrection há previsão às 19h, que conflita com o Dazzling Nights; confirmar no (407) 656-3113.",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "St. Faustina Catholic Church — Mais Perto da Casa · ~7 min\nInglês: 9h30. Espanhol: 11h30.\n\nMary, Queen of the Universe Shrine — Missa em Português\nConfirmar o horário pelo (407) 239-6600.",
      "link": "https://stfaustina.org/mass-times/",
      "periodo": "manhã",
-     "nome": "Missa de Ano Novo (Opcional · Tio Gama)",
+     "nome": "Horários da Missa Católica",
      "emoji": "⛪",
      "categoria": "missa",
      "status": "SUGESTÃO"
@@ -882,10 +914,10 @@
      "lugar": null,
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Piscina aquecida é opcional (pedir com 48 h)",
+     "detalhe": "Piscina aquecida é opcional (pedir com 48 h).",
      "link": null,
      "periodo": "manhã",
-     "nome": "Piscina e descanso",
+     "nome": "Piscina e Descanso em Casa",
      "emoji": "🏊",
      "categoria": "casa",
      "status": "CONFIRMADO"
@@ -899,42 +931,28 @@
      "detalhe": null,
      "link": null,
      "periodo": "almoço",
-     "nome": "Churrasco em família na casa",
+     "nome": "Churrasco em Família na Casa",
      "emoji": "🍖",
      "categoria": "comida",
      "status": "CONFIRMADO"
     },
     {
-     "hora": "17:30",
-     "ingresso": "falta comprar",
-     "lugar": "leu-gardens",
-     "quem": null,
-     "quem_texto": null,
-     "detalhe": "Noite Value: entrada a cada 15 min das 17h30 às 21h · adulto (13+) US$ 44 / 42 / 35 conforme o horário · criança 4–12 US$ 42 / 40 / 33 · até 3 anos grátis · só online",
-     "link": "https://www.dazzlingorlando.com/tickets",
-     "periodo": "fim do dia",
-     "nome": "Dazzling Nights no Leu Gardens",
-     "emoji": "✨",
-     "categoria": "natal",
-     "status": "A COMPRAR"
-    },
-    {
      "hora": null,
      "ingresso": null,
-     "lugar": null,
+     "lugar": "celebration",
      "quem": null,
      "quem_texto": null,
-     "detalhe": null,
+     "detalhe": "Se não tiverem ido no dia 27/12. A neve Now Snowing vai até 31/12, mas a cidade continua encantadora e iluminada.\nSugestões de jantar lá perto:\n• Columbia Restaurant — 649 Front St.\n• Reggiano's of Celebration — 691 Front St.\n• Celebration Town Tavern.",
      "link": null,
-     "periodo": "noite",
-     "nome": "Dormir cedo: dois dias de parque seguidos",
-     "emoji": "🛌",
-     "categoria": "casa",
-     "status": "CONFIRMADO"
+     "periodo": "fim do dia",
+     "nome": "Celebration + Jantar por Lá",
+     "emoji": "✨",
+     "categoria": "passeio",
+     "status": "SUGESTÃO"
     }
    ],
    "lembretes_do_dia": [
-    "Comprar o Dazzling Nights antes (só online)"
+    "Se forem a Celebration: a neve Now Snowing vai até 31/12, mas a cidade segue iluminada"
    ],
    "clima_normal": {
     "dia": "01/01",
@@ -967,10 +985,10 @@
      "lugar": "universal",
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Todos querem · ~US$ 65 por adulto e US$ 39 por criança + taxas · a Memoir avisou que horários estão esgotando · falta pagar",
+     "detalhe": "Ainda Não Garantido / Pendente. Todos querem · ~US$ 65 por adulto e US$ 39 por criança + taxas · a Memoir avisou que horários estão esgotando · falta pagar.",
      "link": null,
      "periodo": "manhã",
-     "nome": "Café da manhã com o Grinch (Circus McGurkus)",
+     "nome": "Café da Manhã com o Grinch (Circus McGurkus) — Ainda Não Garantido / Pendente",
      "emoji": "💚",
      "categoria": "comida",
      "status": "PENDENTE"
@@ -988,9 +1006,26 @@
      "emoji": "🦖",
      "categoria": "parque",
      "status": "CONFIRMADO"
+    },
+    {
+     "hora": null,
+     "ingresso": "falta reservar",
+     "lugar": "universal",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Opções de Refeição Democráticas (para Meninos e Meninas).\nImportante: o Tio Gama faz questão de pelo menos uma refeição por dia sentado, pra comer de verdade. Todas as opções abaixo são restaurante sentado com reserva.\nNo Islands of Adventure:\n• Mythos Restaurant — sentado, premiado, indicado pela família no grupo. Fazer reserva.\n• Confisco Grille — sentado, cardápio variado e democrático, com reserva.\nNo CityWalk, logo na saída:\n• The Toothsome Chocolate Emporium — sentado, com reserva.\n• NBC Sports Grill & Brew — sentado, com reserva.",
+     "link": null,
+     "periodo": "almoço",
+     "nome": "Opções de Refeição Democráticas",
+     "emoji": "🍽️",
+     "categoria": "comida",
+     "status": "SUGESTÃO"
     }
    ],
-   "lembretes_do_dia": [],
+   "lembretes_do_dia": [
+    "Café da Manhã com o Grinch: Ainda Não Garantido / Pendente",
+    "Pelo menos uma refeição sentada no dia: Mythos, Confisco, Toothsome ou NBC Sports Grill"
+   ],
    "clima_normal": {
     "dia": "02/01",
     "max_media": 22.5,
@@ -1020,14 +1055,12 @@
      "hora": "07:30",
      "ingresso": null,
      "lugar": "st-faustina",
-     "quem": [
-      "tio-gama"
-     ],
-     "quem_texto": "Opcional · Tio Gama",
-     "detalhe": "St. Faustina, 7 min da casa, em inglês. Única opção cedo antes da Universal abrir às 9h. Quem quiser em português depois do parque: Resurrection às 19h (32 min) ou Mary, Queen of the Universe às 16h, se sair antes.",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "St. Faustina Catholic Church — Mais Perto da Casa · ~7 min\nInglês: 7h30.\n\nMary, Queen of the Universe Shrine — Missa em Português\nPortuguês: 16h. Inglês: 8h, 10h e 12h.",
      "link": "https://stfaustina.org/mass-times/",
      "periodo": "antes",
-     "nome": "Missa Católica (Opcional · Tio Gama)",
+     "nome": "Horários da Missa Católica",
      "emoji": "⛪",
      "categoria": "missa",
      "status": "SUGESTÃO"
@@ -1047,6 +1080,20 @@
      "status": "CONFIRMADO"
     },
     {
+     "hora": null,
+     "ingresso": "falta reservar",
+     "lugar": "universal",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Opções de Refeição Democráticas (para Meninos e Meninas).\nImportante: o Tio Gama faz questão de pelo menos uma refeição por dia sentado, pra comer de verdade. Todas as opções abaixo são restaurante sentado com reserva.\nNo Universal Studios:\n• Finnegan's Bar & Grill — sentado, comida americana/irlandesa democrática, com reserva.\n• Lombard's Seafood Grille — sentado à beira da lagoa, com reserva.\nNo CityWalk:\n• Bigfire — sentado, com reserva.\n• The Cowfish — sentado, com reserva.\n• Vivo Italian Kitchen — sentado, com reserva.",
+     "link": null,
+     "periodo": "almoço",
+     "nome": "Opções de Refeição Democráticas",
+     "emoji": "🍽️",
+     "categoria": "comida",
+     "status": "SUGESTÃO"
+    },
+    {
      "hora": "17:30",
      "ingresso": "incluído",
      "lugar": "universal",
@@ -1062,7 +1109,8 @@
     }
    ],
    "lembretes_do_dia": [
-    "Nas normais, 03/01 é o dia com mais chance de chuva: leve capa"
+    "Nas normais, 03/01 é o dia com mais chance de chuva: leve capa",
+    "Pelo menos uma refeição sentada no dia: Finnegan's, Lombard's, Bigfire, The Cowfish ou Vivo"
    ],
    "clima_normal": {
     "dia": "03/01",
@@ -1094,8 +1142,8 @@
      "ingresso": "falta fechar",
      "lugar": null,
      "quem": null,
-     "quem_texto": null,
-     "detalhe": "Café da manhã privado com Mickey e Minnie na casa de Clermont — ainda falta fechar",
+     "quem_texto": "Em Aberto / A Confirmar",
+     "detalhe": "Em Aberto / A Confirmar. Café da manhã privado com Mickey e Minnie na casa de Clermont — ainda falta fechar.",
      "link": null,
      "periodo": "manhã",
      "nome": "Café da Manhã Privado com Mickey e Minnie em Casa",
@@ -1104,49 +1152,7 @@
      "status": "A RESERVAR"
     },
     {
-     "hora": null,
-     "ingresso": null,
-     "lugar": null,
-     "quem": null,
-     "quem_texto": null,
-     "detalhe": null,
-     "link": null,
-     "periodo": "manhã",
-     "nome": "Volta pra casa: piscina e descanso",
-     "emoji": "🏡",
-     "categoria": "casa",
-     "status": "CONFIRMADO"
-    },
-    {
-     "hora": null,
-     "ingresso": "grátis",
-     "lugar": "horizon-west-park",
-     "quem": null,
-     "quem_texto": null,
-     "detalhe": "O mais perto (~26 min) · parquinho inclusivo novo · 8h–18h · tirolesa não confirmada",
-     "link": null,
-     "periodo": "tarde",
-     "nome": "Parquinho ao ar livre: Horizon West Regional Park",
-     "emoji": "🛝",
-     "categoria": "parquinho",
-     "status": "SUGESTÃO"
-    },
-    {
-     "hora": null,
-     "ingresso": "grátis",
-     "lugar": "dr-phillips-park",
-     "quem": null,
-     "quem_texto": null,
-     "detalhe": "Dr. P. Phillips (~31 min) · com tirolesa: Laureate Park, Lake Nona (~44 min) ou Cannery Park, St. Cloud (~52 min) · parquinho indicado pela Mara: nome a confirmar",
-     "link": null,
-     "periodo": "tarde",
-     "nome": "Alternativas de parquinho",
-     "emoji": "🛝",
-     "categoria": "parquinho",
-     "status": "SUGESTÃO"
-    },
-    {
-     "hora": null,
+     "hora": "14:00",
      "ingresso": null,
      "lugar": null,
      "quem": [
@@ -1156,10 +1162,10 @@
       "clarinha"
      ],
      "quem_texto": null,
-     "detalhe": "Passagens ainda não emitidas nos arquivos: conferir voo e horário",
+     "detalhe": "A partir das 14h00. Passagens ainda não emitidas nos arquivos: conferir voo e horário.",
      "link": null,
-     "periodo": "fim do dia",
-     "nome": "Família da Thaís volta pro Brasil",
+     "periodo": "tarde",
+     "nome": "Família da Thaís se Despede e Vai Embora",
      "emoji": "✈️",
      "categoria": "voo",
      "status": "PENDENTE"
@@ -1167,7 +1173,7 @@
     {
      "hora": null,
      "ingresso": null,
-     "lugar": null,
+     "lugar": "florida-mall",
      "quem": [
       "marina",
       "gama",
@@ -1182,17 +1188,71 @@
       "tia-valeria"
      ],
      "quem_texto": null,
-     "detalhe": null,
+     "detalhe": "Tarde e noite pro restante da família, na região do Florida Mall / Mall at Millenia. Encerrar o dia por lá.",
      "link": null,
      "periodo": "tarde",
-     "nome": "Resto do pessoal: outlet, compras e churrasco em casa",
-     "emoji": "🍖",
-     "categoria": "casa",
+     "nome": "Passeio no Florida Mall e no Mall at Millenia",
+     "emoji": "🛍️",
+     "categoria": "compras",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": "mall-millenia",
+     "quem": [
+      "marina",
+      "gama",
+      "malu",
+      "mila",
+      "celina",
+      "bia",
+      "jeff",
+      "gustavo",
+      "matheus",
+      "tio-gama",
+      "tia-valeria"
+     ],
+     "quem_texto": null,
+     "detalhe": "Almoço ou jantar no Mall at Millenia, bem perto do Florida Mall. Grupo grande: chegar cedo ou entrar na fila virtual pelo app.",
+     "link": "https://www.thecheesecakefactory.com/locations/orlando-mall-at-millenia",
+     "periodo": "almoço",
+     "nome": "The Cheesecake Factory",
+     "emoji": "🍰",
+     "categoria": "comida",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": "falta comprar",
+     "lugar": "florida-mall",
+     "quem": [
+      "marina",
+      "gama",
+      "malu",
+      "mila",
+      "celina",
+      "bia",
+      "jeff",
+      "gustavo",
+      "matheus",
+      "tio-gama",
+      "tia-valeria"
+     ],
+     "quem_texto": null,
+     "detalhe": "Atrações pras crianças no Florida Mall.\n• Crayola Experience — 25+ atividades, até 2 anos grátis.\n• Dopamine Land — experiência imersiva, meia obrigatória.",
+     "link": null,
+     "periodo": "tarde",
+     "nome": "Crayola Experience ou Dopamine Land",
+     "emoji": "🖍️",
+     "categoria": "atracao",
      "status": "SUGESTÃO"
     }
    ],
    "lembretes_do_dia": [
     "Parabéns, Thaís! 🎂",
+    "Café da Manhã Privado com Mickey e Minnie: Em Aberto / A Confirmar",
+    "A partir das 14h: família da Thaís se despede",
     "Mínima média de 11 °C: casaco de manhã"
    ],
    "clima_normal": {
@@ -1213,7 +1273,7 @@
   {
    "data": "2027-01-05",
    "dia_semana": "ter",
-   "titulo": "Crayola + Jollywood Nights",
+   "titulo": "Manhã de Compras + Jollywood Nights",
    "tipo": "parque",
    "look_do_dia": {
     "texto": "Livre",
@@ -1221,9 +1281,9 @@
    },
    "itens": [
     {
-     "hora": "10:00",
-     "ingresso": "falta comprar",
-     "lugar": "florida-mall",
+     "hora": null,
+     "ingresso": null,
+     "lugar": "vineland-outlets",
      "quem": [
       "marina",
       "gama",
@@ -1238,12 +1298,12 @@
       "tia-valeria"
      ],
      "quem_texto": null,
-     "detalhe": "Abre 10h (hoje 10h–18h) · 2–3 h · US$ 30,99 + taxa (US$ 3 a menos online) · até 2 anos grátis",
-     "link": "https://www.crayolaexperience.com/orlando/",
+     "detalhe": "Walgreens, volta ao Outlet, Five Below e Ulta Beauty. Ulta: unidade a confirmar.",
+     "link": null,
      "periodo": "manhã",
-     "nome": "Crayola Experience (Florida Mall)",
-     "emoji": "🖍️",
-     "categoria": "atracao",
+     "nome": "Manhã Livre para Compras",
+     "emoji": "🛍️",
+     "categoria": "compras",
      "status": "SUGESTÃO"
     },
     {
@@ -1264,16 +1324,16 @@
       "tia-valeria"
      ],
      "quem_texto": null,
-     "detalhe": "Florida Mall → Hollywood Studios ~27 min · casa → Hollywood Studios ~23 min",
+     "detalhe": "Almoço em casa, refeição prática e leve pra descansar antes do parque. Escolher o restaurante na hora.",
      "link": null,
      "periodo": "almoço",
-     "nome": "Almoçar no shopping e descansar em casa",
-     "emoji": "🍔",
+     "nome": "Pedir Delivery em Casa",
+     "emoji": "🏠",
      "categoria": "comida",
      "status": "SUGESTÃO"
     },
     {
-     "hora": "16:30",
+     "hora": "16:00",
      "ingresso": null,
      "lugar": "hollywood-studios",
      "quem": [
@@ -1290,13 +1350,13 @@
       "tia-valeria"
      ],
      "quem_texto": null,
-     "detalhe": "O parque fecha pro público comum às 19h (Fantasmic! 18h30); a entrada da festa é a partir das 17h30",
+     "detalhe": "Saída às 16h00 pro evento noturno no Hollywood Studios. Casa → Hollywood Studios ~23 min.",
      "link": null,
      "periodo": "tarde",
-     "nome": "Chegar ao Hollywood Studios (16h30–17h)",
-     "emoji": "🎬",
-     "categoria": "parque",
-     "status": "SUGESTÃO"
+     "nome": "Saída pro Jollywood Nights",
+     "emoji": "🚗",
+     "categoria": "carro",
+     "status": "CONFIRMADO"
     },
     {
      "hora": "19:30",
@@ -1316,16 +1376,18 @@
       "tia-valeria"
      ],
      "quem_texto": "8 adultos + 2 crianças com ingresso (Matheus não paga); sem guia, sem fura-fila",
-     "detalhe": "Festa 19h30–0h30 · entrada a partir das 17h30",
+     "detalhe": "Festa noturna até por volta da meia-noite. Entrada a partir das 17h30; festa a partir das 19h30.\nAlimentação: nesse dia ninguém faz jantar sentado no parque. A ideia é só beliscar comidinhas e snacks do evento.",
      "link": null,
      "periodo": "noite",
-     "nome": "Jollywood Nights (festa de Natal)",
+     "nome": "Jollywood Nights",
      "emoji": "🎄",
      "categoria": "parque",
      "status": "CONFIRMADO"
     }
    ],
    "lembretes_do_dia": [
+    "Saída às 16h00 pro Jollywood Nights; volta por volta da meia-noite",
+    "Sem jantar sentado no parque: só beliscar snacks do evento",
     "Noite longa e fria: casaco, touca e luva; levar lanchinho"
    ],
    "clima_normal": {
@@ -1346,8 +1408,8 @@
   {
    "data": "2027-01-06",
    "dia_semana": "qua",
-   "titulo": "Compras + Jantar de Despedida",
-   "tipo": "compras",
+   "titulo": "Minneola com a Mara + Jantar de Despedida",
+   "tipo": "passeio",
    "look_do_dia": {
     "texto": "Livre",
     "emoji": "👕"
@@ -1356,15 +1418,57 @@
     {
      "hora": null,
      "ingresso": null,
-     "lugar": "target-rolling-oaks",
+     "lugar": null,
      "quem": null,
      "quem_texto": null,
      "detalhe": null,
      "link": null,
-     "periodo": "dia",
-     "nome": "Target, Walmart, Florida Mall e arrumar as malas",
-     "emoji": "🧳",
-     "categoria": "compras",
+     "periodo": "manhã",
+     "nome": "Acordar Tarde e Café da Manhã Tranquilo",
+     "emoji": "☕",
+     "categoria": "casa",
+     "status": "CONFIRMADO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": null,
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Passeio leve pra conhecer a região da Mara e levar as crianças ao parquinho por ali. Casa da Mara: ver Como Chegar.",
+     "link": null,
+     "periodo": "manhã",
+     "nome": "Conhecer Minneola e o Parquinho Perto da Casa da Mara",
+     "emoji": "🛝",
+     "categoria": "passeio",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": null,
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Opções de almoço na região:\n• LongHorn Steakhouse\n• Olive Garden — presencial no restaurante (no dia 31 foi delivery)\n• Ford's Garage\n• Cracker Barrel, ou pedir dicas de restaurantes locais pra Mara",
+     "link": null,
+     "periodo": "almoço",
+     "nome": "Opções de Almoço na Região",
+     "emoji": "🍽️",
+     "categoria": "comida",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": "grand-floridian",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Passeio pelos hotéis da Disney, andar de bondinho (Disney Skyliner) e pegar a pipoca da Disney.",
+     "link": null,
+     "periodo": "noite",
+     "nome": "Hotéis da Disney, Bondinho e Pipoca",
+     "emoji": "🚠",
+     "categoria": "passeio",
      "status": "SUGESTÃO"
     },
     {
@@ -1373,16 +1477,18 @@
      "lugar": "grand-floridian",
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Narcoossee's ou 1900 Park Fare · janela de 60 dias passou: só por cancelamento · fogos às 20h",
+     "detalhe": "Opções de Jantar de Despedida com Vista pros Fogos:\n1. Grand Floridian — Narcoossee's: vista linda dos fogos do Magic Kingdom pela lagoa. Também dá pra passear pelo hotel e pelo circuito do Monorail.\n2. Topolino's Terrace — Riviera Resort, conectado direto ao Disney Skyliner / bondinho, com terraço de vista pros fogos do EPCOT e do Hollywood Studios.\n3. California Grill — Contemporary Resort, no circuito do Monorail com o Grand Floridian, vista dos fogos do Magic Kingdom.",
      "link": null,
      "periodo": "noite",
-     "nome": "Jantar no Grand Floridian vendo os fogos do Magic Kingdom",
+     "nome": "Jantar de Despedida com Vista pros Fogos",
      "emoji": "🎆",
      "categoria": "comida",
      "status": "A RESERVAR"
     }
    ],
-   "lembretes_do_dia": [],
+   "lembretes_do_dia": [
+    "Jantar de despedida: tentar reserva no Narcoossee's, Topolino's Terrace ou California Grill"
+   ],
    "clima_normal": {
     "dia": "06/01",
     "max_media": 21,
@@ -1422,32 +1528,18 @@
    },
    "itens": [
     {
-     "hora": "10:00",
+     "hora": null,
      "ingresso": null,
      "lugar": null,
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Combinar onde ficar com as malas",
+     "detalhe": "Manhã tranquila pra organizar a saída.",
      "link": null,
      "periodo": "manhã",
-     "nome": "Checkout da casa (até 10h)",
-     "emoji": "🏡",
-     "categoria": "hospedagem",
+     "nome": "Acordar com Calma",
+     "emoji": "😴",
+     "categoria": "casa",
      "status": "CONFIRMADO"
-    },
-    {
-     "hora": "12:00",
-     "ingresso": null,
-     "lugar": "disney-springs",
-     "quem": null,
-     "quem_texto": null,
-     "detalhe": "Opções: Maria & Enzo's (Disney Springs, almoço 11h30–15h30, grupos de 15+ com reserva) · Rainforest Cafe (Disney Springs, abre 11h, ligar pra 15 pessoas) · Boteco do Manolo (Picanha do Manolo) (I-Drive, abre às 12h)",
-     "link": null,
-     "periodo": "almoço",
-     "nome": "Almoço de despedida (12h–13h30)",
-     "emoji": "🍝",
-     "categoria": "comida",
-     "status": "SUGESTÃO"
     },
     {
      "hora": null,
@@ -1455,10 +1547,38 @@
      "lugar": null,
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Dados da locadora não estão nos arquivos",
+     "detalhe": "Organizar malas e preparar tudo pra ir embora. Voo Azul AD8709 MCO → VCP às 22h00.",
+     "link": null,
+     "periodo": "manhã",
+     "nome": "Organizar as Malas e Preparar a Volta",
+     "emoji": "🧳",
+     "categoria": "casa",
+     "status": "CONFIRMADO"
+    },
+    {
+     "hora": "10:00",
+     "ingresso": null,
+     "lugar": null,
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Combinar onde ficar com as malas.",
+     "link": null,
+     "periodo": "manhã",
+     "nome": "Checkout da Casa (até 10h)",
+     "emoji": "🏡",
+     "categoria": "hospedagem",
+     "status": "CONFIRMADO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": null,
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Dados da locadora não estão nos arquivos.",
      "link": null,
      "periodo": "tarde",
-     "nome": "Últimas compras e devolver os carros com folga",
+     "nome": "Devolver os Carros com Folga",
      "emoji": "🚗",
      "categoria": "carro",
      "status": "PENDENTE"
@@ -1469,10 +1589,10 @@
      "lugar": "mco",
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Voo internacional: ~3 h antes",
+     "detalhe": "Voo internacional: ~3 h antes.",
      "link": null,
      "periodo": "noite",
-     "nome": "Chegar ao aeroporto (até ~19h)",
+     "nome": "Chegar ao Aeroporto (até ~19h)",
      "emoji": "🛫",
      "categoria": "viagem",
      "status": "CONFIRMADO"
@@ -1483,7 +1603,7 @@
      "lugar": "mco",
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Chega em Campinas 08h55 do dia 08/01 · conexão AD2798 13h35 → Fortaleza 17h05",
+     "detalhe": "MCO → VCP às 22h00. Chega em Campinas 08h55 do dia 08/01 · conexão AD2798 13h35 → Fortaleza 17h05.",
      "link": null,
      "periodo": "noite",
      "nome": "Voo Orlando → Campinas (Azul AD8709)",
@@ -1492,7 +1612,9 @@
      "status": "CONFIRMADO"
     }
    ],
-   "lembretes_do_dia": [],
+   "lembretes_do_dia": [
+    "Checkout até 10h; voo Azul AD8709 às 22h00"
+   ],
    "clima_normal": {
     "dia": "07/01",
     "max_media": 20.5,
@@ -1723,7 +1845,7 @@
     "2026-12-28": {
      "abre": "08:00",
      "fecha": "23:00",
-     "obs": "Early Entry 7h30 só pra hóspedes Disney · desfile de Natal 12h e 15h · fogos de Natal 20h (roteiro)",
+     "obs": "Early Entry 7h30 só pra hóspedes Disney · desfile de Natal 12h e 15h · Minnie's Wonderful Christmastime Fireworks às 20h",
      "fonte": "ropedropnews.com (calendário de horários oficiais da Disney), lido em 13/12/2026",
      "status": "confirmado"
     }
@@ -1754,7 +1876,7 @@
     "2026-12-30": {
      "abre": "09:00",
      "fecha": "21:00",
-     "obs": "Early Entry 8h30 só pra hóspedes Disney · Luminous às 21h15 (roteiro) · último dia do Festival of the Holidays",
+     "obs": "Early Entry 8h30 só pra hóspedes Disney · fotos em família às 15h · Luminous às 21h15 · último dia do Festival of the Holidays",
      "fonte": "ropedropnews.com (calendário de horários oficiais da Disney), lido em 13/12/2026",
      "status": "confirmado"
     }
@@ -1785,7 +1907,7 @@
     "2027-01-05": {
      "abre": "09:00",
      "fecha": "19:00",
-     "obs": "Parque fecha pro público comum às 19h · Jollywood Nights: entrada a partir das 17h30, festa 19h30–0h30 · Fantasmic! 18h30 (roteiro)",
+     "obs": "Saída de casa às 16h · Jollywood Nights até por volta da meia-noite · entrada a partir das 17h30, festa 19h30–0h30 · nesse dia, só beliscar snacks do evento",
      "fonte": "ropedropnews.com (calendário de horários oficiais da Disney), lido em 13/12/2026",
      "status": "confirmado"
     }
@@ -1987,11 +2109,11 @@
     "2026-12-31": {
      "abre": "16:00",
      "fecha": null,
-     "obs": "portões 16h · soltura quando escurecer (em 2025 foi ~20h) · fogos à meia-noite anunciados · horário de 2026 chega por e-mail ~1 semana antes",
+     "obs": "Chegada do grupo por volta das 19h30 · evento 100% ao ar livre em esquema de piquenique · sem restaurante nem mesas, só food trucks · levar canga, manta ou cadeira dobrável",
      "status": "a confirmar"
     }
    },
-   "obs": "Estacionamento US$ 30 por carro, pago na chegada. Evento ao ar livre: chuva pode adiar (aviso por e-mail/SMS)"
+   "obs": "Estacionamento US$ 30 por carro, pago na chegada. Evento ao ar livre em esquema de piquenique: não há restaurante nem mesas. Chuva pode adiar (aviso por e-mail/SMS)."
   },
   {
    "id": "leu-gardens",
@@ -2021,7 +2143,8 @@
      "status": "confirmado"
     }
    },
-   "obs": null
+   "obs": "Saiu da programação de 01/01.",
+   "fora_da_programacao": true
   },
   {
    "id": "horizon-west-park",
@@ -2237,7 +2360,7 @@
   },
   {
    "id": "disney-springs",
-   "nome": "Disney Springs (Maria & Enzo's, Rainforest Cafe, Christmas Tree Stroll)",
+   "nome": "Disney Springs (Maria & Enzo's, Homecomin', Raglan Road, Splitsville)",
    "emoji": "🍝",
    "categoria": "comida",
    "endereco": "1486 E Buena Vista Dr, Lake Buena Vista, FL 32830",
@@ -2261,6 +2384,12 @@
      "fecha": null,
      "obs": "Maria & Enzo's: almoço 11h30–15h30, (407) 560-8466 · Rainforest Cafe abre 11h, (407) 939-3463",
      "status": "confirmado"
+    },
+    "2026-12-29": {
+     "abre": null,
+     "fecha": null,
+     "obs": "Dia de Disney Springs: ir cedo e almoçar por lá. Grupo de 15: ligar direto pro restaurante.",
+     "status": "a confirmar"
     }
    },
    "obs": "Estacionamento grátis nas garagens Lime e Orange"
@@ -2385,7 +2514,20 @@
    },
    "site": "https://www.experiencekissimmee.com/event/now-snowing-nightly/32042",
    "telefone_publico": null,
-   "horarios": {},
+   "horarios": {
+    "2026-12-27": {
+     "abre": null,
+     "fecha": null,
+     "obs": "Now Snowing às 18h, 19h, 20h e 21h, gratuito",
+     "status": "confirmado"
+    },
+    "2027-01-01": {
+     "abre": null,
+     "fecha": null,
+     "obs": "A neve Now Snowing vai até 31/12; a cidade continua encantadora e iluminada",
+     "status": "confirmado"
+    }
+   },
    "obs": null
   },
   {
@@ -2495,7 +2637,7 @@
     "2027-01-03": {
      "abre": null,
      "fecha": null,
-     "obs": "Domingo, inglês: 7h30, 9h30, 11h30 · espanhol: 17h",
+     "obs": "Domingo, inglês: 7h30 (e também 9h30 e 11h30) · espanhol: 17h",
      "fonte": "https://stfaustina.org/mass-times/",
      "status": "confirmado"
     }
@@ -2504,7 +2646,7 @@
   },
   {
    "id": "mary-queen",
-   "nome": "Basilica of Mary, Queen of the Universe",
+   "nome": "Mary, Queen of the Universe Shrine",
    "emoji": "⛪",
    "categoria": "missa",
    "endereco": "8300 Vineland Ave, Orlando, FL 32821",
@@ -2578,7 +2720,7 @@
     "2027-01-01": {
      "abre": null,
      "fecha": null,
-     "obs": "01/01: previsão 10h inglês e 19h português. Confirmar no (407) 656-3113. A das 19h conflita com o Dazzling Nights.",
+     "obs": "01/01: previsão 10h inglês e 19h português. Confirmar no (407) 656-3113.",
      "fonte": "https://resurrectionwg.org/mass-times/",
      "status": "a confirmar"
     },
@@ -2641,31 +2783,25 @@
  "lembretes": [
   {
    "data": "quanto antes",
-   "texto": "Pagar o café da manhã com o Grinch (02/01) com a Memoir: horários esgotando",
+   "texto": "Café da Manhã com o Grinch (02/01): Ainda Não Garantido / Pendente — horários esgotando",
    "status": "PENDENTE",
    "emoji": "💚"
   },
   {
    "data": "quanto antes",
-   "texto": "Comprar Dazzling Nights (01/01), só online",
-   "status": "A COMPRAR",
-   "emoji": "✨"
-  },
-  {
-   "data": "quanto antes",
-   "texto": "Fechar o Café da Manhã Privado com Mickey e Minnie em Casa (04/01)",
+   "texto": "Café da Manhã Privado com Mickey e Minnie em Casa (04/01): Em Aberto / A Confirmar",
    "status": "A RESERVAR",
    "emoji": "🐭"
   },
   {
    "data": "quanto antes",
-   "texto": "Tentar jantar no Grand Floridian (06/01), só por cancelamento",
+   "texto": "Jantar de Despedida (06/01): Narcoossee's, Topolino's Terrace ou California Grill",
    "status": "A RESERVAR",
    "emoji": "🎆"
   },
   {
    "data": "quanto antes",
-   "texto": "Bibbidi Bobbidi Boutique (28/12) e Akershus (30/12): Memoir buscando vaga",
+   "texto": "Bibbidi Bobbidi Boutique (28/12): Ainda Não Fechado / Não Confirmado · Akershus (30/12): pendente de reserva",
    "status": "PENDENTE",
    "emoji": "👑"
   },
@@ -2707,7 +2843,7 @@
   },
   {
    "data": "2026-12-31",
-   "texto": "Lights Fest: sair entre 14h15 e 15h; casaco, touca e luva",
+   "texto": "Lights Fest: sair de casa às 18h00–18h30 pra chegar ~19h30; levar canga, manta ou cadeira; casaco, touca e luva",
    "status": "CONFIRMADO",
    "emoji": "🏮"
   },
@@ -2801,28 +2937,96 @@
     {
      "grupo": "Miniaturas & Viagem (Travel Size)",
      "produtos": [
-      { "nome": "Escova de Dente Guru Nanda (5 und)", "preco": "US$ 1,59", "detalhe": "Ready-to-Go descartável, já vem com pasta de menta" },
-      { "nome": "Enxaguante Bucal Guru Nanda", "preco": "US$ 3,99", "detalhe": "Oil Pulling Clinical (3 fl oz) com óleos essenciais" },
-      { "nome": "Loção Corporal CeraVe", "preco": "US$ 4,19", "detalhe": "Body Lotion tamanho viagem (1,89 fl oz)" },
-      { "nome": "Cetaphil Travel Size", "preco": "US$ 3,19", "detalhe": "Frasquinho tamanho viagem" },
-      { "nome": "Água Micelar Garnier", "preco": "US$ 4,00", "detalhe": "Tamanho viagem" },
-      { "nome": "Desamassador de Roupa Downy", "preco": "US$ 1,59", "detalhe": "Downy Wrinkle Releaser" },
-      { "nome": "Caneta Tira-Mancha Tide", "preco": "US$ 3,49", "detalhe": "Tide To Go + Oxi Instant Stain Remover" }
+      {
+       "nome": "Escova de Dente Guru Nanda (5 und)",
+       "preco": "US$ 1,59",
+       "detalhe": "Ready-to-Go descartável, já vem com pasta de menta"
+      },
+      {
+       "nome": "Enxaguante Bucal Guru Nanda",
+       "preco": "US$ 3,99",
+       "detalhe": "Oil Pulling Clinical (3 fl oz) com óleos essenciais"
+      },
+      {
+       "nome": "Loção Corporal CeraVe",
+       "preco": "US$ 4,19",
+       "detalhe": "Body Lotion tamanho viagem (1,89 fl oz)"
+      },
+      {
+       "nome": "Cetaphil Travel Size",
+       "preco": "US$ 3,19",
+       "detalhe": "Frasquinho tamanho viagem"
+      },
+      {
+       "nome": "Água Micelar Garnier",
+       "preco": "US$ 4,00",
+       "detalhe": "Tamanho viagem"
+      },
+      {
+       "nome": "Desamassador de Roupa Downy",
+       "preco": "US$ 1,59",
+       "detalhe": "Downy Wrinkle Releaser"
+      },
+      {
+       "nome": "Caneta Tira-Mancha Tide",
+       "preco": "US$ 3,49",
+       "detalhe": "Tide To Go + Oxi Instant Stain Remover"
+      }
      ]
     },
     {
      "grupo": "Maquiagem (NYX, e.l.f. e Milani)",
      "produtos": [
-      { "nome": "Blush e Bronzer NYX", "preco": "US$ 9,99", "detalhe": "Buttermelt Blush e Buttermelt Bronzer" },
-      { "nome": "Base NYX Make 'Em Wonder", "preco": "US$ 11,00", "detalhe": "Lançamento viral, cobertura construível 24h" },
-      { "nome": "Sombra em Bastão NYX", "preco": "US$ 5,99", "detalhe": "Jumbo Eye Pencil (alta pigmentação, não borra)" },
-      { "nome": "Delineador NYX Epic Ink Liner", "preco": "US$ 9,99", "detalhe": "À prova d'água, fácil de aplicar" },
-      { "nome": "Lápis + Escovinha Sobrancelha NYX", "preco": "US$ 11,99", "detalhe": "Fluff & Snatch! Brow Powder Pen 2 em 1 (24h)" },
-      { "nome": "Blush em Bastão e.l.f.", "preco": "US$ 7,00", "detalhe": "Soft Glam Cream Blush (lançamento viral)" },
-      { "nome": "Bronzer em Bastão e.l.f.", "preco": "US$ 7,00", "detalhe": "Soft Glam Cream Bronzer (lançamento)" },
-      { "nome": "Paleta Corretivo em Pó e.l.f.", "preco": "US$ 12,00", "detalhe": "\"the better setter\" (Blur, Brighten, Correct)" },
-      { "nome": "Spray Fixador e.l.f.", "preco": "US$ 11,00", "detalhe": "Power Grip Rosé Setting Spray" },
-      { "nome": "Spray Fixador Milani", "preco": "US$ 10,99", "detalhe": "Make It Last Original 24h (indicação baratinha!)" }
+      {
+       "nome": "Blush e Bronzer NYX",
+       "preco": "US$ 9,99",
+       "detalhe": "Buttermelt Blush e Buttermelt Bronzer"
+      },
+      {
+       "nome": "Base NYX Make 'Em Wonder",
+       "preco": "US$ 11,00",
+       "detalhe": "Lançamento viral, cobertura construível 24h"
+      },
+      {
+       "nome": "Sombra em Bastão NYX",
+       "preco": "US$ 5,99",
+       "detalhe": "Jumbo Eye Pencil (alta pigmentação, não borra)"
+      },
+      {
+       "nome": "Delineador NYX Epic Ink Liner",
+       "preco": "US$ 9,99",
+       "detalhe": "À prova d'água, fácil de aplicar"
+      },
+      {
+       "nome": "Lápis + Escovinha Sobrancelha NYX",
+       "preco": "US$ 11,99",
+       "detalhe": "Fluff & Snatch! Brow Powder Pen 2 em 1 (24h)"
+      },
+      {
+       "nome": "Blush em Bastão e.l.f.",
+       "preco": "US$ 7,00",
+       "detalhe": "Soft Glam Cream Blush (lançamento viral)"
+      },
+      {
+       "nome": "Bronzer em Bastão e.l.f.",
+       "preco": "US$ 7,00",
+       "detalhe": "Soft Glam Cream Bronzer (lançamento)"
+      },
+      {
+       "nome": "Paleta Corretivo em Pó e.l.f.",
+       "preco": "US$ 12,00",
+       "detalhe": "\"the better setter\" (Blur, Brighten, Correct)"
+      },
+      {
+       "nome": "Spray Fixador e.l.f.",
+       "preco": "US$ 11,00",
+       "detalhe": "Power Grip Rosé Setting Spray"
+      },
+      {
+       "nome": "Spray Fixador Milani",
+       "preco": "US$ 10,99",
+       "detalhe": "Make It Last Original 24h (indicação baratinha!)"
+      }
      ]
     }
    ]
@@ -2917,7 +3121,7 @@
     ]
    }
   ],
-  "roupa_do_dia": "Só há dois looks combinados. Na ida, em 26/12: todo mundo de preto, com camisa ou moletom preto, a fardinha da viagem. No Magic Kingdom, em 28/12: todo mundo de off-white, ou off-white com vermelho. Nos demais dias, inclusive na volta em 07/01, o look é livre."
+  "roupa_do_dia": "Looks combinados: na ida, em 26/12, todo mundo de preto, com camisa ou moletom preto, a fardinha da viagem. No Magic Kingdom, em 28/12: todo mundo de off-white, ou off-white com vermelho. No EPCOT, em 30/12: Todos de Preto (Look da Viagem), pras fotos em família. Nos demais dias, inclusive na volta em 07/01, o look é livre."
  },
  "opcoes_extras": [
   {
@@ -2936,12 +3140,6 @@
    "lugar": "winter-garden-main",
    "titulo": "Winter Garden: Main Street Holiday Stroll (+ Light Show 26 e 27/12, 18h–21h)",
    "quando": "até 03/01/2027",
-   "preco": "grátis"
-  },
-  {
-   "lugar": "celebration",
-   "titulo": "Celebration: Now Snowing",
-   "quando": "todas as noites até 31/12, neve às 18h, 19h, 20h e 21h",
    "preco": "grátis"
   },
   {
