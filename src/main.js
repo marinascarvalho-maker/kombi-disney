@@ -7,6 +7,7 @@ import './styles.css'
 import { buildIcs, downloadText, eventsFromDay, eventsFromReminders } from './lib/ics.js'
 import { centerActiveTab, scrollPageToTop } from './lib/scroll.js'
 import { asset } from './lib/text.js'
+import { bindAppHeight } from './lib/viewport.js'
 import { orlandoNow, orlandoWallToDate, tripPhase } from './lib/time.js'
 import { METEO_TTL, parseForecast, readMeteoCache, writeMeteoCache } from './lib/weather.js'
 import { clockLabel, pageTitle, renderApp, renderFatal } from './render.js'
@@ -525,6 +526,7 @@ function bind() {
 }
 
 async function boot() {
+  bindAppHeight()
   state.standalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true
   state.done = loadSet('kombi-feitos')
   state.malaDone = loadSet('kombi-mala')

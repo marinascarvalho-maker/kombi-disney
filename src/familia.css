@@ -110,7 +110,8 @@
   padding: calc(16px + env(safe-area-inset-top)) 16px calc(16px + env(safe-area-inset-bottom));
 }
 .looks-lightbox img {
-  max-width: min(100%, 480px);
+  max-width: min(100%, 560px);
+  max-height: calc(100vh - 96px);
   max-height: calc(100dvh - 96px);
   width: auto;
   height: auto;
