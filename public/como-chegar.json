@@ -5,7 +5,7 @@
     "endereco": "16284 St Martin St, Clermont, FL 34714, USA"
   },
   "viagem": "Orlando 2026/2027 · 26/12/2026 a 07/01/2027",
-  "atualizado_em": "19/12/2026",
+  "atualizado_em": "24/12/2026",
   "nota_distancias": "Distâncias e tempos de carro calculados pela rota de carro mais rápida (OpenStreetMap/OSRM), sem considerar trânsito. Em horários de pico, feriados e fins de semana, conte mais tempo.",
   "nota_links": "Os links do Google Maps abrem a rota de carro da casa até o local; os do Waze abrem a navegação até o ponto do local.",
   "categorias": [
@@ -36,12 +36,12 @@
         },
         {
           "nome": "Casa da Mara",
-          "subtitulo": "Casa da Irmã da Marina, em Minneola",
+          "subtitulo": "Minneola · Passeio em 06/01",
           "endereco": "1660 Pyramid Hills Street, Minneola, FL 34715, USA",
           "distancia_km": 31.0,
           "distancia_mi": 19.2,
           "tempo_carro": "~32 min",
-          "observacao": "Endereço como a Marina passou no WhatsApp em 26/11/2026. Nos mapas a rua aparece como \"Pyramid Hill Street\" (sem o \"s\"), e o número 1660 foi localizado nesse nome.",
+          "observacao": "Casa da irmã da Marina, em Minneola. No roteiro de 06/01: conhecer a região e o parquinho perto da casa. Endereço como a Marina passou no WhatsApp em 26/11/2026. Nos mapas a rua aparece como \"Pyramid Hill Street\" (sem o \"s\"), e o número 1660 foi localizado nesse nome.",
           "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=1660+Pyramid+Hill+St%2C+Minneola%2C+FL+34715&travelmode=driving",
           "waze_url": "https://waze.com/ul?ll=28.6013097,-81.714361&navigate=yes"
         }
@@ -79,7 +79,7 @@
           "distancia_km": 20.4,
           "distancia_mi": 12.7,
           "tempo_carro": "~28 min",
-          "observacao": "Festa Jollywood Nights em 05/01, com entrada a partir das 17h30.",
+          "observacao": "Jollywood Nights em 05/01. Saída de casa às 16h00; o grupo fica até por volta da meia-noite. Nesse dia a ideia é só beliscar snacks do evento, sem jantar sentado no parque.",
           "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Disney%27s+Hollywood+Studios%2C+351+South+Studio+Drive%2C+Lake+Buena+Vista%2C+FL+32830&travelmode=driving",
           "waze_url": "https://waze.com/ul?ll=28.3580628,-81.5590975&navigate=yes"
         },
@@ -96,12 +96,12 @@
         },
         {
           "nome": "Disney Springs",
-          "subtitulo": "Compras, Restaurantes e Natal",
+          "subtitulo": "Dia 29/12 · Almoço e Passeio",
           "endereco": "1486 Buena Vista Drive, Lake Buena Vista, FL 32830, USA",
           "distancia_km": 24.6,
           "distancia_mi": 15.3,
           "tempo_carro": "~28 min",
-          "observacao": "Opções: Christmas Tree Stroll (até 03/01) e almoço de despedida em 07/01 (Maria & Enzo's ou Rainforest Cafe). Estacionamento nas garagens do Disney Springs.",
+          "observacao": "No roteiro de 29/12: ir logo cedo e almoçar por lá. Opções pra grupo grande: Maria & Enzo's, Homecomin' e Raglan Road; Splitsville como bônus. Estacionamento nas garagens do Disney Springs.",
           "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Disney+Springs%2C+1486+Buena+Vista+Dr%2C+Lake+Buena+Vista%2C+FL+32830&travelmode=driving",
           "waze_url": "https://waze.com/ul?ll=28.3705684,-81.5193588&navigate=yes"
         }
@@ -281,7 +281,7 @@
           "distancia_km": 12.7,
           "distancia_mi": 7.9,
           "tempo_carro": "~15 min",
-          "observacao": "No roteiro de compras de 31/12.",
+          "observacao": "Na manhã livre de compras de 05/01, junto com Walgreens, outlet e Ulta Beauty.",
           "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Five+Below%2C+102+Ruby+Red+Pl%2C+Winter+Garden%2C+FL+34787&travelmode=driving",
           "waze_url": "https://waze.com/ul?ll=28.3800011,-81.6183214&navigate=yes"
         }
@@ -308,7 +308,7 @@
           "distancia_km": 81.3,
           "distancia_mi": 50.5,
           "tempo_carro": "~1h17",
-          "observacao": "Portões às 16h. O roteiro sugere sair de casa entre 14h15 e 15h e contar 1h30 a 1h45 com trânsito.",
+          "observacao": "Sair de casa às 18h00–18h30 pra chegar por volta das 19h30. Evento 100% ao ar livre em esquema de piquenique: não há restaurante nem mesas, só food trucks. Levar canga, manta ou cadeira dobrável. Contar 1h30 a 1h45 com trânsito.",
           "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Little+Everglades+Ranch%2C+17951+Hamilton+Rd%2C+Dade+City%2C+FL+33523&travelmode=driving",
           "waze_url": "https://waze.com/ul?ll=28.4198616,-82.1791258&navigate=yes"
         },
@@ -325,45 +325,45 @@
         },
         {
           "nome": "The Florida Mall",
-          "subtitulo": "Shopping e Crayola Experience (29/12 e 05/01)",
+          "subtitulo": "Tarde de 04/01 · Crayola e Dopamine Land",
           "endereco": "8001 S Orange Blossom Trail, Orlando, FL 32809, USA",
           "distancia_km": 39.0,
           "distancia_mi": 24.3,
           "tempo_carro": "~39 min",
-          "observacao": "Shopping principal do dia 29/12. Tem Crayola Experience, Dopamine Land, Kipling e Apple.",
+          "observacao": "No roteiro de 04/01, depois da despedida da família da Thaís: Crayola Experience ou Dopamine Land, com o Mall at Millenia bem perto.",
           "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=The+Florida+Mall%2C+8001+S+Orange+Blossom+Trl%2C+Orlando%2C+FL+32809&travelmode=driving",
           "waze_url": "https://waze.com/ul?ll=28.445924,-81.395509&navigate=yes"
         },
         {
           "nome": "The Mall at Millenia",
-          "subtitulo": "Shopping Alternativo (29/12)",
+          "subtitulo": "The Cheesecake Factory (04/01)",
           "endereco": "4200 Conroy Rd, Orlando, FL 32839, USA",
           "distancia_km": 39.9,
           "distancia_mi": 24.8,
           "tempo_carro": "~38 min",
-          "observacao": "Tem o The Cheesecake Factory, sugestão de almoço do dia 29/12.",
+          "observacao": "Almoço ou jantar no The Cheesecake Factory, no dia 04/01, bem perto do Florida Mall.",
           "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=The+Mall+at+Millenia%2C+4200+Conroy+Rd%2C+Orlando%2C+FL+32839&travelmode=driving",
           "waze_url": "https://waze.com/ul?ll=28.4859448,-81.4310557&navigate=yes"
         },
         {
           "nome": "Orlando Vineland Premium Outlets",
-          "subtitulo": "Outlet Mais Perto (31/12)",
+          "subtitulo": "Outlet · 31/12 e 05/01",
           "endereco": "8200 Vineland Ave, Orlando, FL 32821, USA",
           "distancia_km": 25.3,
           "distancia_mi": 15.7,
           "tempo_carro": "~27 min",
-          "observacao": "No roteiro de compras de 31/12. Também tem Kipling.",
+          "observacao": "Volta ao outlet na manhã livre de compras de 05/01. Também tem Kipling.",
           "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Orlando+Vineland+Premium+Outlets%2C+8200+Vineland+Ave%2C+Orlando%2C+FL+32821&travelmode=driving",
           "waze_url": "https://waze.com/ul?ll=28.3871744,-81.4923639&navigate=yes"
         },
         {
           "nome": "Harry P. Leu Gardens (Dazzling Nights)",
-          "subtitulo": "Luzes de Natal (01/01)",
+          "subtitulo": "Fora da Programação",
           "endereco": "1920 N Forest Ave, Orlando, FL 32803, USA",
           "distancia_km": 52.7,
           "distancia_mi": 32.7,
           "tempo_carro": "~49 min",
-          "observacao": "Dazzling Nights em 01/01, ingresso ainda a comprar, só online.",
+          "observacao": "O Dazzling Nights saiu do roteiro de 01/01.",
           "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Harry+P+Leu+Gardens%2C+1920+N+Forest+Ave%2C+Orlando%2C+FL+32803&travelmode=driving",
           "waze_url": "https://waze.com/ul?ll=28.5677682,-81.3572455&navigate=yes"
         },
@@ -374,35 +374,35 @@
           "distancia_km": 24.8,
           "distancia_mi": 15.4,
           "tempo_carro": "~27 min",
-          "observacao": "Sugestão de jantar no Narcoossee's ou no 1900 Park Fare, vendo os fogos; depende de vaga.",
+          "observacao": "Uma das opções de jantar de despedida em 06/01: Narcoossee's, com vista dos fogos do Magic Kingdom. As outras opções são Topolino's Terrace e California Grill.",
           "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Disney%27s+Grand+Floridian+Resort+%26+Spa%2C+4401+Floridian+Way%2C+Lake+Buena+Vista%2C+FL+32830&travelmode=driving",
           "waze_url": "https://waze.com/ul?ll=28.4108559,-81.5881411&navigate=yes"
         },
         {
           "nome": "Boteco do Manolo (Picanha do Manolo)",
-          "subtitulo": "Opção de Almoço de Despedida (07/01)",
+          "subtitulo": "Opção Fora do Roteiro Principal",
           "endereco": "7653 International Dr Ste 100, Orlando, FL 32819, USA",
           "distancia_km": 36.2,
           "distancia_mi": 22.5,
           "tempo_carro": "~35 min",
-          "observacao": "I-Drive. Abre às 12h. Dom–qui 12h–23h · sex–sáb 12h–00h. Telefone: (407) 440-4519.",
+          "observacao": "I-Drive. Abre às 12h. Dom–qui 12h–23h · sex–sáb 12h–00h. Telefone: (407) 440-4519. Saiu do almoço de 07/01; o dia da volta ficou mais leve, só pra malas e aeroporto.",
           "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=7653+International+Dr+Ste+100%2C+Orlando%2C+FL+32819&travelmode=driving",
           "waze_url": "https://waze.com/ul?ll=28.4521095,-81.4704224&navigate=yes"
         },
         {
           "nome": "Horizon West Regional Park",
-          "subtitulo": "Parquinho (04/01)",
+          "subtitulo": "Parquinho Perto de Casa",
           "endereco": "4715 Hamlin Groves Trail, Winter Garden, FL 34787, USA",
           "distancia_km": 27.1,
           "distancia_mi": 16.8,
           "tempo_carro": "~26 min",
-          "observacao": "Sugestão de parquinho do roteiro para 04/01; tirolesa não confirmada.",
+          "observacao": "Parquinho inclusivo. O roteiro de 04/01 passou a ser Florida Mall / Millenia; este parque fica como opção perto de casa.",
           "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Horizon+West+Regional+Park%2C+4715+Hamlin+Groves+Trl%2C+Winter+Garden%2C+FL+34787&travelmode=driving",
           "waze_url": "https://waze.com/ul?ll=28.481482,-81.619999&navigate=yes"
         },
         {
           "nome": "Dr. P. Phillips Community Park",
-          "subtitulo": "Parquinho (04/01)",
+          "subtitulo": "Parquinho Perto de Casa",
           "endereco": "8249 Buenavista Woods Blvd, Orlando, FL 32836, USA",
           "distancia_km": 29.5,
           "distancia_mi": 18.3,
@@ -457,12 +457,12 @@
         },
         {
           "nome": "Celebration Town Center",
-          "subtitulo": "Opção: Now Snowing",
+          "subtitulo": "27/12 ou 01/01 · Jantar e Passeio",
           "endereco": "Celebration Town Center, 610 Sycamore St, Kissimmee, FL 34747, USA",
           "distancia_km": 20.4,
           "distancia_mi": 12.7,
           "tempo_carro": "~23 min",
-          "observacao": "Opção de programação; neve todas as noites até 31/12/2026.",
+          "observacao": "Opção de fim de dia em 27/12, com neve Now Snowing às 18h, 19h, 20h e 21h. Também entra em 01/01, se a família não tiver ido no dia 27. Jantar: Columbia Restaurant, Reggiano's of Celebration e Celebration Town Tavern.",
           "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Celebration+Town+Center%2C+Celebration%2C+FL+34747&travelmode=driving",
           "waze_url": "https://waze.com/ul?ll=28.3186111,-81.5393759&navigate=yes"
         },
@@ -517,7 +517,7 @@
       "locais": [
         {
           "nome": "St. Faustina Catholic Church",
-          "subtitulo": "Missa Católica · 7 Min da Casa",
+          "subtitulo": "Mais Perto da Casa · ~7 min",
           "endereco": "15551 N Boggy Marsh Rd, Clermont, FL 34714, USA",
           "distancia_km": 5.4,
           "distancia_mi": 3.3,
@@ -529,8 +529,8 @@
           "waze_url": "https://waze.com/ul?ll=28.39819,-81.69695&navigate=yes"
         },
         {
-          "nome": "Basilica of Mary, Queen of the Universe",
-          "subtitulo": "Perto do Outlet Vineland · Português às 16h",
+          "nome": "Mary, Queen of the Universe Shrine",
+          "subtitulo": "Missa em Português",
           "endereco": "8300 Vineland Ave, Orlando, FL 32821, USA",
           "distancia_km": 24.8,
           "distancia_mi": 15.4,
@@ -548,7 +548,7 @@
           "distancia_km": 35.5,
           "distancia_mi": 22.1,
           "tempo_carro": "~32 min",
-          "observacao": "Domingo em português: 12h e 19h. Inglês: 7h30 e 10h30. 01/01: previsão 19h em português e 10h em inglês; confirmar no (407) 656-3113. A missa das 19h no dia 01/01 conflita com o Dazzling Nights. Site: https://resurrectionwg.org/mass-times/",
+          "observacao": "Domingo em português: 12h e 19h. Inglês: 7h30 e 10h30. 01/01: previsão 19h em português e 10h em inglês; confirmar no (407) 656-3113. Site: https://resurrectionwg.org/mass-times/",
           "telefone": "(407) 656-3113",
           "site": "https://resurrectionwg.org/mass-times/",
           "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=Resurrection+Catholic+Church%2C+1211+Winter+Garden+Vineland+Rd%2C+Winter+Garden%2C+FL+34787&travelmode=driving",
