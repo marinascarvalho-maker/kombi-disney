@@ -12,8 +12,9 @@ import { orlandoNow, orlandoWallToDate, tripPhase } from './lib/time.js'
 import { METEO_TTL, parseForecast, readMeteoCache, writeMeteoCache } from './lib/weather.js'
 import { clockLabel, pageTitle, renderApp, renderFatal } from './render.js'
 import { familiaPageTitle, looksTabButton, renderLooks, renderLooksLightbox } from './familia-looks.js'
+import { WISHLIST_PESSOAS, renderWishlist, wishlistTabButton } from './familia-wishlist.js'
 
-const VIEWS = ['hoje', 'lugares', 'chegar', 'lembretes', 'pessoas', 'casa', 'dicas', 'looks']
+const VIEWS = ['hoje', 'lugares', 'chegar', 'lembretes', 'pessoas', 'casa', 'dicas', 'looks', 'wishlist']
 const MEMBROS = ['todos', 'marina', 'gama', 'malu', 'mila', 'celina']
 const state = {
   data: null,
@@ -56,6 +57,11 @@ const state = {
   comprasDone: new Set(),
   comprasOff: new Set(),
   comprasOpen: false,
+  wishlist: null,
+  wishlistDone: new Set(),
+  wishlistExtra: [],
+  wishlistNome: '',
+  wishlistPessoa: 'Marina',
 }
 
 let renderKey = ''
@@ -115,6 +121,26 @@ function loadSet(key) {
 function saveSet(key, set) {
   lsSet(key, JSON.stringify([...set]))
 }
+function loadWishlistExtra() {
+  try {
+    const value = JSON.parse(lsGet('kombi-familia-wishlist-extra') || '[]')
+    if (!Array.isArray(value)) return []
+    return value
+      .filter((item) => item && typeof item.id === 'string' && typeof item.item === 'string')
+      .map((item) => ({
+        id: item.id,
+        item: String(item.item).trim().slice(0, 80),
+        pessoa: WISHLIST_PESSOAS.includes(item.pessoa) ? item.pessoa : 'Geral',
+        manual: true,
+      }))
+      .filter((item) => item.id && item.item)
+  } catch {
+    return []
+  }
+}
+function saveWishlistExtra() {
+  lsSet('kombi-familia-wishlist-extra', JSON.stringify(state.wishlistExtra))
+}
 
 function focusDay(data, todayISO) {
   const phase = tripPhase(todayISO, data.viagem.inicio, data.viagem.fim)
@@ -143,13 +169,19 @@ function render({ force = false, anchorDays = false } = {}) {
   const searchFocused = document.activeElement?.id === 'busca-chegar'
   const selStart = searchFocused ? search.selectionStart : null
   const selEnd = searchFocused ? search.selectionEnd : null
+  const wishNome = document.getElementById('wishlist-nome')
+  const wishFocused = document.activeElement?.id === 'wishlist-nome'
+  const wishSelStart = wishFocused ? wishNome.selectionStart : null
+  const wishSelEnd = wishFocused ? wishNome.selectionEnd : null
+  const wishPessoaFocused = document.activeElement?.id === 'wishlist-pessoa'
   const key = [state.view, state.progGeral ? 1 : 0, state.dayIndex, state.lemTab, state.filter, state.chegarFilter, state.dicasFilter, state.personId, state.privado ? 1 : 0, state.looksMode, state.looksMember, state.looksFoto, state.comprasOpen ? 1 : 0].join('|')
   const scroller = document.querySelector('.content')
   const keep = key === renderKey && scroller
   const y = keep || anchorDays ? scroller?.scrollTop || 0 : 0
   const daysBar = anchorDays ? document.querySelector('.days-wrap') : null
   const beforeTop = daysBar ? daysBar.getBoundingClientRect().top : null
-  const paintState = state.view === 'looks' ? { ...state, view: 'hoje', progGeral: false } : state
+  const familiaView = state.view === 'looks' || state.view === 'wishlist'
+  const paintState = familiaView ? { ...state, view: 'hoje', progGeral: false } : state
   document.getElementById('app').innerHTML = renderApp(paintState)
   enhanceFamilia()
   renderKey = key
@@ -168,6 +200,15 @@ function render({ force = false, anchorDays = false } = {}) {
       nextSearch.focus()
       if (selStart != null) nextSearch.setSelectionRange(selStart, selEnd)
     }
+  }
+  if (wishFocused) {
+    const nextNome = document.getElementById('wishlist-nome')
+    if (nextNome) {
+      nextNome.focus()
+      if (wishSelStart != null) nextNome.setSelectionRange(wishSelStart, wishSelEnd)
+    }
+  } else if (wishPessoaFocused) {
+    document.getElementById('wishlist-pessoa')?.focus()
   }
   if (!keep) {
     const chip = document.querySelector('.days [aria-pressed="true"]')
@@ -190,7 +231,9 @@ function render({ force = false, anchorDays = false } = {}) {
       document.getElementById(`place-${id}`)?.scrollIntoView({ block: 'start' })
     })
   }
-  document.title = familiaPageTitle(state, pageTitle(state).replace('Kombi Disney', 'Kombi Disney · Família'))
+  document.title = state.view === 'wishlist'
+    ? 'Wishlist de Compras · Kombi Disney'
+    : familiaPageTitle(state, pageTitle(state).replace('Kombi Disney', 'Kombi Disney · Família'))
 }
 
 function enhanceFamilia() {
@@ -200,14 +243,17 @@ function enhanceFamilia() {
   if (tabbar && !tabbar.querySelector('[data-nav="looks"]')) {
     tabbar.insertAdjacentHTML('beforeend', looksTabButton(state.view === 'looks'))
   }
-  if (state.view === 'looks') {
+  if (tabbar && !tabbar.querySelector('[data-nav="wishlist"]')) {
+    tabbar.insertAdjacentHTML('beforeend', wishlistTabButton(state.view === 'wishlist'))
+  }
+  if (state.view === 'looks' || state.view === 'wishlist') {
     tabbar?.querySelectorAll('button').forEach((btn) => {
-      if (btn.dataset.nav === 'looks') btn.setAttribute('aria-current', 'page')
+      if (btn.dataset.nav === state.view) btn.setAttribute('aria-current', 'page')
       else btn.removeAttribute('aria-current')
     })
     const sheet = document.querySelector('.sheet')
-    if (sheet) sheet.innerHTML = renderLooks(state)
-    shell?.setAttribute('data-view', 'looks')
+    if (sheet) sheet.innerHTML = state.view === 'wishlist' ? renderWishlist(state) : renderLooks(state)
+    shell?.setAttribute('data-view', state.view)
   }
   document.querySelector('.looks-lightbox')?.remove()
   const lightbox = renderLooksLightbox(state)
@@ -227,6 +273,44 @@ function compraPadrao(id) {
     if (item) return Boolean(item.resolvido)
   }
   return false
+}
+
+function toggleWishlist(id) {
+  if (state.wishlistDone.has(id)) state.wishlistDone.delete(id)
+  else state.wishlistDone.add(id)
+  saveSet('kombi-familia-wishlist-feitos', state.wishlistDone)
+  render({ force: true })
+}
+
+function addWishlistItem() {
+  const nome = String(state.wishlistNome || '').trim().slice(0, 80)
+  if (!nome) {
+    document.getElementById('wishlist-nome')?.focus()
+    return
+  }
+  const pessoa = WISHLIST_PESSOAS.includes(state.wishlistPessoa) ? state.wishlistPessoa : 'Geral'
+  state.wishlistExtra.push({
+    id: `extra-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`,
+    item: nome,
+    pessoa,
+    manual: true,
+  })
+  saveWishlistExtra()
+  state.wishlistNome = ''
+  render({ force: true })
+  document.getElementById('wishlist-nome')?.focus()
+}
+
+function removeWishlistItem(id) {
+  const before = state.wishlistExtra.length
+  state.wishlistExtra = state.wishlistExtra.filter((item) => item.id !== id)
+  if (state.wishlistExtra.length === before) return
+  saveWishlistExtra()
+  if (state.wishlistDone.has(id)) {
+    state.wishlistDone.delete(id)
+    saveSet('kombi-familia-wishlist-feitos', state.wishlistDone)
+  }
+  render({ force: true })
 }
 
 function toggleCompra(id) {
@@ -290,7 +374,7 @@ function onClick(event) {
     event.preventDefault()
     return
   }
-  const target = event.target.closest('button[data-nav], button[data-day], [data-delta], [data-filter], [data-chegar-filter], [data-dicas-filter], [data-prog], [data-person], [data-done], [data-mala], [data-pdone], [data-dica-item], [data-lem], [data-ics], [data-install], [data-dismiss-install], [data-reload], [data-xl], [data-copy], [data-copy-endereco], [data-focus-place], [data-looks-mode], [data-looks-member], [data-looks-foto], [data-looks-foto-nav], [data-looks-close], [data-compra]')
+  const target = event.target.closest('button[data-nav], button[data-day], [data-delta], [data-filter], [data-chegar-filter], [data-dicas-filter], [data-prog], [data-person], [data-done], [data-mala], [data-pdone], [data-dica-item], [data-lem], [data-ics], [data-install], [data-dismiss-install], [data-reload], [data-xl], [data-copy], [data-copy-endereco], [data-focus-place], [data-looks-mode], [data-looks-member], [data-looks-foto], [data-looks-foto-nav], [data-looks-close], [data-compra], [data-wishlist], [data-wishlist-remove]')
   if (!target || !state.data) {
     if (target?.hasAttribute('data-reload')) location.reload()
     return
@@ -338,6 +422,14 @@ function onClick(event) {
   }
   if (target.dataset.compra) {
     toggleCompra(target.dataset.compra)
+    return
+  }
+  if (target.dataset.wishlistRemove) {
+    removeWishlistItem(target.dataset.wishlistRemove)
+    return
+  }
+  if (target.dataset.wishlist) {
+    toggleWishlist(target.dataset.wishlist)
     return
   }
   if (target.dataset.nav) {
@@ -463,10 +555,16 @@ function onClick(event) {
 }
 
 function onSubmit(event) {
-  if (event.target instanceof HTMLFormElement) event.preventDefault()
+  if (!(event.target instanceof HTMLFormElement)) return
+  event.preventDefault()
+  if (event.target.id === 'wishlist-form') addWishlistItem()
 }
 
 function onChange(event) {
+  if (event.target?.id === 'wishlist-pessoa') {
+    state.wishlistPessoa = WISHLIST_PESSOAS.includes(event.target.value) ? event.target.value : 'Geral'
+    return
+  }
   if (event.target?.name !== 'destino-casa') return
   state.housePlaceId = event.target.value
   render({ force: true })
@@ -564,6 +662,20 @@ async function refreshLooks() {
   }
 }
 
+async function refreshWishlist() {
+  try {
+    const res = await fetch(asset('wishlist-familia.json'), { cache: 'no-store' })
+    if (!res.ok) return
+    const data = await res.json()
+    if (!Array.isArray(data?.itens) || !data.itens.length) return
+    const before = JSON.stringify(state.wishlist)
+    state.wishlist = data
+    if (before !== JSON.stringify(data)) render()
+  } catch {
+    /* fica com a cópia que já está na tela */
+  }
+}
+
 function registerSw() {
   if (!import.meta.env.PROD || !('serviceWorker' in navigator)) return
   const base = import.meta.env.BASE_URL || './'
@@ -612,6 +724,10 @@ function bind() {
   root.addEventListener('submit', onSubmit)
   root.addEventListener('change', onChange)
   root.addEventListener('input', (event) => {
+    if (event.target?.id === 'wishlist-nome') {
+      state.wishlistNome = event.target.value
+      return
+    }
     if (event.target?.id !== 'busca-chegar') return
     state.chegarQuery = event.target.value
     state.chegarCopied = ''
@@ -653,6 +769,7 @@ function bind() {
     if (document.visibilityState === 'visible') {
       refreshViagem()
       refreshLooks()
+      refreshWishlist()
     }
   })
 }
@@ -668,14 +785,17 @@ async function boot() {
   state.personId = lsGet('kombi-pessoa') || ''
   state.comprasDone = loadSet('kombi-familia-compras')
   state.comprasOff = loadSet('kombi-familia-compras-off')
+  state.wishlistDone = loadSet('kombi-familia-wishlist-feitos')
+  state.wishlistExtra = loadWishlistExtra()
   bind()
   registerSw()
   try {
-    const [viagemRes, iconsRes, chegarRes, looksRes] = await Promise.all([
+    const [viagemRes, iconsRes, chegarRes, looksRes, wishlistRes] = await Promise.all([
       fetch(asset('viagem.json'), { cache: 'no-store' }),
       fetch(asset('icons/icons.json')),
       fetch(asset('como-chegar.json'), { cache: 'no-store' }),
       fetch(asset('looks-familia.json'), { cache: 'no-store' }),
+      fetch(asset('wishlist-familia.json'), { cache: 'no-store' }),
     ])
     if (!viagemRes.ok) throw new Error('roteiro')
     state.data = await viagemRes.json()
@@ -683,6 +803,7 @@ async function boot() {
     state.icons = iconsRes.ok ? await iconsRes.json() : {}
     state.chegar = chegarRes.ok ? await chegarRes.json() : null
     state.looks = looksRes.ok ? await looksRes.json() : null
+    state.wishlist = wishlistRes.ok ? await wishlistRes.json() : null
     if (state.personId && !state.data.participantes.some((p) => p.id === state.personId)) state.personId = ''
     const params = new URLSearchParams(location.search)
     const agora = params.get('agora')

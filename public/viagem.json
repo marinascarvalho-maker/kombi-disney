@@ -528,10 +528,10 @@
      "lugar": "magic-kingdom",
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Verificar disponibilidade / lista de espera.\nDentro do parque não há jantar à mesa com vista pros fogos. A opção interna é o Magic Kingdom Fireworks Dessert Party: Seats & Sweets (sobremesas, US$ 124–134 adulto / US$ 74 criança 3–9).\nPra jantar completo com vista, nos hotéis ao lado:\n• California Grill — Contemporary Resort, 15º andar. Menu 3 pratos US$ 99 adulto / US$ 42 criança, música do show e deque de observação.\n• Narcoossee's — Grand Floridian, frutos do mar, vista da lagoa.\n• 'Ohana — Polynesian, jantar em família US$ 69 adulto / US$ 46 criança. Obra externa em 2026 pode bloquear parte da vista.",
+     "detalhe": "Jantar em restaurante dentro do parque?",
      "link": null,
      "periodo": "noite",
-     "nome": "Jantar com Vista pros Fogos",
+     "nome": "Jantar em Restaurante Dentro do Parque?",
      "emoji": "🍽️",
      "categoria": "comida",
      "status": "SUGESTÃO"
@@ -618,7 +618,7 @@
      "lugar": "disney-springs",
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Grupo grande (15 pessoas): ligar direto pro restaurante.\n1. Maria & Enzo's — italiano amplo estilo estação de trem, mesas redondas grandes, terraço pro lago.\n2. Chef Art Smith's Homecomin' — comida sulista americana, famoso frango frito, ótimo pra grupo grande.\n3. Raglan Road — pub irlandês enorme com música ao vivo e dançarinos, animado pras crianças.\nBônus: Splitsville, com boliche pras crianças.",
+     "detalhe": "Grupo grande (15 pessoas): ligar direto pro restaurante.\n1. Maria & Enzo's — italiano amplo estilo estação de trem, mesas redondas grandes, terraço pro lago.\n2. Chef Art Smith's Homecomin' — comida sulista americana, famoso frango frito, ótimo pra grupo grande.\n3. Raglan Road — pub irlandês enorme com música ao vivo e dançarinos, animado pras crianças.\n4. Rainforest Cafe? — temático, floresta tropical.\n5. T-Rex? — temático, dinossauros.\nBônus: Splitsville, com boliche pras crianças.",
      "link": null,
      "periodo": "almoço",
      "nome": "Almoço no Disney Springs",
@@ -699,7 +699,7 @@
      "lugar": "epcot",
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Alternativa Democrática pra quem não quiser só princesas — ótimo pra meninos e meninas:\n1. Garden Grill — restaurante giratório com Mickey fazendeiro, Chip, Dale e Pluto. US$ 62 adulto / US$ 43 criança.\n2. Via Napoli — pizza italiana em forno a lenha de meio metro pra dividir.\n3. La Crêperie de Paris — ao lado da atração Remy's Ratatouille Adventure, galettes e crepes. O animatrônico do Chef Remy não passa mais nas mesas do Chefs de France.\nCoral Reef, com aquário gigante, abre às 16h — ótima opção pro fim da tarde/jantar.",
+     "detalhe": "Alternativa Democrática pra quem não quiser só princesas — refeição completa sentada:\n1. Garden Grill — restaurante giratório com Mickey fazendeiro, Chip, Dale e Pluto. US$ 62 adulto / US$ 43 criança.\n2. Via Napoli — pizza italiana em forno a lenha de meio metro pra dividir.\n3. Chefs de France — clássicos franceses no pavilhão da França.\n4. Le Cellier Steakhouse — carnes no pavilhão do Canadá.\n5. Coral Reef (16h) — aquário gigante, abre às 16h.",
      "link": null,
      "periodo": "almoço",
      "nome": "Alternativa Democrática pro Almoço",
@@ -1423,7 +1423,7 @@
   {
    "data": "2027-01-06",
    "dia_semana": "qua",
-   "titulo": "Minneola com a Mara + Jantar de Despedida",
+   "titulo": "Minneola / Clermont + Jantar de Despedida",
    "tipo": "passeio",
    "look_do_dia": {
     "texto": "Livre",
@@ -1450,10 +1450,10 @@
      "lugar": null,
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Passeio leve pra conhecer a região da Mara e levar as crianças ao parquinho por ali. Casa da Mara: ver Como Chegar.",
+     "detalhe": "Passeio leve pela Região de Minneola / Clermont, com parquinho para as crianças.",
      "link": null,
      "periodo": "manhã",
-     "nome": "Conhecer Minneola e o Parquinho Perto da Casa da Mara",
+     "nome": "Conhecer a Região de Minneola / Clermont",
      "emoji": "🛝",
      "categoria": "passeio",
      "status": "SUGESTÃO"
@@ -1464,10 +1464,10 @@
      "lugar": null,
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Opções de almoço na região:\n• LongHorn Steakhouse\n• Olive Garden — presencial no restaurante (no dia 31 foi delivery)\n• Ford's Garage\n• Cracker Barrel, ou pedir dicas de restaurantes locais pra Mara",
+     "detalhe": "Opções de almoço na Região de Minneola / Clermont:\n• LongHorn Steakhouse\n• Olive Garden — presencial no restaurante (no dia 31 foi delivery)\n• Ford's Garage\n• Cracker Barrel",
      "link": null,
      "periodo": "almoço",
-     "nome": "Opções de Almoço na Região",
+     "nome": "Opções de Almoço na Região de Minneola / Clermont",
      "emoji": "🍽️",
      "categoria": "comida",
      "status": "SUGESTÃO"
@@ -1492,7 +1492,7 @@
      "lugar": "grand-floridian",
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Opções de Jantar de Despedida com Vista pros Fogos:\n1. Grand Floridian — Narcoossee's: vista linda dos fogos do Magic Kingdom pela lagoa. Também dá pra passear pelo hotel e pelo circuito do Monorail.\n2. Topolino's Terrace — Riviera Resort, conectado direto ao Disney Skyliner / bondinho, com terraço de vista pros fogos do EPCOT e do Hollywood Studios.\n3. California Grill — Contemporary Resort, no circuito do Monorail com o Grand Floridian, vista dos fogos do Magic Kingdom.",
+     "detalhe": "Opções de Jantar de Despedida com Vista pros Fogos:\n1. Grand Floridian / Narcoossee's ou California Grill — fogos do Magic Kingdom.\n2. Topolino's Terrace no Riviera Resort via Skyliner — fogos do EPCOT.",
      "link": null,
      "periodo": "noite",
      "nome": "Jantar de Despedida com Vista pros Fogos",
@@ -1502,7 +1502,7 @@
     }
    ],
    "lembretes_do_dia": [
-    "Jantar de despedida: tentar reserva no Narcoossee's, Topolino's Terrace ou California Grill"
+    "Jantar de despedida: Grand Floridian / Narcoossee's ou California Grill (fogos do Magic Kingdom) ou Topolino's Terrace no Riviera Resort via Skyliner (fogos do EPCOT)"
    ],
    "clima_normal": {
     "dia": "06/01",
@@ -2870,8 +2870,8 @@
       "contatos": []
      },
      {
-      "titulo": "Jantar com Vista pros Fogos (Falta Escolher e Reservar)",
-      "detalhe": "California Grill, Narcoossee's, 'Ohana ou Fireworks Dessert Party: Seats & Sweets.",
+      "titulo": "Jantar em Restaurante Dentro do Parque?",
+      "detalhe": "Pergunta em aberto: jantar em restaurante dentro do parque?",
       "contatos": [
        { "tipo": "tel", "rotulo": "Disney (407) 939-3463", "valor": "+1 407 939-3463" }
       ]
@@ -2911,6 +2911,18 @@
       "contatos": [
        { "tipo": "tel", "rotulo": "(407) 938-7467", "valor": "+1 407 938-7467" }
       ]
+     },
+     {
+      "titulo": "Rainforest Cafe?",
+      "detalhe": "Opção temática no Disney Springs.",
+      "contatos": [
+       { "tipo": "tel", "rotulo": "Disney (407) 939-3463", "valor": "+1 407 939-3463" }
+      ]
+     },
+     {
+      "titulo": "T-Rex?",
+      "detalhe": "Opção temática no Disney Springs.",
+      "contatos": []
      }
     ]
    },
@@ -2927,7 +2939,7 @@
      },
      {
       "titulo": "Almoço Alternativo Democrático (Falta Decidir)",
-      "detalhe": "Garden Grill, Via Napoli, La Crêperie de Paris ou Coral Reef (abre às 16h).",
+      "detalhe": "Garden Grill, Via Napoli, Chefs de France, Le Cellier Steakhouse ou Coral Reef (16h).",
       "contatos": []
      },
      {
@@ -3032,10 +3044,10 @@
    },
    {
     "id": "2027-01-06",
-    "titulo": "06/01 — Minneola + Jantar de Despedida",
+    "titulo": "06/01 — Minneola / Clermont + Jantar de Despedida",
     "itens": [
      {
-      "titulo": "Almoço Perto da Mara (Falta Decidir)",
+      "titulo": "Almoço na Região de Minneola / Clermont (Falta Decidir)",
       "detalhe": "LongHorn Clermont, Olive Garden Clermont, Ford's Garage Hamlin ou Cracker Barrel Clermont.",
       "contatos": [
        { "tipo": "tel", "rotulo": "LongHorn Clermont (352) 432-4902", "valor": "+1 352 432-4902" },
@@ -3046,7 +3058,7 @@
      },
      {
       "titulo": "Jantar de Despedida com Vista pros Fogos (Falta Escolher e Reservar)",
-      "detalhe": "Narcoossee's, Topolino's Terrace ou California Grill.",
+      "detalhe": "Grand Floridian / Narcoossee's ou California Grill (fogos do Magic Kingdom); Topolino's Terrace no Riviera Resort via Skyliner (fogos do EPCOT).",
       "contatos": [
        { "tipo": "tel", "rotulo": "Disney (407) 939-3463", "valor": "+1 407 939-3463" }
       ]
@@ -3070,7 +3082,7 @@
   },
   {
    "data": "quanto antes",
-   "texto": "Jantar de Despedida (06/01): Narcoossee's, Topolino's Terrace ou California Grill",
+   "texto": "Jantar de Despedida (06/01): Grand Floridian / Narcoossee's ou California Grill (fogos do Magic Kingdom) ou Topolino's Terrace no Riviera Resort via Skyliner (fogos do EPCOT)",
    "status": "A RESERVAR",
    "emoji": "🎆"
   },

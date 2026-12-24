@@ -242,6 +242,8 @@ assert.match(indexHtml, /apple-touch-icon-precomposed/)
 assert.match(indexHtml, /icon-192\.png\?v=4/)
 assert.equal(indexHtml.includes('familia.html'), false)
 assert.equal(indexHtml.includes('Looks'), false)
+assert.equal(indexHtml.includes('Wishlist'), false)
+assert.equal(indexHtml.includes('wishlist'), false)
 assert.equal(indexHtml.includes('manifest-familia'), false)
 const familiaHtml = readFileSync('familia.html', 'utf8')
 assert.match(familiaHtml, /noindex, nofollow/)
@@ -288,8 +290,30 @@ assert.equal(looksFamilia.compras.find((grupo) => grupo.grupo === 'Mila').itens.
 assert.equal(looksFamilia.compras.find((grupo) => grupo.grupo === 'Celina').itens.some((item) => /golinha/i.test(item.texto)), true)
 assert.match(readFileSync('vite.config.js', 'utf8'), /familia\.html/)
 assert.equal(readFileSync('src/render.js', 'utf8').includes("['looks'"), false)
+assert.equal(readFileSync('src/render.js', 'utf8').includes('wishlist'), false)
+assert.equal(readFileSync('src/render.js', 'utf8').includes('Wishlist'), false)
 assert.equal(readFileSync('src/main.js', 'utf8').includes('looks'), false)
 assert.equal(readFileSync('src/main.js', 'utf8').includes('familia'), false)
+assert.equal(readFileSync('src/main.js', 'utf8').includes('wishlist'), false)
+assert.equal(readFileSync('src/main.js', 'utf8').includes('Wishlist'), false)
+const wishlistFamilia = JSON.parse(readFileSync('public/wishlist-familia.json', 'utf8'))
+assert.equal(wishlistFamilia.titulo, 'Wishlist de Compras')
+assert.deepEqual(wishlistFamilia.pessoas, ['Marina', 'Gama', 'Malu', 'Mila', 'Celina', 'Geral'])
+assert.deepEqual(
+  wishlistFamilia.itens.map((item) => [item.item, item.pessoa]),
+  [
+    ['Computador', 'Marina'],
+    ['Mochila', 'Gama'],
+    ['Birken?', 'Mila'],
+    ['Mochila', 'Celina'],
+    ['Camisa / Suéter Ralph Lauren', 'Malu'],
+  ],
+)
+assert.match(readFileSync('src/familia.js', 'utf8'), /wishlist-familia\.json/)
+assert.match(readFileSync('src/familia.js', 'utf8'), /data-nav="wishlist"/)
+assert.match(readFileSync('src/familia-wishlist.js', 'utf8'), /Wishlist de Compras/)
+assert.match(readFileSync('src/familia-wishlist.js', 'utf8'), /Adicionar Novo Item/)
+assert.match(readFileSync('src/familia-wishlist.js', 'utf8'), /kombi-familia-wishlist-feitos|wishlistDone/)
 assert.equal(readFileSync('public/kombi-apple-icon-v4.png').equals(readFileSync('public/apple-touch-icon.png')), true)
 for (const manifestPath of ['public/manifest.webmanifest', 'public/manifest.json']) {
   const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'))
@@ -307,10 +331,48 @@ assert.equal(mainSrc.includes('kombi2026'), false)
 assert.match(sw, /index\.html/)
 assert.match(sw, /familia\.html/)
 assert.match(sw, /looks-familia\.json/)
+assert.match(sw, /wishlist-familia\.json/)
 assert.match(sw, /networkFirst/)
 assert.match(sw, /cache: 'no-store'/)
 assert.equal(JSON.stringify(viagem).includes("Topolino"), true)
 assert.match(viagem.dias.find((day) => day.data === '2027-01-06').titulo, /Minneola/)
+const dia28 = viagem.dias.find((day) => day.data === '2026-12-28')
+const jantar28 = dia28.itens.find((item) => /Jantar/.test(item.nome))
+assert.equal(jantar28.nome, 'Jantar em Restaurante Dentro do Parque?')
+assert.match(jantar28.detalhe, /Jantar em restaurante dentro do parque\?/)
+assert.equal(JSON.stringify(dia28).includes('California Grill'), false)
+assert.equal(JSON.stringify(dia28).includes('Narcoossee'), false)
+assert.equal(JSON.stringify(dia28).includes('vista pros fogos'), false)
+assert.equal(viagem.pendencias_reservas.grupos.find((grupo) => grupo.id === '2026-12-28').itens.some((item) => item.titulo === 'Jantar em Restaurante Dentro do Parque?'), true)
+const almoco29 = viagem.dias.find((day) => day.data === '2026-12-29').itens.find((item) => item.nome === 'Almoço no Disney Springs')
+assert.match(almoco29.detalhe, /Rainforest Cafe\?/)
+assert.match(almoco29.detalhe, /T-Rex\?/)
+assert.match(almoco29.detalhe, /Maria & Enzo's/)
+assert.match(almoco29.detalhe, /Homecomin'/)
+assert.match(almoco29.detalhe, /Raglan Road/)
+assert.match(almoco29.detalhe, /Splitsville/)
+const pend29 = viagem.pendencias_reservas.grupos.find((grupo) => grupo.id === '2026-12-29')
+assert.equal(pend29.itens.some((item) => item.titulo === 'Rainforest Cafe?'), true)
+assert.equal(pend29.itens.some((item) => item.titulo === 'T-Rex?'), true)
+const alt30 = viagem.dias.find((day) => day.data === '2026-12-30').itens.find((item) => item.nome === 'Alternativa Democrática pro Almoço')
+assert.equal(alt30.detalhe.includes('La Crêperie'), false)
+assert.match(alt30.detalhe, /Garden Grill/)
+assert.match(alt30.detalhe, /Via Napoli/)
+assert.match(alt30.detalhe, /Chefs de France/)
+assert.match(alt30.detalhe, /Le Cellier Steakhouse/)
+assert.match(alt30.detalhe, /Coral Reef \(16h\)/)
+assert.equal(viagem.pendencias_reservas.grupos.find((grupo) => grupo.id === '2026-12-30').itens.find((item) => item.titulo === 'Almoço Alternativo Democrático (Falta Decidir)').detalhe.includes('La Crêperie'), false)
+const dia06 = viagem.dias.find((day) => day.data === '2027-01-06')
+assert.equal(JSON.stringify(dia06).includes('perto da Mara'), false)
+assert.equal(JSON.stringify(dia06).includes('Perto da Mara'), false)
+assert.equal(JSON.stringify(dia06).includes('Casa da Mara'), false)
+assert.match(JSON.stringify(dia06), /Região de Minneola \/ Clermont/)
+assert.match(dia06.itens.find((item) => item.nome === 'Jantar de Despedida com Vista pros Fogos').detalhe, /Grand Floridian \/ Narcoossee's ou California Grill/)
+assert.match(dia06.itens.find((item) => item.nome === 'Jantar de Despedida com Vista pros Fogos').detalhe, /fogos do Magic Kingdom/)
+assert.match(dia06.itens.find((item) => item.nome === 'Jantar de Despedida com Vista pros Fogos').detalhe, /Topolino's Terrace no Riviera Resort via Skyliner/)
+assert.match(dia06.itens.find((item) => item.nome === 'Jantar de Despedida com Vista pros Fogos').detalhe, /fogos do EPCOT/)
+assert.equal(JSON.stringify(viagem.pendencias_reservas).includes('Perto da Mara'), false)
+assert.equal(JSON.stringify(viagem.pendencias_reservas).includes('La Crêperie'), false)
 assert.match(viagem.dias.find((day) => day.data === '2027-01-05').titulo, /Manhã de Compras/)
 assert.equal(viagem.dias.find((day) => day.data === '2027-01-02').itens.some((item) => /Mythos/.test(item.detalhe || '') && /Confisco/.test(item.detalhe || '')), true)
 assert.equal(viagem.dias.find((day) => day.data === '2027-01-03').itens.some((item) => /Finnegan/.test(item.detalhe || '') && /Lombard/.test(item.detalhe || '')), true)
@@ -340,7 +402,7 @@ assert.deepEqual(
     '02/01 — Islands of Adventure',
     '03/01 — Universal Studios',
     '04/01 — Aniversário da Thaís',
-    '06/01 — Minneola + Jantar de Despedida',
+    '06/01 — Minneola / Clermont + Jantar de Despedida',
   ],
 )
 for (const grupo of viagem.pendencias_reservas.grupos) {
