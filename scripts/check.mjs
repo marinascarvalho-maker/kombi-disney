@@ -344,16 +344,22 @@ assert.equal(JSON.stringify(dia28).includes('California Grill'), false)
 assert.equal(JSON.stringify(dia28).includes('Narcoossee'), false)
 assert.equal(JSON.stringify(dia28).includes('vista pros fogos'), false)
 assert.equal(viagem.pendencias_reservas.grupos.find((grupo) => grupo.id === '2026-12-28').itens.some((item) => item.titulo === 'Jantar em Restaurante Dentro do Parque?'), true)
-const almoco29 = viagem.dias.find((day) => day.data === '2026-12-29').itens.find((item) => item.nome === 'Almoço no Disney Springs')
-assert.match(almoco29.detalhe, /Rainforest Cafe\?/)
-assert.match(almoco29.detalhe, /T-Rex\?/)
-assert.match(almoco29.detalhe, /Maria & Enzo's/)
-assert.match(almoco29.detalhe, /Homecomin'/)
-assert.match(almoco29.detalhe, /Raglan Road/)
-assert.match(almoco29.detalhe, /Splitsville/)
+const dia29 = viagem.dias.find((day) => day.data === '2026-12-29')
+assert.equal(dia29.titulo, 'Florida Mall + Compras e Atrações')
+assert.equal(dia29.itens.some((item) => item.nome === 'The Cheesecake Factory'), true)
+assert.match(dia29.itens.find((item) => item.nome === 'The Cheesecake Factory').detalhe, /Mall at Millenia/)
+assert.match(dia29.itens.find((item) => item.nome === 'The Cheesecake Factory').detalhe, /\(407\) 226-0333/)
+assert.equal(dia29.itens.find((item) => item.nome === 'The Cheesecake Factory').link, 'https://locations.thecheesecakefactory.com/fl/orlando-56.html')
+assert.equal(titleCasePt(dia29.itens.find((item) => item.nome === 'The Cheesecake Factory').nome), 'The Cheesecake Factory')
+assert.equal(dia29.itens.some((item) => item.nome === 'Crayola Experience'), true)
+assert.equal(dia29.itens.some((item) => item.nome === 'Dopamine Land'), true)
+assert.equal(dia29.itens.some((item) => item.nome === 'Apple'), true)
+assert.equal(dia29.itens.some((item) => item.nome === 'Primark'), true)
+assert.equal(JSON.stringify(dia29).includes('Disney Springs'), false)
 const pend29 = viagem.pendencias_reservas.grupos.find((grupo) => grupo.id === '2026-12-29')
-assert.equal(pend29.itens.some((item) => item.titulo === 'Rainforest Cafe?'), true)
-assert.equal(pend29.itens.some((item) => item.titulo === 'T-Rex?'), true)
+assert.equal(pend29.itens.some((item) => item.titulo === 'The Cheesecake Factory (Mall at Millenia)'), true)
+assert.equal(pend29.itens.some((item) => item.titulo === 'Crayola Experience'), true)
+assert.equal(pend29.itens.some((item) => item.titulo === 'Dopamine Land'), true)
 const alt30 = viagem.dias.find((day) => day.data === '2026-12-30').itens.find((item) => item.nome === 'Alternativa Democrática pro Almoço')
 assert.equal(alt30.detalhe.includes('La Crêperie'), false)
 assert.match(alt30.detalhe, /Garden Grill/)
@@ -388,7 +394,7 @@ assert.match(dia26.itens[idxAlerta].detalhe, /praça de alimentação/)
 assert.match(dia26.itens[idxAlerta].detalhe, /embarque internacional/)
 assert.equal(titleCasePt(dia26.itens[idxAlerta].nome), 'Atenção: Conexão Corrida em Recife')
 assert.equal(JSON.stringify(viagem).includes('thecheesecakefactory.com/locations/orlando-mall-at-millenia'), false)
-assert.equal(viagem.dias.find((day) => day.data === '2027-01-04').itens.find((item) => item.nome === 'The Cheesecake Factory').link, 'https://locations.thecheesecakefactory.com/fl/orlando-56.html')
+assert.equal(viagem.dias.find((day) => day.data === '2026-12-29').itens.find((item) => item.nome === 'The Cheesecake Factory').link, 'https://locations.thecheesecakefactory.com/fl/orlando-56.html')
 assert.equal(viagem.pendencias_reservas.titulo, 'Pendências e Reservas')
 assert.deepEqual(
   viagem.pendencias_reservas.grupos.map((grupo) => grupo.titulo),
@@ -396,12 +402,12 @@ assert.deepEqual(
     'Canais Gerais',
     '27/12 — Jantar Depois do ICE! (Falta Decidir)',
     '28/12 — Magic Kingdom',
-    '29/12 — Almoço no Disney Springs (15 Pessoas — Falta Escolher e Reservar)',
+    '29/12 — The Cheesecake Factory + Ingressos Crayola Experience / Dopamine Land',
     '30/12 — EPCOT',
     '01/01 — Celebration (Se Não Forem Dia 27)',
     '02/01 — Islands of Adventure',
     '03/01 — Universal Studios',
-    '04/01 — Aniversário da Thaís',
+    '04/01 — Aniversário da Thaís + Disney Springs (11 Pessoas — Falta Escolher e Reservar)',
     '06/01 — Minneola / Clermont + Jantar de Despedida',
   ],
 )
@@ -443,11 +449,27 @@ assert.match(readFileSync('src/lib/scroll.js', 'utf8'), /window\.scrollTo\(\{ to
 assert.equal(readFileSync('src/main.js', 'utf8').includes('anchorDays: true'), false)
 assert.equal(readFileSync('src/familia.js', 'utf8').includes('anchorDays: true'), false)
 const jan4 = viagem.dias.find((day) => day.data === '2027-01-04')
+assert.equal(jan4.titulo, 'Aniversário da Thaís + Disney Springs à Tarde/Noite 🎂')
 const cafeJan4 = jan4.itens.find((item) => item.periodo === 'manhã' && item.categoria === 'comida')
 assert.equal(cafeJan4.nome, 'Café da Manhã Privado com Mickey e Minnie em Casa')
 assert.equal(cafeJan4.status, 'A RESERVAR')
 assert.match(cafeJan4.detalhe, /ainda falta fechar/)
 assert.equal(cafeJan4.lugar, null)
+const jantarJan4 = jan4.itens.find((item) => item.nome === 'Almoço Tardio ou Jantar no Disney Springs')
+assert.match(jantarJan4.detalhe, /Rainforest Cafe\?/)
+assert.match(jantarJan4.detalhe, /T-Rex\?/)
+assert.match(jantarJan4.detalhe, /Maria & Enzo's/)
+assert.match(jantarJan4.detalhe, /Homecomin'/)
+assert.match(jantarJan4.detalhe, /Raglan Road/)
+assert.match(jantarJan4.detalhe, /Splitsville/)
+assert.match(jantarJan4.quem_texto, /11 pessoas/)
+assert.equal(JSON.stringify(jan4).includes('The Cheesecake Factory'), false)
+assert.equal(JSON.stringify(jan4).includes('Florida Mall'), false)
+const pendJan4 = viagem.pendencias_reservas.grupos.find((grupo) => grupo.id === '2027-01-04')
+assert.equal(pendJan4.itens.some((item) => item.titulo === 'Café da Manhã Privado com Mickey e Minnie em Casa'), true)
+assert.equal(pendJan4.itens.some((item) => item.titulo === 'Rainforest Cafe?'), true)
+assert.equal(pendJan4.itens.some((item) => item.titulo === 'T-Rex?'), true)
+assert.equal(pendJan4.itens.some((item) => item.titulo === 'Maria & Enzo\'s'), true)
 assert.equal(
   viagem.lembretes.some((item) => /Café da Manhã Privado com Mickey e Minnie em Casa \(04\/01\)/.test(item.texto || '')),
   true,

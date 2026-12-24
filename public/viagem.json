@@ -2,7 +2,7 @@
  "app": {
   "nome": "Kombi Disney",
   "versao_dados": "2026-12-24",
-  "atualizado_em": "2026-12-24T01:30:00-03:00",
+  "atualizado_em": "2026-12-24T04:54:00-03:00",
   "fuso_viagem": "America/New_York",
   "fuso_familia": "America/Fortaleza",
   "diferenca_horas": "Orlando = Fortaleza − 2h",
@@ -591,7 +591,7 @@
   {
    "data": "2026-12-29",
    "dia_semana": "ter",
-   "titulo": "Disney Springs",
+   "titulo": "Florida Mall + Compras e Atrações",
    "tipo": "passeio",
    "look_do_dia": {
     "texto": "Livre",
@@ -600,35 +600,93 @@
    "itens": [
     {
      "hora": null,
-     "ingresso": "grátis",
-     "lugar": "disney-springs",
+     "ingresso": null,
+     "lugar": "mall-millenia",
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Sair cedo de casa e ir direto pro Disney Springs. Estacionamento grátis nas garagens Lime e Orange. Dá pra ver o Christmas Tree Stroll (até 03/01).",
-     "link": null,
-     "periodo": "manhã",
-     "nome": "Ir Logo Cedo pro Disney Springs",
-     "emoji": "🛍️",
-     "categoria": "passeio",
+     "detalhe": "Almoço no The Cheesecake Factory, no Mall at Millenia, a ~12 min do Florida Mall. Grupo grande (15 pessoas): chegar cedo ou entrar na fila virtual pelo app. Telefone: (407) 226-0333.",
+     "link": "https://locations.thecheesecakefactory.com/fl/orlando-56.html",
+     "periodo": "almoço",
+     "nome": "The Cheesecake Factory",
+     "emoji": "🍰",
+     "categoria": "comida",
      "status": "SUGESTÃO"
     },
     {
      "hora": null,
      "ingresso": null,
-     "lugar": "disney-springs",
+     "lugar": "florida-mall",
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Grupo grande (15 pessoas): ligar direto pro restaurante.\n1. Maria & Enzo's — italiano amplo estilo estação de trem, mesas redondas grandes, terraço pro lago.\n2. Chef Art Smith's Homecomin' — comida sulista americana, famoso frango frito, ótimo pra grupo grande.\n3. Raglan Road — pub irlandês enorme com música ao vivo e dançarinos, animado pras crianças.\n4. Rainforest Cafe? — temático, floresta tropical.\n5. T-Rex? — temático, dinossauros.\nBônus: Splitsville, com boliche pras crianças.",
+     "detalhe": "Tarde de compras e atrações no Florida Mall: Crayola Experience, Dopamine Land, Apple e Primark. Encerrar o dia por lá.",
      "link": null,
-     "periodo": "almoço",
-     "nome": "Almoço no Disney Springs",
-     "emoji": "🍝",
-     "categoria": "comida",
+     "periodo": "tarde",
+     "nome": "Passeio no Florida Mall",
+     "emoji": "🛍️",
+     "categoria": "compras",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": "falta comprar",
+     "lugar": "florida-mall",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Atração pras crianças no Florida Mall. 25+ atividades, até 2 anos grátis. Grupos pelo e-mail oficial.",
+     "link": null,
+     "periodo": "tarde",
+     "nome": "Crayola Experience",
+     "emoji": "🖍️",
+     "categoria": "atracao",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": "falta comprar",
+     "lugar": "florida-mall",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Experiência imersiva no Florida Mall. Meia obrigatória. Ingressos online pela Fever; grupos de 11+ pessoas.",
+     "link": "https://dopaminelandexperience.com/orlando/large-groups/",
+     "periodo": "tarde",
+     "nome": "Dopamine Land",
+     "emoji": "🌈",
+     "categoria": "atracao",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": "florida-mall",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Loja Apple no Florida Mall. A fila costuma ser grande: peça no apple.com/us com retirada na loja, ou vá só com o aviso de QR code e documento com foto.",
+     "link": null,
+     "periodo": "tarde",
+     "nome": "Apple",
+     "emoji": "📱",
+     "categoria": "compras",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": "florida-mall",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Loja Primark no Florida Mall, no mesmo passeio de compras.",
+     "link": null,
+     "periodo": "tarde",
+     "nome": "Primark",
+     "emoji": "🛒",
+     "categoria": "compras",
      "status": "SUGESTÃO"
     }
    ],
    "lembretes_do_dia": [
-    "Grupo de 15 pessoas: ligar direto pro restaurante pra reservar o almoço"
+    "Almoço no The Cheesecake Factory, no Mall at Millenia (~12 min do Florida Mall): (407) 226-0333",
+    "Florida Mall: Crayola Experience, Dopamine Land, Apple e Primark",
+    "Grupo de 15 pessoas: comprar ingressos da Crayola Experience e da Dopamine Land com antecedência"
    ],
    "clima_normal": {
     "dia": "29/12",
@@ -1145,7 +1203,7 @@
   {
    "data": "2027-01-04",
    "dia_semana": "seg",
-   "titulo": "Aniversário da Thaís 🎂",
+   "titulo": "Aniversário da Thaís + Disney Springs à Tarde/Noite 🎂",
    "tipo": "casa",
    "look_do_dia": {
     "texto": "Livre",
@@ -1187,8 +1245,8 @@
     },
     {
      "hora": null,
-     "ingresso": null,
-     "lugar": "florida-mall",
+     "ingresso": "grátis",
+     "lugar": "disney-springs",
      "quem": [
       "marina",
       "gama",
@@ -1202,19 +1260,19 @@
       "tio-gama",
       "tia-valeria"
      ],
-     "quem_texto": null,
-     "detalhe": "Tarde e noite pro restante da família, na região do Florida Mall / Mall at Millenia. Encerrar o dia por lá.",
+     "quem_texto": "Restante da família (11 pessoas)",
+     "detalhe": "Tarde e noite pro restante da família (11 pessoas), depois da despedida da família da Thaís. Estacionamento grátis nas garagens Lime e Orange.",
      "link": null,
      "periodo": "tarde",
-     "nome": "Passeio no Florida Mall e no Mall at Millenia",
+     "nome": "Passeio no Disney Springs",
      "emoji": "🛍️",
-     "categoria": "compras",
+     "categoria": "passeio",
      "status": "SUGESTÃO"
     },
     {
      "hora": null,
      "ingresso": null,
-     "lugar": "mall-millenia",
+     "lugar": "disney-springs",
      "quem": [
       "marina",
       "gama",
@@ -1228,39 +1286,13 @@
       "tio-gama",
       "tia-valeria"
      ],
-     "quem_texto": null,
-     "detalhe": "Almoço ou jantar no Mall at Millenia, bem perto do Florida Mall. Grupo grande: chegar cedo ou entrar na fila virtual pelo app. Telefone: (407) 226-0333.",
-     "link": "https://locations.thecheesecakefactory.com/fl/orlando-56.html",
-     "periodo": "almoço",
-     "nome": "The Cheesecake Factory",
-     "emoji": "🍰",
-     "categoria": "comida",
-     "status": "SUGESTÃO"
-    },
-    {
-     "hora": null,
-     "ingresso": "falta comprar",
-     "lugar": "florida-mall",
-     "quem": [
-      "marina",
-      "gama",
-      "malu",
-      "mila",
-      "celina",
-      "bia",
-      "jeff",
-      "gustavo",
-      "matheus",
-      "tio-gama",
-      "tia-valeria"
-     ],
-     "quem_texto": null,
-     "detalhe": "Atrações pras crianças no Florida Mall.\n• Crayola Experience — 25+ atividades, até 2 anos grátis.\n• Dopamine Land — experiência imersiva, meia obrigatória.",
+     "quem_texto": "Restante da família (11 pessoas)",
+     "detalhe": "Almoço tardio ou jantar no Disney Springs, pro restante da família (11 pessoas). Ligar direto pro restaurante.\n1. Maria & Enzo's — italiano amplo estilo estação de trem, mesas redondas grandes, terraço pro lago.\n2. Chef Art Smith's Homecomin' — comida sulista americana, famoso frango frito, ótimo pra grupo grande.\n3. Raglan Road — pub irlandês enorme com música ao vivo e dançarinos, animado pras crianças.\n4. Rainforest Cafe? — temático, floresta tropical.\n5. T-Rex? — temático, dinossauros.\nBônus: Splitsville, com boliche pras crianças.",
      "link": null,
-     "periodo": "tarde",
-     "nome": "Crayola Experience ou Dopamine Land",
-     "emoji": "🖍️",
-     "categoria": "atracao",
+     "periodo": "noite",
+     "nome": "Almoço Tardio ou Jantar no Disney Springs",
+     "emoji": "🍝",
+     "categoria": "comida",
      "status": "SUGESTÃO"
     }
    ],
@@ -1268,6 +1300,7 @@
     "Parabéns, Thaís! 🎂",
     "Café da Manhã Privado com Mickey e Minnie: Em Aberto / A Confirmar",
     "A partir das 14h: família da Thaís se despede",
+    "Tarde/noite: Disney Springs pro restante da família (11 pessoas) — falta escolher e reservar o restaurante",
     "Mínima média de 11 °C: casaco de manhã"
    ],
    "clima_normal": {
@@ -1969,7 +2002,7 @@
   },
   {
    "id": "florida-mall",
-   "nome": "The Florida Mall (Crayola, Dopamine Land, Kipling, Apple)",
+   "nome": "The Florida Mall (Crayola, Dopamine Land, Kipling, Apple, Primark)",
    "emoji": "🛍️",
    "categoria": "compras",
    "endereco": "8001 S Orange Blossom Trl, Orlando, FL 32809",
@@ -2400,10 +2433,10 @@
      "obs": "Maria & Enzo's: almoço 11h30–15h30, (407) 560-8466 · Rainforest Cafe abre 11h, (407) 939-3463",
      "status": "confirmado"
     },
-    "2026-12-29": {
+    "2027-01-04": {
      "abre": null,
      "fecha": null,
-     "obs": "Dia de Disney Springs: ir cedo e almoçar por lá. Grupo de 15: ligar direto pro restaurante.",
+     "obs": "Tarde/noite de Disney Springs pro restante da família (11 pessoas): almoço tardio ou jantar. Ligar direto pro restaurante.",
      "status": "a confirmar"
     }
    },
@@ -2880,49 +2913,30 @@
    },
    {
     "id": "2026-12-29",
-    "titulo": "29/12 — Almoço no Disney Springs (15 Pessoas — Falta Escolher e Reservar)",
+    "titulo": "29/12 — The Cheesecake Factory + Ingressos Crayola Experience / Dopamine Land",
     "itens": [
      {
-      "titulo": "Maria & Enzo's",
-      "detalhe": "Grupos pelo site oficial.",
+      "titulo": "The Cheesecake Factory (Mall at Millenia)",
+      "detalhe": "Almoço no Mall at Millenia, a ~12 min do Florida Mall. Página oficial da unidade.",
       "contatos": [
-       { "tipo": "tel", "rotulo": "(407) 560-8466", "valor": "+1 407 560-8466" },
-       { "tipo": "url", "rotulo": "Reservas para Grupos", "valor": "https://www.mariaandenzos.com/group-dining" }
+       { "tipo": "tel", "rotulo": "(407) 226-0333", "valor": "+1 407 226-0333" },
+       { "tipo": "url", "rotulo": "Site Oficial", "valor": "https://locations.thecheesecakefactory.com/fl/orlando-56.html" }
       ]
      },
      {
-      "titulo": "Chef Art Smith's Homecomin'",
-      "detalhe": "",
+      "titulo": "Crayola Experience",
+      "detalhe": "Ingressos. Grupos pelo e-mail oficial.",
       "contatos": [
-       { "tipo": "tel", "rotulo": "(407) 560-0100", "valor": "+1 407 560-0100" }
+       { "tipo": "tel", "rotulo": "(407) 757-1700", "valor": "+1 407 757-1700" },
+       { "tipo": "mailto", "rotulo": "groupsorl@crayolaexperience.com", "valor": "groupsorl@crayolaexperience.com" }
       ]
      },
      {
-      "titulo": "Raglan Road",
-      "detalhe": "",
+      "titulo": "Dopamine Land",
+      "detalhe": "Ingressos online pela Fever. Grupos de 11+ pessoas.",
       "contatos": [
-       { "tipo": "tel", "rotulo": "(407) 938-0300", "valor": "+1 407 938-0300" },
-       { "tipo": "mailto", "rotulo": "hello@raglanroad.com", "valor": "hello@raglanroad.com" }
+       { "tipo": "url", "rotulo": "Grupos no Dopamine Land", "valor": "https://dopaminelandexperience.com/orlando/large-groups/" }
       ]
-     },
-     {
-      "titulo": "Splitsville (Bônus com Boliche)",
-      "detalhe": "",
-      "contatos": [
-       { "tipo": "tel", "rotulo": "(407) 938-7467", "valor": "+1 407 938-7467" }
-      ]
-     },
-     {
-      "titulo": "Rainforest Cafe?",
-      "detalhe": "Opção temática no Disney Springs.",
-      "contatos": [
-       { "tipo": "tel", "rotulo": "Disney (407) 939-3463", "valor": "+1 407 939-3463" }
-      ]
-     },
-     {
-      "titulo": "T-Rex?",
-      "detalhe": "Opção temática no Disney Springs.",
-      "contatos": []
      }
     ]
    },
@@ -3008,7 +3022,7 @@
    },
    {
     "id": "2027-01-04",
-    "titulo": "04/01 — Aniversário da Thaís",
+    "titulo": "04/01 — Aniversário da Thaís + Disney Springs (11 Pessoas — Falta Escolher e Reservar)",
     "itens": [
      {
       "titulo": "Café da Manhã Privado com Mickey e Minnie em Casa",
@@ -3018,27 +3032,46 @@
       ]
      },
      {
-      "titulo": "The Cheesecake Factory (Mall at Millenia)",
-      "detalhe": "Página oficial da unidade no Mall at Millenia.",
+      "titulo": "Maria & Enzo's",
+      "detalhe": "Almoço tardio ou jantar no Disney Springs, pro restante da família (11 pessoas). Grupos pelo site oficial.",
       "contatos": [
-       { "tipo": "tel", "rotulo": "(407) 226-0333", "valor": "+1 407 226-0333" },
-       { "tipo": "url", "rotulo": "Site Oficial", "valor": "https://locations.thecheesecakefactory.com/fl/orlando-56.html" }
+       { "tipo": "tel", "rotulo": "(407) 560-8466", "valor": "+1 407 560-8466" },
+       { "tipo": "url", "rotulo": "Reservas para Grupos", "valor": "https://www.mariaandenzos.com/group-dining" }
       ]
      },
      {
-      "titulo": "Crayola Experience",
-      "detalhe": "Grupos pelo e-mail oficial.",
+      "titulo": "Chef Art Smith's Homecomin'",
+      "detalhe": "Almoço tardio ou jantar no Disney Springs, pro restante da família (11 pessoas).",
       "contatos": [
-       { "tipo": "tel", "rotulo": "(407) 757-1700", "valor": "+1 407 757-1700" },
-       { "tipo": "mailto", "rotulo": "groupsorl@crayolaexperience.com", "valor": "groupsorl@crayolaexperience.com" }
+       { "tipo": "tel", "rotulo": "(407) 560-0100", "valor": "+1 407 560-0100" }
       ]
      },
      {
-      "titulo": "Dopamine Land",
-      "detalhe": "Ingressos online pela Fever. Grupos de 11+ pessoas.",
+      "titulo": "Raglan Road",
+      "detalhe": "Almoço tardio ou jantar no Disney Springs, pro restante da família (11 pessoas).",
       "contatos": [
-       { "tipo": "url", "rotulo": "Grupos no Dopamine Land", "valor": "https://dopaminelandexperience.com/orlando/large-groups/" }
+       { "tipo": "tel", "rotulo": "(407) 938-0300", "valor": "+1 407 938-0300" },
+       { "tipo": "mailto", "rotulo": "hello@raglanroad.com", "valor": "hello@raglanroad.com" }
       ]
+     },
+     {
+      "titulo": "Splitsville (Bônus com Boliche)",
+      "detalhe": "Almoço tardio ou jantar no Disney Springs, pro restante da família (11 pessoas).",
+      "contatos": [
+       { "tipo": "tel", "rotulo": "(407) 938-7467", "valor": "+1 407 938-7467" }
+      ]
+     },
+     {
+      "titulo": "Rainforest Cafe?",
+      "detalhe": "Opção temática no Disney Springs.",
+      "contatos": [
+       { "tipo": "tel", "rotulo": "Disney (407) 939-3463", "valor": "+1 407 939-3463" }
+      ]
+     },
+     {
+      "titulo": "T-Rex?",
+      "detalhe": "Opção temática no Disney Springs.",
+      "contatos": []
      }
     ]
    },
@@ -3395,7 +3428,7 @@
     "lugar": "florida-mall",
     "emoji": "🛍️",
     "dicas": [
-     "Kipling (suíte 216), Apple, Crayola Experience e Dopamine Land no mesmo lugar"
+     "Kipling (suíte 216), Apple, Primark, Crayola Experience e Dopamine Land no mesmo lugar"
     ]
    },
    {
