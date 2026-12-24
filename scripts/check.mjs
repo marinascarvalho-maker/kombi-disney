@@ -139,6 +139,8 @@ const lookByDate = Object.fromEntries(viagem.dias.map((day) => [day.data, day.lo
 assert.equal(lookByDate['2026-12-26'], 'Todo Mundo de Preto: Camisa ou Moletom Preto, Fardinha da Viagem')
 assert.equal(lookByDate['2026-12-28'], 'Todo Mundo de Off-White (ou Off-White com Vermelho)')
 assert.equal(lookByDate['2026-12-30'], 'Todos de Preto (Look da Viagem)')
+assert.equal(viagem.dias.find((day) => day.data === '2026-12-30').itens.find((item) => item.nome === 'Fotos em Família com Fotógrafo').hora, '13:00')
+assert.match(viagem.dias.find((day) => day.data === '2026-12-30').itens.find((item) => item.nome === 'Fotos em Família com Fotógrafo').detalhe, /13h00 às 14h00/)
 for (const day of viagem.dias) {
   if (day.data === '2026-12-26' || day.data === '2026-12-28' || day.data === '2026-12-30') continue
   assert.equal(day.look_do_dia?.texto, 'Livre', day.data)
@@ -207,7 +209,7 @@ assert.equal(looksNote30(), true)
 function looksNote30() {
   const looks = JSON.parse(readFileSync('public/looks-familia.json', 'utf8'))
   const dia = looks.dias.find((item) => item.data === '2026-12-30')
-  return ['marina', 'gama', 'malu', 'mila', 'celina'].every((id) => /Todos de Preto \(Look da Viagem\)/.test(dia.looks[id].notas || ''))
+  return ['marina', 'gama', 'malu', 'mila', 'celina'].every((id) => /Todos de Preto — Look da Viagem/.test(dia.looks[id].notas || '') && /13h00 às 14h00/.test(dia.looks[id].notas || ''))
 }
 const sw = readFileSync('scripts/build-sw.mjs', 'utf8')
 assert.match(sw, /kombi-v7-/)

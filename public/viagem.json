@@ -693,12 +693,12 @@
      "status": "SUGESTÃO"
     },
     {
-     "hora": "15:00",
+     "hora": "13:00",
      "ingresso": null,
      "lugar": "epcot",
      "quem": null,
      "quem_texto": null,
-     "detalhe": "Sugestão de look: Todos de Preto (Look da Viagem).",
+     "detalhe": "Horário: 13h00 às 14h00. Sugestão de look: Todos de Preto — Look da Viagem.",
      "link": null,
      "periodo": "tarde",
      "nome": "Fotos em Família com Fotógrafo",
@@ -750,7 +750,7 @@
     }
    ],
    "lembretes_do_dia": [
-    "Look do dia: Todos de Preto (Look da Viagem), pras fotos em família às 15h",
+    "Look do dia: Todos de Preto — Look da Viagem, pras fotos em família das 13h00 às 14h00",
     "Ano passado, neste dia, a mínima foi 6 °C: casaco pra noite do Luminous"
    ],
    "clima_normal": {
@@ -1876,7 +1876,7 @@
     "2026-12-30": {
      "abre": "09:00",
      "fecha": "21:00",
-     "obs": "Early Entry 8h30 só pra hóspedes Disney · fotos em família às 15h · Luminous às 21h15 · último dia do Festival of the Holidays",
+     "obs": "Early Entry 8h30 só pra hóspedes Disney · fotos em família das 13h00 às 14h00 · Luminous às 21h15 · último dia do Festival of the Holidays",
      "fonte": "ropedropnews.com (calendário de horários oficiais da Disney), lido em 13/12/2026",
      "status": "confirmado"
     }
