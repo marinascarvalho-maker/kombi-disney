@@ -5,6 +5,7 @@ import '@fontsource/fredoka/latin-600.css'
 import '@fontsource/fredoka/latin-700.css'
 import './styles.css'
 import { buildIcs, downloadText, eventsFromDay, eventsFromReminders } from './lib/ics.js'
+import { scrollPageToTop } from './lib/scroll.js'
 import { asset } from './lib/text.js'
 import { orlandoNow, orlandoWallToDate, tripPhase } from './lib/time.js'
 import { METEO_TTL, parseForecast, readMeteoCache, writeMeteoCache } from './lib/weather.js'
@@ -183,7 +184,8 @@ function shiftDay(delta) {
   if (next < 0 || next >= state.data.dias.length) return
   state.dayIndex = next
   state.view = 'hoje'
-  render({ force: true, anchorDays: true })
+  render({ force: true })
+  scrollPageToTop()
 }
 
 async function copyText(text, onDone) {
@@ -257,7 +259,8 @@ function onClick(event) {
     clampDay()
     state.view = 'hoje'
     state.progGeral = false
-    render({ force: true, anchorDays: true })
+    render({ force: true })
+    scrollPageToTop()
     return
   }
   if (target.dataset.delta) {

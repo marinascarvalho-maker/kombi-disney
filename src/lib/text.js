@@ -81,6 +81,12 @@ export function safeTel(value) {
   return `tel:${n}`
 }
 
+export function safeMailto(value) {
+  const raw = String(value ?? '').trim()
+  if (!/^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i.test(raw)) return ''
+  return `mailto:${raw}`
+}
+
 export function safeIcon(path) {
   if (typeof path !== 'string') return ''
   return /^icons\/[a-z0-9/-]+\.png$/.test(path) ? path : ''
