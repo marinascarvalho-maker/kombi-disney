@@ -134,7 +134,7 @@ export function pageTitle(state) {
   if (state.view === 'lembretes') return 'Lembretes · Kombi Disney'
   if (state.view === 'pessoas') return 'A Turma · Kombi Disney'
   if (state.view === 'casa') return 'Casa · Kombi Disney'
-  if (state.view === 'dicas') return 'Dicas de Compras · Kombi Disney'
+  if (state.view === 'dicas') return 'Dicas da Viagem · Kombi Disney'
   if (state.view === 'hoje' && state.progGeral) return 'Programação Geral · Kombi Disney'
   if (c.phase.phase === 'antes') return `${titleCasePt(countdownLabel(c.phase.faltam))} · Kombi Disney`
   if (c.phase.phase === 'depois') return 'Viagem Concluída · Kombi Disney'
@@ -466,6 +466,7 @@ function renderSchedule(day, state, c) {
     ${renderWeather(day, state)}
     ${you}
     ${notes ? `<ul class="notes">${notes}</ul>` : ''}
+    ${day.data === '2026-12-28' ? renderSnackMagic(state) : ''}
     ${items}
     <p class="fine peak">${esc(PEAK)}</p>
     <div class="day-nav">
@@ -826,11 +827,99 @@ function renderMala(state) {
 
 function dicaImagem(path) {
   const clean = String(path || '').replace(/^\.\//, '')
-  return /^dicas\/[a-z0-9-]+\.jpg$/.test(clean) ? clean : ''
+  return /^dicas\/[a-z0-9-]+\.(jpg|png)$/.test(clean) ? clean : ''
 }
 
 function dicasLista(state) {
   return Array.isArray(state.data?.dicasCompras) ? state.data.dicasCompras : []
+}
+
+function dicaFotos(dica) {
+  const extras = Array.isArray(dica.imagens) ? dica.imagens : []
+  const paths = extras.length ? extras : [dica.imagem]
+  return paths.map(dicaImagem).filter(Boolean)
+}
+
+function jaComemosId(dica) {
+  return stableId('dica-comi-', [dica.id, dica.ja_comemos || 'ja-comemos'])
+}
+
+function renderDicaFotos(dica) {
+  const fotos = dicaFotos(dica)
+  if (!fotos.length) return ''
+  const alt = titleCasePt(dica.titulo || 'Dica da Viagem')
+  if (fotos.length === 1) {
+    return `<img src="${esc(asset(fotos[0]))}" alt="${esc(alt)}" />`
+  }
+  return `<div class="dica-fotos-dupla">${fotos
+    .map((foto, index) => `<img src="${esc(asset(foto))}" alt="${esc(alt)} · Foto ${index + 1}" />`)
+    .join('')}</div>`
+}
+
+function renderDicaSabores(dica, state) {
+  const sabores = Array.isArray(dica.sabores) ? dica.sabores : []
+  if (!sabores.length) return ''
+  const escolhido = state?.dicaSabor?.[dica.id] || ''
+  const chips = sabores
+    .map((sabor) => {
+      const on = escolhido === sabor.id
+      return `<button type="button" class="dica-sabor${on ? ' is-on' : ''}" data-dica-sabor="${esc(dica.id)}" data-sabor-id="${esc(sabor.id)}" aria-pressed="${on ? 'true' : 'false'}">
+        <strong>${esc(titleCasePt(sabor.nome || ''))}</strong>
+        ${sabor.preco ? `<span>${esc(sabor.preco)}</span>` : ''}
+        ${sabor.detalhe ? `<span class="fine">${esc(sabor.detalhe)}</span>` : ''}
+      </button>`
+    })
+    .join('')
+  const atual = sabores.find((sabor) => sabor.id === escolhido)
+  return `<div class="dica-sabores">
+    <h3>Escolher o Sabor</h3>
+    <p class="fine">Toque no sabor que a Marina quer. A escolha fica só neste celular.</p>
+    <div class="dica-sabor-lista">${chips}</div>
+    ${atual ? `<p class="dica-sabor-escolhido">Sabor Escolhido: <strong>${esc(titleCasePt(atual.nome))}</strong> · ${esc(atual.preco || '')}</p>` : ''}
+  </div>`
+}
+
+function renderDicaPratica(dica) {
+  const dicas = Array.isArray(dica.dicas_praticas) ? dica.dicas_praticas : []
+  if (!dicas.length && !dica.mobile_order) return ''
+  const items = dicas.map((tip) => `<li>${esc(tip)}</li>`).join('')
+  return `<div class="dica-pratica">
+    ${dica.mobile_order ? '<p class="dica-mobile">Aceita Mobile Order no My Disney Experience</p>' : ''}
+    ${items ? `<ul>${items}</ul>` : ''}
+  </div>`
+}
+
+function renderJaComemos(dica, state) {
+  if (!dica.ja_comemos) return ''
+  const id = jaComemosId(dica)
+  const on = Boolean(state?.dicaDone?.has(id))
+  return `<button type="button" class="dica-comi${on ? ' is-on' : ''}" data-dica-item="${esc(id)}" aria-pressed="${on ? 'true' : 'false'}">${on ? 'Já Comemos! ✓' : esc(dica.ja_comemos)}</button>`
+}
+
+function renderSnackMagic(state) {
+  const turkey = dicasLista(state).find((dica) => dica.id === 'turkey-leg-magic-kingdom')
+  const funnel = dicasLista(state).find((dica) => dica.id === 'funnel-cake-sleepy-hollow')
+  if (!turkey || !funnel) return ''
+  const turkeyFoto = dicaImagem(turkey.imagem)
+  const funnelFoto = dicaImagem(funnel.imagem)
+  const turkeyOn = Boolean(state?.dicaDone?.has(jaComemosId(turkey)))
+  const funnelOn = Boolean(state?.dicaDone?.has(jaComemosId(funnel)))
+  return `<section class="card snack-destaque">
+    <p class="kicker">Comidinhas no Magic Kingdom</p>
+    <h2>Parada Dupla em Liberty Square</h2>
+    <p>O Turkey Leg do Tio Jeff e o Funnel Cake da Marina ficam coladinhos, a 1 minutinho a pé. Dá pra pegar os dois e sentar com vista pro Castelo!</p>
+    <div class="snack-dupla">
+      <figure>
+        ${turkeyFoto ? `<img src="${esc(asset(turkeyFoto))}" alt="Turkey Leg no Liberty Square Market" />` : ''}
+        <figcaption><span class="dica-badge">Pedido do Tio Jeff</span><strong>Turkey Leg</strong><span>${esc(turkey.preco || '')}</span>${turkeyOn ? '<span class="chip chip-ok">Já Comemos!</span>' : ''}</figcaption>
+      </figure>
+      <figure>
+        ${funnelFoto ? `<img src="${esc(asset(funnelFoto))}" alt="Funnel Cake no Sleepy Hollow" />` : ''}
+        <figcaption><span class="dica-badge">Pedido da Marina</span><strong>Funnel Cake</strong><span>${esc(funnel.preco || '')}</span>${funnelOn ? '<span class="chip chip-ok">Já Comemos!</span>' : ''}</figcaption>
+      </figure>
+    </div>
+    <p><button type="button" class="btn-red" data-nav="dicas" data-dicas-filter="Comidinhas no Magic Kingdom">Ver as Comidinhas nas Dicas</button></p>
+  </section>`
 }
 
 function renderDicaItens(dica, state) {
@@ -863,28 +952,35 @@ function renderDicaItens(dica, state) {
 }
 
 function renderDicaCard(dica, state) {
-  const imgPath = dicaImagem(dica.imagem)
   const instagram = safeUrl(dica.instagram)
   const maps = safeUrl(dica.google_maps_url)
+  const maps2 = safeUrl(dica.google_maps_url_2)
   const tel = safeTel(dica.telefone)
   const mapsLabel = dica.maps_rotulo || 'Abrir no Google Maps'
+  const mapsLabel2 = dica.maps_rotulo_2 || 'Abrir no Google Maps'
+  const fotos = renderDicaFotos(dica)
   return `<article class="card dica-card">
     <div class="dica-foto">
-      ${imgPath ? `<img src="${esc(asset(imgPath))}" alt="${esc(titleCasePt(dica.titulo || 'Dica de Compra'))}" />` : ''}
+      ${fotos}
       ${dica.badge ? `<span class="dica-badge">${esc(dica.badge)}</span>` : ''}
     </div>
     <p class="kicker">${esc(dica.categoria || '')}</p>
     <h2>${esc(titleCasePt(dica.titulo || ''))}</h2>
     <p class="dica-loja">${esc(dica.loja || '')}</p>
+    ${dica.horario || dica.preco ? `<p class="dica-meta">${dica.horario ? `<span class="chip chip-soft">${esc(dica.horario)}</span>` : ''}${dica.preco ? `<span class="chip chip-soft">${esc(dica.preco)}</span>` : ''}</p>` : ''}
     ${dica.resumo ? `<p>${esc(dica.resumo)}</p>` : ''}
     ${dica.endereco ? `<p class="addr">${esc(dica.endereco)}</p>` : ''}
     ${dica.distancia ? `<p class="fine">${esc(dica.distancia)} saindo da casa em Clermont</p>` : ''}
     ${dica.nota_endereco ? `<p class="fine">${esc(dica.nota_endereco)}</p>` : ''}
     ${tel ? `<p><a href="${esc(tel)}">${esc(dica.telefone)}</a></p>` : ''}
+    ${renderDicaPratica(dica)}
+    ${renderDicaSabores(dica, state)}
     ${renderDicaItens(dica, state)}
+    ${renderJaComemos(dica, state)}
     <div class="dica-actions">
       ${instagram ? `<a class="dica-btn instagram" href="${esc(instagram)}" target="_blank" rel="noopener noreferrer">Ver Reels no Instagram</a>` : ''}
       ${maps ? `<a class="dica-btn maps" href="${esc(maps)}" target="_blank" rel="noopener noreferrer">${esc(mapsLabel)}</a>` : ''}
+      ${maps2 ? `<a class="dica-btn maps" href="${esc(maps2)}" target="_blank" rel="noopener noreferrer">${esc(mapsLabel2)}</a>` : ''}
     </div>
     ${dica.credito ? `<p class="fine">Vídeo: ${esc(dica.credito)}</p>` : ''}
   </article>`
@@ -904,8 +1000,8 @@ function renderDicasCompras(state) {
   ].join('')
   const visiveis = dicas.filter((dica) => filter === 'todas' || dica.categoria === filter)
   const cards = visiveis.map((dica) => renderDicaCard(dica, state)).join('')
-  return `<div class="title-row">${img(STICK.estrela)}<h1>Dicas de Compras</h1></div>
-    <p>Achados de loja para a viagem, com o vídeo e a rota saindo da casa.</p>
+  return `<div class="title-row">${img(STICK.estrela)}<h1>Dicas da Viagem</h1></div>
+    <p>Comidinhas no parque, achados de loja e passeios, com foto, preço e o mapa.</p>
     <div class="filters" aria-label="Filtros de Dicas">${chips}</div>
     ${cards || '<p class="card">Nenhuma dica nesse filtro.</p>'}`
 }

@@ -35,6 +35,7 @@ const state = {
   malaDone: new Set(),
   privDone: new Set(),
   dicaDone: new Set(),
+  dicaSabor: {},
   xl: false,
   unlockError: '',
   unlocking: false,
@@ -228,7 +229,7 @@ function onClick(event) {
     event.preventDefault()
     return
   }
-  const target = event.target.closest('[data-nav], [data-day], [data-delta], [data-filter], [data-chegar-filter], [data-dicas-filter], [data-prog], [data-person], [data-done], [data-mala], [data-pdone], [data-dica-item], [data-lem], [data-ics], [data-install], [data-dismiss-install], [data-reload], [data-xl], [data-copy], [data-copy-endereco], [data-focus-place], [data-menu-open], [data-menu-close]')
+  const target = event.target.closest('[data-nav], [data-day], [data-delta], [data-filter], [data-chegar-filter], [data-dicas-filter], [data-prog], [data-person], [data-done], [data-mala], [data-pdone], [data-dica-item], [data-dica-sabor], [data-lem], [data-ics], [data-install], [data-dismiss-install], [data-reload], [data-xl], [data-copy], [data-copy-endereco], [data-focus-place], [data-menu-open], [data-menu-close]')
   if (!target || !state.data) {
     if (target?.hasAttribute('data-reload')) location.reload()
     return
@@ -250,6 +251,7 @@ function onClick(event) {
     if (VIEWS.includes(target.dataset.nav)) state.view = target.dataset.nav
     if (target.dataset.lem) state.lemTab = target.dataset.lem
     if (target.dataset.nav === 'hoje') state.progGeral = false
+    if (target.dataset.nav === 'dicas' && target.dataset.dicasFilter) state.dicasFilter = target.dataset.dicasFilter
     state.menuOpen = false
     render({ force: true })
     if (fromMenu) scrollPageToTop()
@@ -319,6 +321,14 @@ function onClick(event) {
   }
   if (target.dataset.dicaItem) {
     toggleSet(state.dicaDone, target.dataset.dicaItem, 'kombi-dica-itens')
+    return
+  }
+  if (target.dataset.dicaSabor) {
+    const dicaId = target.dataset.dicaSabor
+    const saborId = target.dataset.saborId || ''
+    state.dicaSabor = { ...state.dicaSabor, [dicaId]: state.dicaSabor[dicaId] === saborId ? '' : saborId }
+    lsSet('kombi-dica-sabor', JSON.stringify(state.dicaSabor))
+    render({ force: true })
     return
   }
   if (target.dataset.ics === 'lembretes') {
@@ -532,6 +542,12 @@ async function boot() {
   state.malaDone = loadSet('kombi-mala')
   state.privDone = loadSet('kombi-priv-feitos')
   state.dicaDone = loadSet('kombi-dica-itens')
+  try {
+    const sabor = JSON.parse(lsGet('kombi-dica-sabor') || '{}')
+    state.dicaSabor = sabor && typeof sabor === 'object' && !Array.isArray(sabor) ? sabor : {}
+  } catch {
+    state.dicaSabor = {}
+  }
   state.xl = lsGet('kombi-xl') === '1'
   state.installHidden = lsGet('kombi-install-off') === '1'
   state.personId = lsGet('kombi-pessoa') || ''
