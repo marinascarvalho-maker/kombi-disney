@@ -459,10 +459,10 @@ function renderApresentacao() {
   const href = esc(asset(APRESENTACAO))
   return `<section class="card apresentacao-card">
     <h2>Apresentação Interativa da Viagem</h2>
-    <p>16 slides da viagem, no visual Sorvete Tropical. Dá para abrir no celular ou baixar o arquivo e ver offline.</p>
+    <p>Dá para abrir no celular ou baixar o arquivo e ver offline.</p>
     <div class="apresentacao-actions">
-      <a class="btn-red" href="${href}" target="_blank" rel="noopener">Abrir Apresentação</a>
-      <a class="btn-ghost" href="${href}" download="${APRESENTACAO_ARQUIVO}">Baixar Arquivo</a>
+      <a class="btn-red" href="${href}" target="_blank" rel="noopener" aria-label="Abrir Apresentação">Abrir</a>
+      <a class="btn-ghost" href="${href}" download="${APRESENTACAO_ARQUIVO}" aria-label="Baixar Arquivo">Baixar</a>
     </div>
   </section>`
 }

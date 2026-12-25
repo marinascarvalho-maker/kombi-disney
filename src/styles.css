@@ -502,9 +502,10 @@ a { color: var(--link); font-weight: 800; }
   text-decoration: underline;
 }
 .apresentacao-card { background: var(--tint-amarelo); }
+.apresentacao-card p { margin: 0; }
 .apresentacao-actions {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: 1fr 1fr;
   gap: 8px;
   margin-top: 10px;
 }
@@ -517,9 +518,8 @@ a { color: var(--link); font-weight: 800; }
   text-align: center;
   margin-top: 0;
   width: 100%;
-}
-@media (min-width: 420px) {
-  .apresentacao-actions { grid-template-columns: 1fr 1fr; }
+  padding: 8px 8px;
+  font-size: 0.92rem;
 }
 .text-link { font-weight: 800; }
 details.fonte { margin-top: 6px; }
