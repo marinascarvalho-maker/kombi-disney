@@ -87,7 +87,7 @@ As figurinhas em `public/icons/` são para o uso privado da família.
 
 ## O que o app mostra
 
-- **Hoje:** contagem até 26/12, “Dia X de 13” com o próximo horário em destaque, ou “Viagem concluída”. Dá para deslizar ou tocar nos dias. No fim da página, e também em Lembretes → Úteis, fica a **Apresentação Interativa da Viagem**, para abrir no navegador ou baixar o arquivo offline.
+- **Hoje:** contagem até 26/12, “Dia X de 13” com o próximo horário em destaque, ou “Viagem concluída”. Dá para deslizar ou tocar nos dias. No fim da página, em Programação Geral e em Lembretes → Úteis, ficam os links **Abrir Apresentação Interativa da Viagem** e **Baixar Apresentação (Arquivo Offline)**.
 - **Dia:** look do dia, clima, sugestão de roupa, status do ingresso, horário (ou “a confirmar”, sem inventar), tempo e km da casa, botões do Google Maps, Waze e Apple Maps.
 - **Lugares:** parques, compras, restaurantes e passeios.
 - **Como Chegar:** endereços, distância e tempo de carro a partir da casa, com busca, filtro por categoria e botões para copiar o endereço ou abrir o Google Maps e o Waze.
