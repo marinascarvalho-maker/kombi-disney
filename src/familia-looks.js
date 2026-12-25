@@ -36,20 +36,37 @@ function diaViagem(state, data) {
   return (state.data?.dias || []).find((day) => day.data === data) || null
 }
 
-function diaLabel(data) {
+function dataLooks(data) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(data || '')) return data || ''
-  const day = Number(data.slice(8))
-  return `Dia ${String(day).padStart(2, '0')}`
+  return titleCasePt(formatLong(data, { year: false }))
 }
 
-function weatherLine(day, state) {
-  if (!day) return ''
+function weatherTemps(day, state) {
+  if (!day) return { max: null, min: null }
   const normal = day.clima_normal || {}
   const live = state.weather?.daily?.[day.data] || null
   const max = live && typeof live.max === 'number' ? live.max : normal.max_media
   const min = live && typeof live.min === 'number' ? live.min : normal.min_media
-  if (typeof max !== 'number' && typeof min !== 'number') return ''
-  return `Clima: máx ${formatTemp(max)} · mín ${formatTemp(min)}`
+  return {
+    max: typeof max === 'number' ? max : null,
+    min: typeof min === 'number' ? min : null,
+  }
+}
+
+function weatherBadge(day, state) {
+  const { max, min } = weatherTemps(day, state)
+  if (max == null && min == null) return ''
+  const parts = []
+  if (max != null) parts.push(`Máx ${formatTemp(max)}`)
+  if (min != null) parts.push(`Mín ${formatTemp(min)}`)
+  return `<p class="look-day-clima">${esc(parts.join(' · '))}</p>`
+}
+
+function renderDayMeta(data, climaHtml) {
+  return `<div class="look-day-meta">
+    <p class="kicker">${esc(dataLooks(data))}</p>
+    ${climaHtml}
+  </div>`
 }
 
 function scheduleLine(day) {
@@ -95,7 +112,7 @@ function renderLookCard(state, data, membro) {
       ${statusBadge(look.status)}
     </div>
     ${pendenciaSelos(look.pendencias)}
-    ${renderFotos(fotosDe(look), `Look de ${membro.nome} em ${diaLabel(data)}`)}
+    ${renderFotos(fotosDe(look), `Look de ${membro.nome} em ${dataLooks(data)}`)}
     ${pecas}
     ${notas}
     ${extra}
@@ -106,19 +123,16 @@ function renderDayContext(state, data) {
   const day = diaViagem(state, data)
   if (!day) {
     return `<header class="look-day-head">
-      <p class="kicker">${esc(diaLabel(data))}</p>
-      <h2>${esc(formatLong(data, { year: false }))}</h2>
+      ${renderDayMeta(data, '')}
     </header>`
   }
   const lookGrupo = day.look_do_dia?.texto ? titleCasePt(day.look_do_dia.texto) : ''
-  const clima = weatherLine(day, state)
   const agenda = scheduleLine(day)
   return `<header class="look-day-head">
-    <p class="kicker">${esc(diaLabel(day.data))} · ${esc(formatLong(day.data, { year: false, weekday: false }))}</p>
+    ${renderDayMeta(day.data, weatherBadge(day, state))}
     <h2>${esc(titleCasePt(day.titulo || ''))}</h2>
     ${lookGrupo ? `<p class="look-grupo">${esc(day.look_do_dia.emoji || '')} ${esc(lookGrupo)}</p>` : ''}
     ${agenda ? `<p class="fine">${esc(agenda)}</p>` : ''}
-    ${clima ? `<p class="fine">${esc(clima)}</p>` : ''}
   </header>`
 }
 

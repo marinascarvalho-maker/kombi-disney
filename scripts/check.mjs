@@ -6,7 +6,8 @@ import { currentItemIndex, nextItemIndex, openState } from '../src/lib/hours.js'
 import { buildIcs } from '../src/lib/ics.js'
 import { attendance, findIconFile } from '../src/lib/people.js'
 import { fillRoute, ingressoLabel, safeMailto, safeTel, statusLabel, titleCasePt } from '../src/lib/text.js'
-import { countdownLabel, fortalezaNow, orlandoNow, orlandoWallToDate, tripPhase } from '../src/lib/time.js'
+import { countdownLabel, formatLong, fortalezaNow, orlandoNow, orlandoWallToDate, tripPhase } from '../src/lib/time.js'
+import { renderLooks } from '../src/familia-looks.js'
 
 const viagem = JSON.parse(readFileSync('public/viagem.json', 'utf8'))
 const chegar = JSON.parse(readFileSync('public/como-chegar.json', 'utf8'))
@@ -431,6 +432,30 @@ assert.deepEqual(looksFamilia.membros.map((membro) => membro.nome), ['Marina', '
 assert.equal(looksFamilia.dias.length, 13)
 assert.equal(looksFamilia.dias[0].data, '2026-12-26')
 assert.equal(looksFamilia.dias.at(-1).data, '2027-01-07')
+const looksHtml = renderLooks({
+  data: viagem,
+  looks: looksFamilia,
+  weather: { daily: { '2026-12-26': { max: 15.6, min: 2.9 } } },
+})
+const looksHead26 = looksHtml.match(/<section class="look-day">[\s\S]*?<\/header>/)?.[0] || ''
+assert.match(looksHead26, /Sábado, 26 de Dezembro/)
+assert.equal(/Dia 26/.test(looksHead26), false)
+assert.equal((looksHead26.match(/26/g) || []).length, 1)
+assert.match(looksHead26, /Máx 15,6° · Mín 2,9°/)
+assert.equal(looksHtml.includes('Clima:'), false)
+assert.equal(/Dia \d{2} · \d{1,2} de /.test(looksHtml), false)
+assert.equal(titleCasePt(formatLong('2026-12-27', { year: false })), 'Domingo, 27 de Dezembro')
+assert.match(looksHtml, /Domingo, 27 de Dezembro/)
+const looksMembroHtml = renderLooks({
+  data: viagem,
+  looks: looksFamilia,
+  looksMode: 'membro',
+  looksMember: 'marina',
+  weather: { daily: { '2026-12-26': { max: 15.6, min: 2.9 } } },
+})
+assert.match(looksMembroHtml, /Sábado, 26 de Dezembro/)
+assert.equal(/Dia 26 ·/.test(looksMembroHtml), false)
+assert.match(looksMembroHtml, /Máx 15,6° · Mín 2,9°/)
 assert.equal(looksFamilia.dias.find((dia) => dia.data === '2026-12-26').looks.malu.status, 'A Definir')
 assert.equal(/camisa/i.test(JSON.stringify(looksFamilia.dias.find((dia) => dia.data === '2026-12-26'))), false)
 assert.match(looksFamilia.dias.find((dia) => dia.data === '2026-12-26').looks.marina.pecas, /Casaco \/ Moletom Preto/)
