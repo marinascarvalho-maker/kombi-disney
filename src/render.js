@@ -457,14 +457,8 @@ const APRESENTACAO_ARQUIVO = 'Apresentacao-Kombi-Disney-Orlando.html'
 
 function renderApresentacao() {
   const href = esc(asset(APRESENTACAO))
-  return `<section class="card apresentacao-card">
-    <h2>Apresentação Interativa da Viagem</h2>
-    <p>Dá para abrir no celular ou baixar o arquivo e ver offline.</p>
-    <div class="apresentacao-actions">
-      <a class="btn-red" href="${href}" target="_blank" rel="noopener" aria-label="Abrir Apresentação">Abrir</a>
-      <a class="btn-ghost" href="${href}" download="${APRESENTACAO_ARQUIVO}" aria-label="Baixar Arquivo">Baixar</a>
-    </div>
-  </section>`
+  return `<a class="text-btn" href="${href}" target="_blank" rel="noopener">Abrir Apresentação Interativa da Viagem</a>
+    <a class="text-btn" href="${href}" download="${APRESENTACAO_ARQUIVO}">Baixar Apresentação (Arquivo Offline)</a>`
 }
 
 function renderSchedule(day, state, c) {
@@ -564,7 +558,7 @@ function renderHoje(state, c) {
 
   const poster = `<img class="poster" src="${esc(asset('kombi-disney-banner.jpg'))}" alt="Kombi Disney" />`
   if (state.progGeral) return `${poster}${selector}${renderProgramacaoGeral(state)}`
-  return `${poster}${selector}${hero}${slim}${renderApresentacao()}${shortcut}${upcoming}${revisit}${renderSchedule(day, state, c)}`
+  return `${poster}${selector}${hero}${slim}${shortcut}${upcoming}${revisit}${renderSchedule(day, state, c)}`
 }
 
 function renderProgSwitch(state) {
@@ -1070,8 +1064,7 @@ function renderUteis(state, c) {
   const updatedBr = /^\d{4}-\d{2}-\d{2}/.test(updated)
     ? `${updated.slice(8, 10)}/${updated.slice(5, 7)}/${updated.slice(0, 4)}`
     : updated
-  return `${renderApresentacao()}
-    <section class="card">
+  return `<section class="card">
       <h2>Fuso</h2>
       <p>${esc(state.data.app?.diferenca_horas || 'Orlando = Fortaleza − 2h')}</p>
       <p>Agora: ${esc(clockText(c))}.</p>
@@ -1098,7 +1091,8 @@ function renderUteis(state, c) {
     ${renderInstall(state, true)}
     <button type="button" class="btn-ghost" data-xl>${state.xl ? 'Letras Normais' : 'Letras Maiores'}</button>
     ${fontes ? `<details class="card fonte"><summary>De onde vêm os dados</summary><ul>${fontes}</ul></details>` : ''}
-    <p class="fine">Dados atualizados em ${esc(updatedBr)}. ${esc(state.data.viagem?.nota_privacidade || '')}</p>`
+    <p class="fine">Dados atualizados em ${esc(updatedBr)}. ${esc(state.data.viagem?.nota_privacidade || '')}</p>
+    ${renderApresentacao()}`
 }
 
 const FAVORITE_EMOJI = {

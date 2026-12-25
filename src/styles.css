@@ -144,7 +144,7 @@ a { color: var(--link); font-weight: 800; }
   gap: 6px 8px;
 }
 .clock { margin: 0; flex: 1 1 auto; min-width: 0; font-weight: 800; font-size: 0.74rem; line-height: 1.2; color: var(--ink); white-space: nowrap; }
-.who, .text-btn, .btn, .btn-ghost, .btn-red, .map-btn, .day-chip, .filter, .subnav button, .tabbar button, .menu-btn, .menu-close, .menu-list button {
+.who, .text-btn, a.text-btn, .btn, .btn-ghost, .btn-red, .map-btn, .day-chip, .filter, .subnav button, .tabbar button, .menu-btn, .menu-close, .menu-list button {
   touch-action: manipulation;
 }
 .menu-btn {
@@ -501,25 +501,10 @@ a { color: var(--link); font-weight: 800; }
   padding: 8px 0;
   text-decoration: underline;
 }
-.apresentacao-card { background: var(--tint-amarelo); }
-.apresentacao-card p { margin: 0; }
-.apresentacao-actions {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 8px;
-  margin-top: 10px;
-}
-.apresentacao-actions .btn-red,
-.apresentacao-actions .btn-ghost {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-decoration: none;
-  text-align: center;
-  margin-top: 0;
-  width: 100%;
-  padding: 8px 8px;
-  font-size: 0.92rem;
+a.text-btn {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
 }
 .text-link { font-weight: 800; }
 details.fonte { margin-top: 6px; }
