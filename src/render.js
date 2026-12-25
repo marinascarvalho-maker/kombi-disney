@@ -452,6 +452,21 @@ function nextBanner(day, c) {
   }
 }
 
+const APRESENTACAO = 'apresentacao-kombi-disney.html'
+const APRESENTACAO_ARQUIVO = 'Apresentacao-Kombi-Disney-Orlando.html'
+
+function renderApresentacao() {
+  const href = esc(asset(APRESENTACAO))
+  return `<section class="card apresentacao-card">
+    <h2>Apresentação Interativa da Viagem</h2>
+    <p>Dá para abrir no celular ou baixar o arquivo e ver offline.</p>
+    <div class="apresentacao-actions">
+      <a class="btn-red" href="${href}" target="_blank" rel="noopener" aria-label="Abrir Apresentação">Abrir</a>
+      <a class="btn-ghost" href="${href}" download="${APRESENTACAO_ARQUIVO}" aria-label="Baixar Arquivo">Baixar</a>
+    </div>
+  </section>`
+}
+
 function renderSchedule(day, state, c) {
   const look = day.look_do_dia
   const marks = itemMarks(day, c)
@@ -474,7 +489,8 @@ function renderSchedule(day, state, c) {
       <button type="button" data-delta="1" ${state.dayIndex === last ? 'disabled' : ''}>Próximo Dia</button>
     </div>
     <button type="button" class="text-btn" data-ics="dia">Adicionar Este Dia ao Calendário</button>
-    <button type="button" class="text-btn" data-nav="lembretes" data-lem="uteis">Como Instalar no Celular</button>`
+    <button type="button" class="text-btn" data-nav="lembretes" data-lem="uteis">Como Instalar no Celular</button>
+    ${renderApresentacao()}`
 }
 
 function backLabel(phase) {
@@ -548,7 +564,7 @@ function renderHoje(state, c) {
 
   const poster = `<img class="poster" src="${esc(asset('kombi-disney-banner.jpg'))}" alt="Kombi Disney" />`
   if (state.progGeral) return `${poster}${selector}${renderProgramacaoGeral(state)}`
-  return `${poster}${selector}${hero}${slim}${shortcut}${upcoming}${revisit}${renderSchedule(day, state, c)}`
+  return `${poster}${selector}${hero}${slim}${renderApresentacao()}${shortcut}${upcoming}${revisit}${renderSchedule(day, state, c)}`
 }
 
 function renderProgSwitch(state) {
@@ -600,7 +616,8 @@ function renderProgramacaoGeral(state) {
   }).join('')
   return `<div class="title-row">${img(STICK.feliz)}<h1>Programação Geral</h1></div>
     <p>Do dia 26/12 ao dia 07/01, em sequência.</p>
-    ${days}`
+    ${days}
+    ${renderApresentacao()}`
 }
 
 function relevantHour(place, todayISO) {
@@ -1053,7 +1070,8 @@ function renderUteis(state, c) {
   const updatedBr = /^\d{4}-\d{2}-\d{2}/.test(updated)
     ? `${updated.slice(8, 10)}/${updated.slice(5, 7)}/${updated.slice(0, 4)}`
     : updated
-  return `<section class="card">
+  return `${renderApresentacao()}
+    <section class="card">
       <h2>Fuso</h2>
       <p>${esc(state.data.app?.diferenca_horas || 'Orlando = Fortaleza − 2h')}</p>
       <p>Agora: ${esc(clockText(c))}.</p>

@@ -106,6 +106,7 @@ self.addEventListener('fetch', (event) => {
     || url.pathname.endsWith('wishlist-familia.json')
     || url.pathname.endsWith('index.html')
     || url.pathname.endsWith('familia.html')
+    || url.pathname.endsWith('apresentacao-kombi-disney.html')
     || url.pathname.endsWith('sw.js')
     || url.pathname.endsWith('/')
   if (url.hostname === 'api.open-meteo.com' || fresh) {
