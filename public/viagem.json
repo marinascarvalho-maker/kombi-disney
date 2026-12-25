@@ -3630,6 +3630,84 @@
    "credito": "@adrianamarquesoficial",
    "imagem": "./dicas/casa-luzes-lake-nona.jpg",
    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=11403+Great+Commission+Way%2C+Orlando%2C+FL+32832&travelmode=driving"
+  },
+  {
+   "id": "walmart-turkey-lake-disney",
+   "categoria": "Compras e Lembrancinhas",
+   "badge": "Mega Seção Disney",
+   "titulo": "Walmart da Turkey Lake — Mega Seção Disney",
+   "loja": "Walmart Supercenter — Turkey Lake (Mega Seção Disney)",
+   "resumo": "Reel da @jufranca_oficial mostrando um dos Walmarts de Orlando com maior variedade de produtos oficiais da Disney, a preços bem mais em conta que dentro dos parques. Vale passar num dia de compras ou na volta de parque!",
+   "endereco": "8990 Turkey Lake Rd, Orlando, FL 32819",
+   "nota_endereco": "Nome oficial: Walmart Supercenter #4332 (Orlando Turkey Lake Rd Supercenter), na região da International Drive / Universal. Este é um Walmart diferente do Walmart de Cagan Crossings (550 Cagan Crossings Blvd, Clermont), que fica a ~5 min da casa.",
+   "distancia": "~31 km · ~31 min de carro",
+   "horario": "Todos os Dias das 6h às 23h59",
+   "preco": "Pelúcias a Partir de ~US$ 10,44",
+   "telefone": "+1 (407) 351-2229",
+   "instagram": "https://www.instagram.com/reel/DgGcup2RluI/",
+   "credito": "@jufranca_oficial",
+   "imagem": "./dicas/walmart-turkey-lake.jpg",
+   "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=16284+St+Martin+St%2C+Clermont%2C+FL+34714&destination=8990+Turkey+Lake+Rd%2C+Orlando%2C+FL+32819&travelmode=driving",
+   "dicas_praticas": [
+    "Reabre em 26/12 às 6h, depois do Natal.",
+    "Fica na região da International Drive / Universal: combina com um dia de compras ou a volta de parque.",
+    "Não confundir com o Walmart de Cagan Crossings, a ~5 min da casa."
+   ],
+   "itens": [
+    {
+     "grupo": "Pelúcias Disney",
+     "produtos": [
+      {
+       "nome": "Pelúcias Disney",
+       "preco": "A partir de ~US$ 10,44",
+       "detalhe": "Pluto, Stitch, Mickey, Minnie, Donald e Margarida"
+      }
+     ]
+    },
+    {
+     "grupo": "Copos e Garrafas Térmicas",
+     "produtos": [
+      {
+       "nome": "Copos e Garrafas Térmicas Disney",
+       "preco": "~US$ 12,98"
+      }
+     ]
+    },
+    {
+     "grupo": "Camisetas e Moletons Disney",
+     "produtos": [
+      {
+       "nome": "Camisetas e Moletons Disney",
+       "preco": "~US$ 15,98 a US$ 16,98",
+       "detalhe": "Inclui a coleção 2026"
+      }
+     ]
+    },
+    {
+     "grupo": "Fantasias e Lembrancinhas",
+     "produtos": [
+      {
+       "nome": "Fantasias e Vestidos Infantis",
+       "detalhe": "Minnie e princesas"
+      },
+      {
+       "nome": "Tiaras com Orelhinhas"
+      },
+      {
+       "nome": "Canecas Disney"
+      },
+      {
+       "nome": "Mochilas Disney"
+      },
+      {
+       "nome": "Almofadas de Pescoço"
+      },
+      {
+       "nome": "Álbuns de Figurinhas Disney/Pixar 2026"
+      }
+     ]
+    }
+   ]
   }
  ],
  "compras": {
