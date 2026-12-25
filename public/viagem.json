@@ -3708,6 +3708,83 @@
      ]
     }
    ]
+  },
+  {
+   "id": "pratinhos-lembrancinha-parques",
+   "categoria": "Compras e Lembrancinhas",
+   "badge": "Segredinho da Disney",
+   "titulo": "Pratinhos de Lembrancinha dos Parques por US$ 3",
+   "loja": "9 Restaurantes Quick-Service nos 4 Parques da Disney",
+   "resumo": "Dica do reel da @disney.de.novo: dá pra levar pra casa os pratinhos em formato do Mickey — com um desenho exclusivo de cada parque — por apenas US$ 3 cada (+ taxa). Basta pedir 1 refeição de adulto ou de criança em um dos restaurantes participantes, no caixa ou pelo Mobile Order no app My Disney Experience. E pode comprar mais de um em cada parque!",
+   "nota_endereco": "Os restaurantes ficam dentro dos 4 parques da Disney. Distância aproximada da casa em Clermont: Animal Kingdom ~20 min, Hollywood Studios ~23 min, EPCOT ~25 min e Magic Kingdom ~30 min.",
+   "preco": "US$ 3,00 + taxa (US$ 3,20) por prato, junto com 1 refeição",
+   "instagram": "https://www.instagram.com/reel/DhBcGIeydRa/",
+   "credito": "@disney.de.novo",
+   "dicas_praticas": [
+    "É preciso pedir 1 refeição de adulto ou de criança para poder comprar o prato.",
+    "Dá pra comprar no caixa ou pelo Mobile Order no app My Disney Experience (exceto no Sunshine Seasons do EPCOT, que é só no caixa).",
+    "A comida vem em embalagem separada, então o prato sai limpinho pra levar.",
+    "Pode comprar mais de um em cada parque (enquanto durar o estoque).",
+    "Lavar só à mão e não colocar no micro-ondas."
+   ],
+   "itens": [
+    {
+     "grupo": "Magic Kingdom (Castelo da Cinderela — Azul)",
+     "produtos": [
+      {
+       "nome": "Pecos Bill Tall Tale Inn and Cafe",
+       "detalhe": "Frontierland"
+      },
+      {
+       "nome": "Pinocchio Village Haus",
+       "detalhe": "Fantasyland"
+      }
+     ]
+    },
+    {
+     "grupo": "EPCOT (Spaceship Earth — Verde)",
+     "produtos": [
+      {
+       "nome": "Connections Eatery",
+       "detalhe": "World Celebration"
+      },
+      {
+       "nome": "Sunshine Seasons",
+       "detalhe": "The Land Pavilion — só no caixa, sem Mobile Order"
+      }
+     ]
+    },
+    {
+     "grupo": "Hollywood Studios (Tower of Terror — Roxo)",
+     "produtos": [
+      {
+       "nome": "Backlot Express",
+       "detalhe": "Perto do Echo Lake"
+      },
+      {
+       "nome": "Rosie's All-American Café",
+       "detalhe": "Sunset Boulevard"
+      },
+      {
+       "nome": "Catalina Eddie's",
+       "detalhe": "Sunset Boulevard"
+      }
+     ]
+    },
+    {
+     "grupo": "Animal Kingdom (Árvore da Vida — Amarelo)",
+     "produtos": [
+      {
+       "nome": "Flame Tree Barbecue",
+       "detalhe": "Discovery Island"
+      },
+      {
+       "nome": "Pizzafari",
+       "detalhe": "Discovery Island"
+      }
+     ]
+    }
+   ]
   }
  ],
  "compras": {
