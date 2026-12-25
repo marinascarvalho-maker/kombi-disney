@@ -715,6 +715,12 @@ details.fonte summary { min-height: 44px; display: flex; align-items: center; fo
   left: 12px;
   bottom: 12px;
 }
+.dica-foto:not(:has(img)) {
+  padding: 14px 14px 0;
+}
+.dica-foto:not(:has(img)) .dica-badge {
+  position: static;
+}
 .dica-card h2, .dica-card p, .dica-card .kicker { margin-left: 14px; margin-right: 14px; }
 .dica-loja { font-weight: 800; }
 .dica-actions {
