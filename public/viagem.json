@@ -1,8 +1,8 @@
 {
  "app": {
   "nome": "Kombi Disney",
-  "versao_dados": "2026-12-24",
-  "atualizado_em": "2026-12-24T04:54:00-03:00",
+  "versao_dados": "2026-12-25",
+  "atualizado_em": "2026-12-25T13:55:00-03:00",
   "fuso_viagem": "America/New_York",
   "fuso_familia": "America/Fortaleza",
   "diferenca_horas": "Orlando = Fortaleza − 2h",
@@ -496,6 +496,20 @@
      "status": "SUGESTÃO"
     },
     {
+     "hora": "11:00",
+     "ingresso": null,
+     "lugar": "magic-kingdom",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Parada Dupla em Liberty Square: Turkey Leg do Tio Jeff no Liberty Square Market (a partir das 11h, ~US$ 14,99 + taxa) e Funnel Cake da Marina no Sleepy Hollow Refreshments (US$ 7,29 ou US$ 8,79 + taxa, com Mobile Order). Os dois quiosques ficam a 1 minutinho a pé. Detalhes, fotos e o checklist Já Comemos! estão na aba Dicas.",
+     "link": null,
+     "periodo": "almoço",
+     "nome": "Turkey Leg e Funnel Cake em Liberty Square",
+     "emoji": "🍗",
+     "categoria": "comida",
+     "status": "SUGESTÃO"
+    },
+    {
      "hora": "12:00",
      "ingresso": "incluído",
      "lugar": "magic-kingdom",
@@ -572,7 +586,8 @@
    ],
    "lembretes_do_dia": [
     "Sair cedo: estacionamento + barca levam 30–45 min",
-    "Noite fria: casaco, touca pros pequenos"
+    "Noite fria: casaco, touca pros pequenos",
+    "A partir das 11h: Turkey Leg no Liberty Square Market e Funnel Cake no Sleepy Hollow, coladinhos em Liberty Square"
    ],
    "clima_normal": {
     "dia": "28/12",
@@ -3206,6 +3221,94 @@
   ]
  },
  "dicasCompras": [
+  {
+   "id": "turkey-leg-magic-kingdom",
+   "categoria": "Comidinhas no Magic Kingdom",
+   "badge": "Pedido do Tio Jeff",
+   "titulo": "Turkey Leg no Liberty Square Market",
+   "loja": "Liberty Square Market — Liberty Square, Magic Kingdom",
+   "resumo": "A coxa de peru defumada gigante do Magic Kingdom, pedido do Tio Jeff. Dá até pra dividir! O ponto mais certeiro é o Liberty Square Market, em Liberty Square, bem pertinho do Hall of Presidents.",
+   "endereco": "Liberty Square Market, Liberty Square, Magic Kingdom, Bay Lake, FL 32830",
+   "nota_endereco": "Também costuma aparecer no Prince Eric's Village Market (Fantasyland) e em carrinhos de Frontierland. O Liberty Square Market é o ponto mais certeiro.",
+   "horario": "A Partir das 11h00",
+   "preco": "~US$ 14,99 + taxa",
+   "imagem": "./dicas/turkey-leg-magic-kingdom.png",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Liberty+Square+Market+Magic+Kingdom+Walt+Disney+World",
+   "maps_rotulo": "Abrir no Google Maps",
+   "ja_comemos": "Já Comemos o Turkey Leg!",
+   "dicas_praticas": [
+    "Pedir bastante guardanapo.",
+    "Comprar mais cedo: às vezes esgota no fim do dia.",
+    "A coxa é gigante e dá até pra dividir."
+   ]
+  },
+  {
+   "id": "funnel-cake-sleepy-hollow",
+   "categoria": "Comidinhas no Magic Kingdom",
+   "badge": "Pedido da Marina",
+   "titulo": "Funnel Cake no Sleepy Hollow",
+   "loja": "Sleepy Hollow Refreshments — Liberty Square, Magic Kingdom",
+   "resumo": "O Funnel Cake da Marina, no Sleepy Hollow Refreshments, colado na ponte pro Castelo da Cinderela. Tem mesinhas ao ar livre e vista linda pro castelo!",
+   "endereco": "Sleepy Hollow Refreshments, Liberty Square, Magic Kingdom, Bay Lake, FL 32830",
+   "nota_endereco": "Fica em Liberty Square, a 1 minutinho a pé do Liberty Square Market.",
+   "horario": "Durante o Horário do Quiosque",
+   "preco": "US$ 7,29 ou US$ 8,79 + taxa",
+   "imagem": "./dicas/funnel-cake-sleepy-hollow.jpg",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sleepy+Hollow+Refreshments+Magic+Kingdom+Walt+Disney+World",
+   "maps_rotulo": "Abrir no Google Maps",
+   "mobile_order": true,
+   "ja_comemos": "Já Comemos o Funnel Cake!",
+   "dicas_praticas": [
+    "Aceita Mobile Order no app My Disney Experience: dá pra pedir pelo celular e retirar sem pegar a fila grande!"
+   ],
+   "sabores": [
+    {
+     "id": "acucar",
+     "nome": "Açúcar de Confeiteiro",
+     "preco": "US$ 7,29",
+     "detalhe": "Powdered Sugar"
+    },
+    {
+     "id": "frutas",
+     "nome": "Frutas Vermelhas + Chantilly",
+     "preco": "US$ 8,79",
+     "detalhe": "Frutas vermelhas e chantilly"
+    },
+    {
+     "id": "avela",
+     "nome": "Creme de Avelã, Banana + Chantilly",
+     "preco": "US$ 8,79",
+     "detalhe": "Creme de avelã, banana e chantilly"
+    }
+   ]
+  },
+  {
+   "id": "parada-dupla-liberty-square",
+   "categoria": "Comidinhas no Magic Kingdom",
+   "badge": "Parada Dupla",
+   "titulo": "Parada Dupla em Liberty Square",
+   "loja": "Liberty Square Market + Sleepy Hollow Refreshments",
+   "resumo": "Os dois quiosques ficam a 1 minutinho a pé um do outro dentro de Liberty Square! Dá pro Tio Jeff pegar o Turkey Leg e a Marina pegar o Funnel Cake juntos, sentar nas mesinhas com vista pro Castelo e curtir!",
+   "endereco": "Liberty Square, Magic Kingdom, Bay Lake, FL 32830",
+   "nota_endereco": "Comece pelo Liberty Square Market (Turkey Leg a partir das 11h) e siga até o Sleepy Hollow, colado na ponte do Castelo.",
+   "horario": "A Partir das 11h00",
+   "preco": "Turkey Leg ~US$ 14,99 · Funnel Cake US$ 7,29 ou US$ 8,79 + taxa",
+   "imagem": "./dicas/funnel-cake-sleepy-hollow.jpg",
+   "imagens": [
+    "./dicas/turkey-leg-magic-kingdom.png",
+    "./dicas/funnel-cake-sleepy-hollow.jpg"
+   ],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Liberty+Square+Market+Magic+Kingdom+Walt+Disney+World",
+   "maps_rotulo": "Mapa do Turkey Leg",
+   "google_maps_url_2": "https://www.google.com/maps/search/?api=1&query=Sleepy+Hollow+Refreshments+Magic+Kingdom+Walt+Disney+World",
+   "maps_rotulo_2": "Mapa do Funnel Cake",
+   "ja_comemos": "Já Fizemos a Parada Dupla!",
+   "dicas_praticas": [
+    "Os dois lanches ficam coladinhos em Liberty Square.",
+    "Sentar nas mesinhas do Sleepy Hollow, com vista pro Castelo da Cinderela.",
+    "No Funnel Cake, usar Mobile Order pra pular a fila grande."
+   ]
+  },
   {
    "id": "tommy-loop-kissimmee",
    "categoria": "Roupas & Outlets",

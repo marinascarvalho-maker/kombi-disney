@@ -22,7 +22,7 @@ npm run preview
 Para simular o dia, acrescente na URL (horário de Orlando):
 
 - antes da viagem: `?agora=2026-12-20` → “Faltam 6 dias”
-- durante: `?agora=2026-12-28T10:00` → “Dia 3 de 13”, próximo item às 12h
+- durante: `?agora=2026-12-28T10:00` → “Dia 3 de 13”, próximo item às 11h
 - durante: `?agora=2027-01-05T16:00` → “Dia 11 de 13”, próximo item às 19h30
 - depois: `?agora=2027-01-10` → “Viagem concluída”
 
