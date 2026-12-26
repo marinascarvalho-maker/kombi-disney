@@ -229,7 +229,7 @@ function onClick(event) {
     event.preventDefault()
     return
   }
-  const target = event.target.closest('[data-nav], [data-day], [data-delta], [data-filter], [data-chegar-filter], [data-dicas-filter], [data-prog], [data-person], [data-done], [data-mala], [data-pdone], [data-dica-item], [data-dica-sabor], [data-lem], [data-ics], [data-install], [data-dismiss-install], [data-reload], [data-xl], [data-copy], [data-copy-endereco], [data-focus-place], [data-menu-open], [data-menu-close]')
+  const target = event.target.closest('[data-nav], button[data-day], [data-delta], [data-filter], [data-chegar-filter], [data-dicas-filter], [data-prog], [data-person], [data-done], [data-mala], [data-pdone], [data-dica-item], [data-dica-sabor], [data-lem], [data-ics], [data-install], [data-dismiss-install], [data-reload], [data-xl], [data-copy], [data-copy-endereco], [data-focus-place], [data-menu-open], [data-menu-close]')
   if (!target || !state.data) {
     if (target?.hasAttribute('data-reload')) location.reload()
     return
