@@ -653,10 +653,22 @@ assert.deepEqual(
     ['Camisas Lisas em Tecidos Diferenciados', 'Gama'],
     ['Camisas Polo (Conferir Cores Antes)', 'Gama'],
     ['Birken?', 'Mila'],
+    ['DAISE Mystery Charm Bracelet with Beauty Micro Minis', 'Mila'],
     ['Mochila', 'Celina'],
     ['Camisa / Suéter Ralph Lauren', 'Malu'],
+    ['DAISE Mystery Charm Bracelet with Beauty Micro Minis', 'Malu'],
   ],
 )
+const daiseDetalhe = wishlistFamilia.itens.find((item) => item.id === 'daise-mystery-charm-malu').detalhe
+assert.equal(wishlistFamilia.itens.find((item) => item.id === 'daise-mystery-charm-mila').detalhe, daiseDetalhe)
+assert.match(daiseDetalhe, /Pulseira \/ Chaveiro com Mini Produtos de Beleza/)
+assert.match(daiseDetalhe, /Walmart \(e Ulta online\)/)
+assert.match(daiseDetalhe, /US\$ 9,97–9,99/)
+assert.match(daiseDetalhe, /mini lip balm em formato de sorvete/)
+assert.match(daiseDetalhe, /romã, melancia, abacaxi e cereja/)
+assert.match(daiseDetalhe, /Reel de referência \(@trendyfavefinds\): https:\/\/www\.instagram\.com\/reel\/DgqNo1Lh1se\//)
+assert.match(daiseDetalhe, /https:\/\/www\.walmart\.com\/ip\/DAISE-Mystery-Charm-Bracelet-with-Real-Beauty-Micro-Minis-9-3-g-0-3-oz\/20029763132/)
+assert.match(daiseDetalhe, /https:\/\/www\.ulta\.com\/p\/mystery-charm-bracelet-with-beauty-micro-minis-pimprod2062859/)
 assert.match(wishlistFamilia.itens.find((item) => item.id === 'camisa-burberry-gama').detalhe, /branca de botão/)
 assert.match(wishlistFamilia.itens.find((item) => item.id === 'camisa-burberry-gama').detalhe, /desgastada na axila/)
 assert.match(wishlistFamilia.itens.find((item) => item.id === 'camisas-lisas-gama').detalhe, /tecidos super diferenciados/)
@@ -665,8 +677,24 @@ const wishlistHtml = renderWishlist({ wishlist: wishlistFamilia })
 assert.match(wishlistHtml, /Camisa Burberry \(Principalmente Branca de Botão\)/)
 assert.match(wishlistHtml, /Camisas Lisas em Tecidos Diferenciados/)
 assert.match(wishlistHtml, /Camisas Polo \(Conferir Cores Antes\)/)
+assert.match(wishlistHtml, /DAISE Mystery Charm Bracelet with Beauty Micro Minis/)
+assert.match(wishlistHtml, /Pulseira \/ Chaveiro com Mini Produtos de Beleza/)
+assert.match(wishlistHtml, /href="https:\/\/www\.instagram\.com\/reel\/DgqNo1Lh1se\/"/)
+assert.match(wishlistHtml, /href="https:\/\/www\.walmart\.com\/ip\/DAISE-Mystery-Charm-Bracelet-with-Real-Beauty-Micro-Minis-9-3-g-0-3-oz\/20029763132"/)
+assert.match(wishlistHtml, /href="https:\/\/www\.ulta\.com\/p\/mystery-charm-bracelet-with-beauty-micro-minis-pimprod2062859"/)
+assert.match(wishlistHtml, /Ver Reel no Instagram/)
+assert.match(wishlistHtml, /Comprar no Walmart/)
+assert.match(wishlistHtml, /Comprar na Ulta/)
 assert.match(wishlistHtml, /data-wishlist-filter="Gama"/)
 assert.match(wishlistHtml, /Filtrar Por Membro/)
+const wishlistMaluHtml = renderWishlist({ wishlist: wishlistFamilia, wishlistFilter: 'Malu' })
+assert.match(wishlistMaluHtml, /<h3>Malu<\/h3>/)
+assert.match(wishlistMaluHtml, /DAISE Mystery Charm Bracelet with Beauty Micro Minis/)
+assert.equal(wishlistMaluHtml.includes('<h3>Mila</h3>'), false)
+const wishlistMilaHtml = renderWishlist({ wishlist: wishlistFamilia, wishlistFilter: 'Mila' })
+assert.match(wishlistMilaHtml, /<h3>Mila<\/h3>/)
+assert.match(wishlistMilaHtml, /DAISE Mystery Charm Bracelet with Beauty Micro Minis/)
+assert.equal(wishlistMilaHtml.includes('<h3>Malu</h3>'), false)
 const wishlistGamaHtml = renderWishlist({ wishlist: wishlistFamilia, wishlistFilter: 'Gama' })
 assert.match(wishlistGamaHtml, /Camisa Burberry \(Principalmente Branca de Botão\)/)
 assert.match(wishlistGamaHtml, /Camisas Lisas em Tecidos Diferenciados/)
