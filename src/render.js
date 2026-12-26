@@ -370,6 +370,25 @@ function renderPlaceBits(place, day, state, c, { dated = true } = {}) {
     ${horas?.fonte ? `<details class="fonte"><summary>Fonte do Horário</summary><p class="fine">${esc(horas.fonte)}</p></details>` : ''}`
 }
 
+function isMenuUrl(url) {
+  return /\/menus?\//i.test(url) || /universalorlando\.com\/.+\/dining\//i.test(url)
+}
+
+function itemLinkLabel(item, url) {
+  if (item.link_rotulo) return item.link_rotulo
+  if (isMenuUrl(url)) return 'Ver Cardápio Oficial'
+  return 'Abrir link'
+}
+
+function renderItemLink(item) {
+  const link = safeUrl(item.link)
+  if (!link) return ''
+  const label = itemLinkLabel(item, link)
+  const menu = label === 'Ver Cardápio Oficial' || isMenuUrl(link)
+  const cls = menu ? 'cardapio-btn' : 'text-link'
+  return `<p><a class="${cls}" href="${esc(link)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a></p>`
+}
+
 function renderItem(item, index, day, state, c, marks) {
   const place = placeById(state.data, item.lugar)
   const mark = marks.get(index) || ''
@@ -384,7 +403,6 @@ function renderItem(item, index, day, state, c, marks) {
   const when = item.hora ? fmtClock(item.hora) : PERIODO[item.periodo] || '—'
   const leg = state.data.status_legenda?.[item.status] || item.status
   const names = whoNames(item, state.data)
-  const link = safeUrl(item.link)
   const pastChip = mark === 'past' ? '<span class="chip chip-soft">Já Passou</span>' : ''
   const youChip =
     who === 'in' ? '<span class="chip chip-you">Você Vai</span>' : who === 'out' ? '<span class="chip chip-out">Sem Você</span>' : ''
@@ -402,7 +420,7 @@ function renderItem(item, index, day, state, c, marks) {
         </div>
         ${item.detalhe ? `<p>${esc(item.detalhe)}</p>` : ''}
         ${item.quem_texto ? `<p class="fine">${esc(item.quem_texto)}</p>` : names ? `<p class="fine">Com ${esc(names)}</p>` : ''}
-        ${link ? `<p><a class="text-link" href="${esc(link)}" target="_blank" rel="noopener noreferrer">Abrir link</a></p>` : ''}
+        ${renderItemLink(item)}
         ${renderPlaceBits(place, day, state, c)}
       </div>
     </div>
@@ -593,6 +611,7 @@ function renderProgramacaoGeral(state) {
                 ${item.status ? `<span class="chip ${statusClass(item.status)}">${esc(statusLabel(item.status))}</span>` : ''}
                 ${ingressoChip(item.ingresso)}
               </div>
+              ${renderItemLink(item)}
             </div>
           </li>`
         }).join('')
@@ -933,6 +952,13 @@ function renderSnackMagic(state) {
   </section>`
 }
 
+function renderDicaCardapio(grupo) {
+  const link = safeUrl(grupo.link)
+  if (!link) return ''
+  const label = grupo.link_rotulo || 'Ver Cardápio Oficial'
+  return `<p class="dica-cardapio"><a class="dica-btn cardapio" href="${esc(link)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a></p>`
+}
+
 function renderDicaItens(dica, state) {
   const grupos = Array.isArray(dica.itens) ? dica.itens : []
   if (!grupos.length) return ''
@@ -953,6 +979,8 @@ function renderDicaItens(dica, state) {
     }).join('')
     return `<section class="dica-grupo">
       <h3>${esc(grupo.grupo || '')}</h3>
+      ${grupo.local ? `<p class="fine dica-grupo-local">${esc(grupo.local)}</p>` : ''}
+      ${renderDicaCardapio(grupo)}
       ${rows}
     </section>`
   }).join('')

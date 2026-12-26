@@ -510,6 +510,21 @@
      "status": "SUGESTÃO"
     },
     {
+     "hora": null,
+     "ingresso": null,
+     "lugar": "magic-kingdom",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Liberty Square — salmão US$ 15,79, camarão US$ 14,49, Lobster Roll US$ 19,99, Kids' Meals US$ 8,99; ótima opção quick-service sentada em dois andares!",
+     "link": "https://disneyworld.disney.go.com/pt-br/dining/magic-kingdom/columbia-harbour-house/menus/lunch-and-dinner/",
+     "link_rotulo": "Ver Cardápio Oficial",
+     "periodo": "almoço",
+     "nome": "Almoço Bom e Barato: Columbia Harbour House",
+     "emoji": "🦞",
+     "categoria": "comida",
+     "status": "SUGESTÃO"
+    },
+    {
      "hora": "12:00",
      "ingresso": "incluído",
      "lugar": "magic-kingdom",
@@ -778,6 +793,21 @@
      "periodo": "almoço",
      "nome": "Alternativa Democrática pro Almoço",
      "emoji": "🍽️",
+     "categoria": "comida",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": "epcot",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "World Nature · The Land Pavilion, próximo ao Soarin' — frango US$ 13,99, salmão US$ 14,79, sanduíches, flatbreads, saladas e Kids' Meals a partir de US$ 7,29; inclusive vende o pratinho do Mickey de US$ 3 no caixa!",
+     "link": "https://disneyworld.disney.go.com/pt-br/dining/epcot/sunshine-seasons/menus/lunch/",
+     "link_rotulo": "Ver Cardápio Oficial",
+     "periodo": "almoço",
+     "nome": "Opção Bom e Barato: Sunshine Seasons",
+     "emoji": "🥗",
      "categoria": "comida",
      "status": "SUGESTÃO"
     },
@@ -1109,6 +1139,21 @@
      "emoji": "🍽️",
      "categoria": "comida",
      "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": "universal",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Hogsmeade · Harry Potter — Fish & Chips US$ 19,99, Rotisserie Smoked Chicken US$ 18,99, Shepherd's Pie US$ 19,99",
+     "link": "https://www.universalorlando.com/web/en/us/things-to-do/dining/three-broomsticks",
+     "link_rotulo": "Ver Cardápio Oficial",
+     "periodo": "almoço",
+     "nome": "Opção Bom e Barato: Three Broomsticks",
+     "emoji": "🍺",
+     "categoria": "comida",
+     "status": "SUGESTÃO"
     }
    ],
    "lembretes_do_dia": [
@@ -1179,6 +1224,21 @@
      "periodo": "almoço",
      "nome": "Opções de Refeição Democráticas",
      "emoji": "🍽️",
+     "categoria": "comida",
+     "status": "SUGESTÃO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": "universal",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Diagon Alley · Harry Potter — Fish & Chips US$ 19,99, Cottage Pie US$ 19,99, Bangers & Mash US$ 18,99, Kids' Entrées US$ 9,99, Butterbeer Ice Cream US$ 7,49",
+     "link": "https://www.universalorlando.com/web/en/us/things-to-do/dining/leaky-cauldron",
+     "link_rotulo": "Ver Cardápio Oficial",
+     "periodo": "almoço",
+     "nome": "Opção Bom e Barato: Leaky Cauldron",
+     "emoji": "🪄",
      "categoria": "comida",
      "status": "SUGESTÃO"
     },
@@ -1447,6 +1507,21 @@
      "emoji": "🎄",
      "categoria": "parque",
      "status": "CONFIRMADO"
+    },
+    {
+     "hora": null,
+     "ingresso": null,
+     "lugar": "hollywood-studios",
+     "quem": null,
+     "quem_texto": null,
+     "detalhe": "Commissary Lane, próximo ao Star Tours — sanduíches, tacos e saladas de US$ 10,99 a US$ 13,99; durante a festa Jollywood Nights também serve comidinhas exclusivas do evento!",
+     "link": "https://disneyworld.disney.go.com/pt-br/dining/hollywood-studios/abc-commissary/menus/lunch-and-dinner/",
+     "link_rotulo": "Ver Cardápio Oficial",
+     "periodo": "noite",
+     "nome": "Opção Bom e Barato no Parque: ABC Commissary",
+     "emoji": "🥪",
+     "categoria": "comida",
+     "status": "SUGESTÃO"
     }
    ],
    "lembretes_do_dia": [
@@ -2850,14 +2925,22 @@
       "titulo": "Disney Dining",
       "detalhe": "Restaurantes, personagens e pacotes de fogos. App My Disney Experience; pra 15 pessoas, ligar ou dividir em 2 reservas e pedir mesas juntas.",
       "contatos": [
-       { "tipo": "tel", "rotulo": "(407) 939-3463", "valor": "+1 407 939-3463" }
+       {
+        "tipo": "tel",
+        "rotulo": "(407) 939-3463",
+        "valor": "+1 407 939-3463"
+       }
       ]
      },
      {
       "titulo": "Universal Dining",
       "detalhe": "Restaurantes e café com personagens. 224-FOOD.",
       "contatos": [
-       { "tipo": "tel", "rotulo": "(407) 224-3663", "valor": "+1 407 224-3663" }
+       {
+        "tipo": "tel",
+        "rotulo": "(407) 224-3663",
+        "valor": "+1 407 224-3663"
+       }
       ]
      }
     ]
@@ -2870,16 +2953,32 @@
       "titulo": "LongHorn Steakhouse",
       "detalhe": "~5 min do Gaylord Palms · obs.: não reserva com antecedência.",
       "contatos": [
-       { "tipo": "tel", "rotulo": "(407) 396-9556", "valor": "+1 407 396-9556" }
+       {
+        "tipo": "tel",
+        "rotulo": "(407) 396-9556",
+        "valor": "+1 407 396-9556"
+       }
       ]
      },
      {
       "titulo": "Jantar Dentro do Gaylord Palms",
       "detalhe": "Old Hickory Steakhouse ou MOOR.",
       "contatos": [
-       { "tipo": "tel", "rotulo": "Old Hickory (407) 586-1600", "valor": "+1 407 586-1600" },
-       { "tipo": "tel", "rotulo": "MOOR (407) 586-1101", "valor": "+1 407 586-1101" },
-       { "tipo": "mailto", "rotulo": "PalmsRestaurantSales@GaylordHotels.com", "valor": "PalmsRestaurantSales@GaylordHotels.com" }
+       {
+        "tipo": "tel",
+        "rotulo": "Old Hickory (407) 586-1600",
+        "valor": "+1 407 586-1600"
+       },
+       {
+        "tipo": "tel",
+        "rotulo": "MOOR (407) 586-1101",
+        "valor": "+1 407 586-1101"
+       },
+       {
+        "tipo": "mailto",
+        "rotulo": "PalmsRestaurantSales@GaylordHotels.com",
+        "valor": "PalmsRestaurantSales@GaylordHotels.com"
+       }
       ]
      }
     ]
@@ -2902,7 +3001,11 @@
       "titulo": "Jantar em Restaurante Dentro do Parque?",
       "detalhe": "Pergunta em aberto: jantar em restaurante dentro do parque?",
       "contatos": [
-       { "tipo": "tel", "rotulo": "Disney (407) 939-3463", "valor": "+1 407 939-3463" }
+       {
+        "tipo": "tel",
+        "rotulo": "Disney (407) 939-3463",
+        "valor": "+1 407 939-3463"
+       }
       ]
      }
     ]
@@ -2915,23 +3018,43 @@
       "titulo": "The Cheesecake Factory (Mall at Millenia)",
       "detalhe": "Almoço no Mall at Millenia, a ~12 min do Florida Mall. Página oficial da unidade.",
       "contatos": [
-       { "tipo": "tel", "rotulo": "(407) 226-0333", "valor": "+1 407 226-0333" },
-       { "tipo": "url", "rotulo": "Site Oficial", "valor": "https://locations.thecheesecakefactory.com/fl/orlando-56.html" }
+       {
+        "tipo": "tel",
+        "rotulo": "(407) 226-0333",
+        "valor": "+1 407 226-0333"
+       },
+       {
+        "tipo": "url",
+        "rotulo": "Site Oficial",
+        "valor": "https://locations.thecheesecakefactory.com/fl/orlando-56.html"
+       }
       ]
      },
      {
       "titulo": "Crayola Experience",
       "detalhe": "Ingressos. Grupos pelo e-mail oficial.",
       "contatos": [
-       { "tipo": "tel", "rotulo": "(407) 757-1700", "valor": "+1 407 757-1700" },
-       { "tipo": "mailto", "rotulo": "groupsorl@crayolaexperience.com", "valor": "groupsorl@crayolaexperience.com" }
+       {
+        "tipo": "tel",
+        "rotulo": "(407) 757-1700",
+        "valor": "+1 407 757-1700"
+       },
+       {
+        "tipo": "mailto",
+        "rotulo": "groupsorl@crayolaexperience.com",
+        "valor": "groupsorl@crayolaexperience.com"
+       }
       ]
      },
      {
       "titulo": "Dopamine Land",
       "detalhe": "Ingressos online pela Fever. Grupos de 11+ pessoas.",
       "contatos": [
-       { "tipo": "url", "rotulo": "Grupos no Dopamine Land", "valor": "https://dopaminelandexperience.com/orlando/large-groups/" }
+       {
+        "tipo": "url",
+        "rotulo": "Grupos no Dopamine Land",
+        "valor": "https://dopaminelandexperience.com/orlando/large-groups/"
+       }
       ]
      }
     ]
@@ -2944,7 +3067,11 @@
       "titulo": "Akershus (Almoço com Princesas)",
       "detalhe": "Pendente. Memoir buscando vaga.",
       "contatos": [
-       { "tipo": "tel", "rotulo": "Disney (407) 939-3463", "valor": "+1 407 939-3463" }
+       {
+        "tipo": "tel",
+        "rotulo": "Disney (407) 939-3463",
+        "valor": "+1 407 939-3463"
+       }
       ]
      },
      {
@@ -2956,7 +3083,11 @@
       "titulo": "Jantar com Vista pro Luminous (Falta Escolher e Reservar)",
       "detalhe": "Rose & Crown, Spice Road Table ou Shiki-Sai.",
       "contatos": [
-       { "tipo": "tel", "rotulo": "Disney (407) 939-3463", "valor": "+1 407 939-3463" }
+       {
+        "tipo": "tel",
+        "rotulo": "Disney (407) 939-3463",
+        "valor": "+1 407 939-3463"
+       }
       ]
      },
      {
@@ -2974,11 +3105,31 @@
       "titulo": "Falta Decidir e Reservar Jantar",
       "detalhe": "Columbia, Reggiano's ou Celebration Town Tavern.",
       "contatos": [
-       { "tipo": "tel", "rotulo": "Columbia (407) 566-1505", "valor": "+1 407 566-1505" },
-       { "tipo": "mailto", "rotulo": "colcele@crg1905.com", "valor": "colcele@crg1905.com" },
-       { "tipo": "tel", "rotulo": "Reggiano's (321) 378-8080", "valor": "+1 321 378-8080" },
-       { "tipo": "mailto", "rotulo": "ReggianosOfCelebration@aol.com", "valor": "ReggianosOfCelebration@aol.com" },
-       { "tipo": "tel", "rotulo": "Celebration Town Tavern (407) 566-2526", "valor": "+1 407 566-2526" }
+       {
+        "tipo": "tel",
+        "rotulo": "Columbia (407) 566-1505",
+        "valor": "+1 407 566-1505"
+       },
+       {
+        "tipo": "mailto",
+        "rotulo": "colcele@crg1905.com",
+        "valor": "colcele@crg1905.com"
+       },
+       {
+        "tipo": "tel",
+        "rotulo": "Reggiano's (321) 378-8080",
+        "valor": "+1 321 378-8080"
+       },
+       {
+        "tipo": "mailto",
+        "rotulo": "ReggianosOfCelebration@aol.com",
+        "valor": "ReggianosOfCelebration@aol.com"
+       },
+       {
+        "tipo": "tel",
+        "rotulo": "Celebration Town Tavern (407) 566-2526",
+        "valor": "+1 407 566-2526"
+       }
       ]
      }
     ]
@@ -2991,14 +3142,22 @@
       "titulo": "Café da Manhã com o Grinch",
       "detalhe": "Ainda não garantido. Falta pagar.",
       "contatos": [
-       { "tipo": "tel", "rotulo": "Universal (407) 224-3663", "valor": "+1 407 224-3663" }
+       {
+        "tipo": "tel",
+        "rotulo": "Universal (407) 224-3663",
+        "valor": "+1 407 224-3663"
+       }
       ]
      },
      {
       "titulo": "Refeição Sentada (Falta Escolher e Reservar)",
       "detalhe": "Mythos, Confisco Grille, Toothsome Chocolate Emporium ou NBC Sports Grill & Brew.",
       "contatos": [
-       { "tipo": "tel", "rotulo": "Universal (407) 224-3663", "valor": "+1 407 224-3663" }
+       {
+        "tipo": "tel",
+        "rotulo": "Universal (407) 224-3663",
+        "valor": "+1 407 224-3663"
+       }
       ]
      }
     ]
@@ -3011,7 +3170,11 @@
       "titulo": "Refeição Sentada (Falta Escolher e Reservar)",
       "detalhe": "Finnegan's, Lombard's, Bigfire, The Cowfish ou Vivo Italian Kitchen.",
       "contatos": [
-       { "tipo": "tel", "rotulo": "Universal (407) 224-3663", "valor": "+1 407 224-3663" }
+       {
+        "tipo": "tel",
+        "rotulo": "Universal (407) 224-3663",
+        "valor": "+1 407 224-3663"
+       }
       ]
      }
     ]
@@ -3024,44 +3187,76 @@
       "titulo": "Café da Manhã Privado com Mickey e Minnie em Casa",
       "detalhe": "Em aberto. Magic Le Petit.",
       "contatos": [
-       { "tipo": "tel", "rotulo": "WhatsApp +1 (940) 765-3002", "valor": "+1 940 765-3002" }
+       {
+        "tipo": "tel",
+        "rotulo": "WhatsApp +1 (940) 765-3002",
+        "valor": "+1 940 765-3002"
+       }
       ]
      },
      {
       "titulo": "Maria & Enzo's",
       "detalhe": "Almoço tardio ou jantar no Disney Springs, pro restante da família (11 pessoas). Grupos pelo site oficial.",
       "contatos": [
-       { "tipo": "tel", "rotulo": "(407) 560-8466", "valor": "+1 407 560-8466" },
-       { "tipo": "url", "rotulo": "Reservas para Grupos", "valor": "https://www.mariaandenzos.com/group-dining" }
+       {
+        "tipo": "tel",
+        "rotulo": "(407) 560-8466",
+        "valor": "+1 407 560-8466"
+       },
+       {
+        "tipo": "url",
+        "rotulo": "Reservas para Grupos",
+        "valor": "https://www.mariaandenzos.com/group-dining"
+       }
       ]
      },
      {
       "titulo": "Chef Art Smith's Homecomin'",
       "detalhe": "Almoço tardio ou jantar no Disney Springs, pro restante da família (11 pessoas).",
       "contatos": [
-       { "tipo": "tel", "rotulo": "(407) 560-0100", "valor": "+1 407 560-0100" }
+       {
+        "tipo": "tel",
+        "rotulo": "(407) 560-0100",
+        "valor": "+1 407 560-0100"
+       }
       ]
      },
      {
       "titulo": "Raglan Road",
       "detalhe": "Almoço tardio ou jantar no Disney Springs, pro restante da família (11 pessoas).",
       "contatos": [
-       { "tipo": "tel", "rotulo": "(407) 938-0300", "valor": "+1 407 938-0300" },
-       { "tipo": "mailto", "rotulo": "hello@raglanroad.com", "valor": "hello@raglanroad.com" }
+       {
+        "tipo": "tel",
+        "rotulo": "(407) 938-0300",
+        "valor": "+1 407 938-0300"
+       },
+       {
+        "tipo": "mailto",
+        "rotulo": "hello@raglanroad.com",
+        "valor": "hello@raglanroad.com"
+       }
       ]
      },
      {
       "titulo": "Splitsville (Bônus com Boliche)",
       "detalhe": "Almoço tardio ou jantar no Disney Springs, pro restante da família (11 pessoas).",
       "contatos": [
-       { "tipo": "tel", "rotulo": "(407) 938-7467", "valor": "+1 407 938-7467" }
+       {
+        "tipo": "tel",
+        "rotulo": "(407) 938-7467",
+        "valor": "+1 407 938-7467"
+       }
       ]
      },
      {
       "titulo": "Rainforest Cafe?",
       "detalhe": "Opção temática no Disney Springs.",
       "contatos": [
-       { "tipo": "tel", "rotulo": "Disney (407) 939-3463", "valor": "+1 407 939-3463" }
+       {
+        "tipo": "tel",
+        "rotulo": "Disney (407) 939-3463",
+        "valor": "+1 407 939-3463"
+       }
       ]
      },
      {
@@ -3079,17 +3274,37 @@
       "titulo": "Almoço na Região de Minneola / Clermont (Falta Decidir)",
       "detalhe": "LongHorn Clermont, Olive Garden Clermont, Ford's Garage Hamlin ou Cracker Barrel Clermont.",
       "contatos": [
-       { "tipo": "tel", "rotulo": "LongHorn Clermont (352) 432-4902", "valor": "+1 352 432-4902" },
-       { "tipo": "tel", "rotulo": "Olive Garden Clermont (352) 242-0582", "valor": "+1 352 242-0582" },
-       { "tipo": "tel", "rotulo": "Ford's Garage Hamlin (407) 887-3673", "valor": "+1 407 887-3673" },
-       { "tipo": "tel", "rotulo": "Cracker Barrel Clermont (352) 243-9608", "valor": "+1 352 243-9608" }
+       {
+        "tipo": "tel",
+        "rotulo": "LongHorn Clermont (352) 432-4902",
+        "valor": "+1 352 432-4902"
+       },
+       {
+        "tipo": "tel",
+        "rotulo": "Olive Garden Clermont (352) 242-0582",
+        "valor": "+1 352 242-0582"
+       },
+       {
+        "tipo": "tel",
+        "rotulo": "Ford's Garage Hamlin (407) 887-3673",
+        "valor": "+1 407 887-3673"
+       },
+       {
+        "tipo": "tel",
+        "rotulo": "Cracker Barrel Clermont (352) 243-9608",
+        "valor": "+1 352 243-9608"
+       }
       ]
      },
      {
       "titulo": "Jantar de Despedida com Vista pros Fogos (Falta Escolher e Reservar)",
       "detalhe": "Grand Floridian / Narcoossee's ou California Grill (fogos do Magic Kingdom); Topolino's Terrace no Riviera Resort via Skyliner (fogos do EPCOT).",
       "contatos": [
-       { "tipo": "tel", "rotulo": "Disney (407) 939-3463", "valor": "+1 407 939-3463" }
+       {
+        "tipo": "tel",
+        "rotulo": "Disney (407) 939-3463",
+        "valor": "+1 407 939-3463"
+       }
       ]
      }
     ]
@@ -3307,6 +3522,317 @@
     "Os dois lanches ficam coladinhos em Liberty Square.",
     "Sentar nas mesinhas do Sleepy Hollow, com vista pro Castelo da Cinderela.",
     "No Funnel Cake, usar Mobile Order pra pular a fila grande."
+   ]
+  },
+  {
+   "id": "restaurantes-bom-e-barato-parques",
+   "categoria": "Comidinhas nos Parques",
+   "badge": "Bom e Barato",
+   "titulo": "1 Restaurante por Parque para Comer Bom e Barato",
+   "loja": "7 Restaurantes Quick-Service nos Parques de Orlando",
+   "resumo": "Carrossel da @orlandoparainiciante com 1 restaurante por parque para comer bem e gastar menos: Columbia Harbour House, Sunshine Seasons, ABC Commissary, Satu'li Canteen, Three Broomsticks, Leaky Cauldron e Pizza Moon. Os preços podem mudar; o cardápio oficial de cada restaurante está no botão Ver Cardápio Oficial.",
+   "preco": "Pratos em geral de US$ 11 a US$ 21",
+   "instagram": "https://www.instagram.com/p/DhEZ8nMmp8d/",
+   "credito": "@orlandoparainiciante",
+   "dicas_praticas": [
+    "Consultar o cardápio e os preços atualizados no app oficial do parque antes de pedir.",
+    "Os valores são do post e podem sofrer alteração no caixa.",
+    "No Sunshine Seasons do EPCOT, o pratinho de lembrancinha de US$ 3 é só no caixa."
+   ],
+   "itens": [
+    {
+     "grupo": "Magic Kingdom — Columbia Harbour House",
+     "local": "Liberty Square",
+     "link": "https://disneyworld.disney.go.com/pt-br/dining/magic-kingdom/columbia-harbour-house/menus/lunch-and-dinner/",
+     "produtos": [
+      {
+       "nome": "Lobster Roll",
+       "preco": "US$ 19,99"
+      },
+      {
+       "nome": "Maple-Mustard Glazed Salmon",
+       "preco": "US$ 15,79"
+      },
+      {
+       "nome": "Grilled Shrimp",
+       "preco": "US$ 14,49"
+      },
+      {
+       "nome": "Mixed Platter",
+       "preco": "US$ 15,79"
+      },
+      {
+       "nome": "Hand-breaded Shrimp Platter",
+       "preco": "US$ 14,99"
+      },
+      {
+       "nome": "Beer-battered Fish Platter",
+       "preco": "US$ 14,99"
+      },
+      {
+       "nome": "Gingerbread Cake",
+       "preco": "US$ 6,49"
+      },
+      {
+       "nome": "Kids' Meal: Grilled Salmon",
+       "preco": "US$ 8,99"
+      },
+      {
+       "nome": "Kids' Meal: Grilled Shrimp Skewer",
+       "preco": "US$ 8,99"
+      }
+     ]
+    },
+    {
+     "grupo": "EPCOT — Sunshine Seasons",
+     "local": "World Nature · The Land Pavilion, próximo ao Soarin'",
+     "link": "https://disneyworld.disney.go.com/pt-br/dining/epcot/sunshine-seasons/menus/lunch/",
+     "produtos": [
+      {
+       "nome": "Wood-fired Chicken",
+       "preco": "US$ 13,99"
+      },
+      {
+       "nome": "Wood-fired Salmon",
+       "preco": "US$ 14,79"
+      },
+      {
+       "nome": "Pork Carnitas",
+       "preco": "US$ 13,49"
+      },
+      {
+       "nome": "Beef Barbacoa",
+       "preco": "US$ 14,49"
+      },
+      {
+       "nome": "Roast Beef Sandwich",
+       "preco": "US$ 14,99"
+      },
+      {
+       "nome": "Caprese Sandwich",
+       "preco": "US$ 12,99"
+      },
+      {
+       "nome": "Pepperoni Flatbread",
+       "preco": "US$ 13,79"
+      },
+      {
+       "nome": "Cheese Flatbread",
+       "preco": "US$ 13,29"
+      },
+      {
+       "nome": "Saladas",
+       "preco": "US$ 11,99–13,99"
+      },
+      {
+       "nome": "Kids' Meal: Grilled Chicken Breast",
+       "preco": "US$ 8,29"
+      },
+      {
+       "nome": "Kids' Meal: Flatbread",
+       "preco": "US$ 7,99–8,29"
+      },
+      {
+       "nome": "Kids' Meal: Mac & Cheese",
+       "preco": "US$ 7,49"
+      }
+     ]
+    },
+    {
+     "grupo": "Hollywood Studios — ABC Commissary",
+     "local": "Commissary Lane, próximo ao Star Tours",
+     "link": "https://disneyworld.disney.go.com/pt-br/dining/hollywood-studios/abc-commissary/menus/lunch-and-dinner/",
+     "produtos": [
+      {
+       "nome": "Buffalo Chicken Grilled Cheese",
+       "preco": "US$ 12,79"
+      },
+      {
+       "nome": "Chicken Club Sandwich",
+       "preco": "US$ 13,99"
+      },
+      {
+       "nome": "Shrimp Tacos",
+       "preco": "US$ 12,99"
+      },
+      {
+       "nome": "Pork Carnitas Tacos",
+       "preco": "US$ 11,49"
+      },
+      {
+       "nome": "Mediterranean Salad",
+       "preco": "US$ 10,99"
+      },
+      {
+       "nome": "Mediterranean Salad com Frango",
+       "preco": "US$ 12,99"
+      },
+      {
+       "nome": "California Burger Vegetariano",
+       "preco": "US$ 13,99"
+      },
+      {
+       "nome": "Raspberry-Pistachio Cheesecake",
+       "preco": "US$ 5,79"
+      },
+      {
+       "nome": "Kids' Meals",
+       "preco": "US$ 7,79–8,99"
+      }
+     ]
+    },
+    {
+     "grupo": "Animal Kingdom — Satu'li Canteen",
+     "local": "Pandora – The World of Avatar",
+     "link": "https://disneyworld.disney.go.com/pt-br/dining/animal-kingdom/satuli-canteen/menus/lunch-and-dinner/",
+     "produtos": [
+      {
+       "nome": "Smoked Chimichurri-braised Beef Bowl",
+       "preco": "US$ 14,99"
+      },
+      {
+       "nome": "Chopped Wood-Grilled Chicken Bowl",
+       "preco": "US$ 14,49"
+      },
+      {
+       "nome": "Chili-Garlic Shrimp Bowl",
+       "preco": "US$ 16,99"
+      },
+      {
+       "nome": "Cheeseburger Steamed Pods / Bao Buns",
+       "preco": "US$ 13,99"
+      },
+      {
+       "nome": "Kids' Meals",
+       "preco": "US$ 7,79–9,49"
+      }
+     ]
+    },
+    {
+     "grupo": "Islands of Adventure — Three Broomsticks",
+     "local": "Hogsmeade · The Wizarding World of Harry Potter",
+     "link": "https://www.universalorlando.com/web/en/us/things-to-do/dining/three-broomsticks",
+     "produtos": [
+      {
+       "nome": "Fish and Chips",
+       "preco": "US$ 19,99"
+      },
+      {
+       "nome": "Rotisserie Smoked Chicken com Milho e Batatas Assadas",
+       "preco": "US$ 18,99"
+      },
+      {
+       "nome": "Shepherd's Pie",
+       "preco": "US$ 19,99"
+      },
+      {
+       "nome": "Vegan Shepherd's Pie",
+       "preco": "US$ 19,99"
+      }
+     ]
+    },
+    {
+     "grupo": "Universal Studios — Leaky Cauldron",
+     "local": "Diagon Alley · The Wizarding World of Harry Potter",
+     "link": "https://www.universalorlando.com/web/en/us/things-to-do/dining/leaky-cauldron",
+     "produtos": [
+      {
+       "nome": "Fish & Chips",
+       "preco": "US$ 19,99"
+      },
+      {
+       "nome": "Cottage Pie",
+       "preco": "US$ 19,99"
+      },
+      {
+       "nome": "Fisherman's Pie",
+       "preco": "US$ 19,99"
+      },
+      {
+       "nome": "Bangers & Mash",
+       "preco": "US$ 18,99"
+      },
+      {
+       "nome": "Hunter's Chicken",
+       "preco": "US$ 18,99"
+      },
+      {
+       "nome": "Specialty Chicken Sandwich",
+       "preco": "US$ 17,99"
+      },
+      {
+       "nome": "Kids' Entrées",
+       "preco": "US$ 9,99"
+      },
+      {
+       "nome": "Butterbeer Potted Cream / Ice Cream",
+       "preco": "US$ 7,49"
+      },
+      {
+       "nome": "Sticky Toffee Pudding",
+       "preco": "US$ 8,49"
+      }
+     ]
+    },
+    {
+     "grupo": "Epic Universe — Pizza Moon",
+     "local": "Celestial Park",
+     "link": "https://www.universalorlando.com/web/en/us/things-to-do/dining/pizza-moon",
+     "produtos": [
+      {
+       "nome": "Pizza Lunare",
+       "preco": "US$ 18,99–20,99",
+       "detalhe": "Pizza artesanal"
+      },
+      {
+       "nome": "The Giant Mushroom",
+       "preco": "US$ 18,99–20,99",
+       "detalhe": "Pizza artesanal"
+      },
+      {
+       "nome": "Pepperoni",
+       "preco": "US$ 18,99–20,99",
+       "detalhe": "Pizza artesanal"
+      },
+      {
+       "nome": "Harvest Moon",
+       "preco": "US$ 18,99–20,99",
+       "detalhe": "Pizza artesanal"
+      },
+      {
+       "nome": "Space Cowboy",
+       "preco": "US$ 18,99–20,99",
+       "detalhe": "Pizza artesanal"
+      },
+      {
+       "nome": "A Trip to Vesuvio",
+       "preco": "US$ 18,99–20,99",
+       "detalhe": "Pizza artesanal"
+      },
+      {
+       "nome": "Cosmic Alfredo Chicken",
+       "preco": "US$ 17,99",
+       "detalhe": "Baked Pasta"
+      },
+      {
+       "nome": "Rigatoni Meteor Melt",
+       "preco": "US$ 17,99",
+       "detalhe": "Baked Pasta"
+      },
+      {
+       "nome": "Saladas",
+       "preco": "US$ 13,99–17,99"
+      },
+      {
+       "nome": "Brownie Eclipse",
+       "preco": "US$ 11,99"
+      },
+      {
+       "nome": "Lunar Phase Cake",
+       "preco": "US$ 8,99"
+      }
+     ]
+    }
    ]
   },
   {
@@ -3802,32 +4328,32 @@
      "produtos": [
       {
        "nome": "Braun Silk-expert Pro 5",
-       "preco": "EUA: US$\u00a0349,99 · Brasil: R$\u00a04.039,90*",
+       "preco": "EUA: US$ 349,99 · Brasil: R$ 4.039,90*",
        "detalhe": "Depilação a luz pulsada em casa, sem sair para a clínica. Virou o queridinho de quem quer pele lisinha."
       },
       {
        "nome": "Kodak Charmera Chaveiro",
-       "preco": "EUA: US$\u00a034,99 · Brasil: R$\u00a0429,90",
+       "preco": "EUA: US$ 34,99 · Brasil: R$ 429,90",
        "detalhe": "Parece um chaveiro, mas é uma câmera digital de verdade! A mini câmera virou febre e ainda vem em embalagem surpresa."
       },
       {
        "nome": "Hatch Restore 3",
-       "preco": "EUA: US$\u00a0135,99 · Brasil: R$\u00a02.842*",
+       "preco": "EUA: US$ 135,99 · Brasil: R$ 2.842*",
        "detalhe": "O despertador que simula o nascer do sol para você acordar sem susto, com sons para dormir melhor."
       },
       {
        "nome": "Hyperice Normatec 3",
-       "preco": "EUA: US$\u00a0799,00 · Brasil: R$\u00a08.521,50",
+       "preco": "EUA: US$ 799,00 · Brasil: R$ 8.521,50",
        "detalhe": "Botas de compressão que massageiam as pernas e ajudam na recuperação depois do treino."
       },
       {
        "nome": "Dreame Pocket Pro",
-       "preco": "EUA: US$\u00a099,99 · Brasil: R$\u00a01.071,36*",
+       "preco": "EUA: US$ 99,99 · Brasil: R$ 1.071,36*",
        "detalhe": "Secador potente que dobra e cabe na mala. Perfeito para viagem, sem abrir mão do cabelo arrumado."
       },
       {
        "nome": "Ember Mug 2",
-       "preco": "EUA: US$\u00a099,99 · Brasil: R$\u00a01.108*",
+       "preco": "EUA: US$ 99,99 · Brasil: R$ 1.108*",
        "detalhe": "A caneca inteligente que mantém seu café na temperatura certa, do primeiro ao último gole."
       }
      ]

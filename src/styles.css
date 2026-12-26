@@ -507,6 +507,20 @@ a.text-btn {
   max-width: 100%;
 }
 .text-link { font-weight: 800; }
+.cardapio-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  margin-top: 8px;
+  padding: 8px 14px;
+  border-radius: 14px;
+  background: var(--tint-turquesa);
+  color: var(--ok-ink);
+  box-shadow: inset 0 -4px 0 var(--turquesa);
+  font-weight: 800;
+  text-decoration: none;
+}
 details.fonte { margin-top: 6px; }
 details.fonte summary { min-height: 44px; display: flex; align-items: center; font-weight: 800; }
 
@@ -745,6 +759,12 @@ details.fonte summary { min-height: 44px; display: flex; align-items: center; fo
 }
 .dica-btn.instagram { background: var(--tint-rosa); color: var(--warn-ink); box-shadow: inset 0 -4px 0 var(--rosa); }
 .dica-btn.maps { background: var(--tint-amarelo); box-shadow: inset 0 -4px 0 var(--amarelo); color: var(--pend-ink); }
+.dica-btn.cardapio {
+  width: 100%;
+  background: var(--tint-turquesa);
+  color: var(--ok-ink);
+  box-shadow: inset 0 -4px 0 var(--turquesa);
+}
 .dica-itens { margin: 12px 14px 0; }
 .dica-grupo { margin-top: 10px; }
 .dica-grupo h3 {
@@ -752,6 +772,9 @@ details.fonte summary { min-height: 44px; display: flex; align-items: center; fo
   font-family: Fredoka, Nunito, sans-serif;
   font-size: 1.05rem;
 }
+.dica-card .dica-grupo-local,
+.dica-card .dica-cardapio { margin: 0 0 8px; }
+.dica-cardapio .dica-btn { width: 100%; }
 .dica-item {
   width: 100%;
   display: grid;
