@@ -408,13 +408,15 @@ a { color: var(--link); font-weight: 800; }
   letter-spacing: 0.01em;
 }
 .item.is-now .ribbon { background: var(--amarelo); color: var(--ink); }
-.item-grid { display: grid; grid-template-columns: 64px 1fr; gap: 8px; }
+.item-grid { display: grid; grid-template-columns: max-content 1fr; gap: 8px; }
 .when {
   font-family: Fredoka, Nunito, sans-serif;
   font-weight: 700;
-  font-size: 1.25rem;
-  line-height: 1.1;
+  font-size: 1.15rem;
+  line-height: 1.15;
   color: var(--accent-text);
+  white-space: nowrap;
+  min-width: 4.4rem;
 }
 .item h3 {
   margin: 0;
