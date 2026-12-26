@@ -160,7 +160,7 @@
         "malu": {
           "status": "Definido",
           "pecas": "Camiseta branca com gola/detalhe vermelho, saia vermelha plissada, casaco teddy off-white, tiara da Minnie e meia branca.",
-          "notas": "No Magic Kingdom o combinado do grupo era off-white com vermelho. A foto etiquetada mostra o look separado da Malu.",
+          "notas": "No Magic Kingdom o combinado do grupo era off-white com vermelho. Look separado da Malu.",
           "pendencias": [],
           "fotos": [
             "looks/malu-2026-12-28.jpg"
@@ -169,7 +169,7 @@
         "mila": {
           "status": "Definido",
           "pecas": "Camiseta branca com detalhes vermelhos, calça vermelha larga com listras brancas laterais, top vermelho de alcinha e tiara da Minnie. Mesmo look: casaco preto canelado de manga longa por baixo/junto, calça vermelha com listras brancas, camiseta branca e tiara da Minnie.",
-          "notas": "No Magic Kingdom o combinado do grupo era off-white com vermelho. A foto etiquetada mostra o look separado da Mila.",
+          "notas": "No Magic Kingdom o combinado do grupo era off-white com vermelho. Look separado da Mila.",
           "pendencias": [],
           "fotos": [
             "looks/mila-2026-12-28.jpg",
@@ -395,20 +395,20 @@
       "looks": {
         "marina": {
           "status": "Definido",
-          "pecas": "Colete rosa de tricô com corações vermelhos, blusa vermelha de tricô e calça branca — legenda \"02 m Minnion\".",
+          "pecas": "Suéter vinho bordado \"Rasen\" e calça bege/caqui.",
           "notas": "Café do Grinch pela manhã (tema natalino opcional) + Islands of Adventure.",
           "pendencias": [],
           "fotos": [
-            "looks/marina-2027-01-02.jpg"
+            "looks/marina-2027-01-03.jpg"
           ]
         },
         "gama": {
           "status": "Definido",
-          "pecas": "Suéter cinza-claro com listras pretas horizontais e jeans azul — legenda \"02 gf minino\".",
+          "pecas": "Camiseta azul-marinho de listras finas brancas Abercrombie e jeans azul.",
           "notas": "Café do Grinch pela manhã (tema natalino opcional) + Islands of Adventure.",
           "pendencias": [],
           "fotos": [
-            "looks/gama-2027-01-02.jpg"
+            "looks/gama-2027-01-03.jpg"
           ]
         },
         "malu": {
@@ -446,20 +446,20 @@
       "looks": {
         "marina": {
           "status": "Definido",
-          "pecas": "Suéter vinho bordado \"Rasen\" e calça bege/caqui — legenda \"03 m harry\".",
+          "pecas": "Colete rosa de tricô com corações vermelhos, blusa vermelha de tricô e calça branca.",
           "notas": "",
           "pendencias": [],
           "fotos": [
-            "looks/marina-2027-01-03.jpg"
+            "looks/marina-2027-01-02.jpg"
           ]
         },
         "gama": {
           "status": "Definido",
-          "pecas": "Camiseta azul-marinho de listras finas brancas Abercrombie e jeans azul — legenda \"03 gf harry\".",
+          "pecas": "Suéter cinza-claro com listras pretas horizontais e jeans azul.",
           "notas": "",
           "pendencias": [],
           "fotos": [
-            "looks/gama-2027-01-03.jpg"
+            "looks/gama-2027-01-02.jpg"
           ]
         },
         "malu": {
@@ -527,7 +527,7 @@
         },
         "mila": {
           "status": "Em Montagem",
-          "pecas": "Camiseta preta com Mickey, saia preta de babados, legging amarela, peça branca felpuda e tiara da Minnie. Obs.: \"falta casaco Amarelo (Malu)\".",
+          "pecas": "Camiseta preta com Mickey, saia preta de babados, legging amarela, peça branca felpuda e tiara da Minnie.",
           "notas": "Pela manhã: pijama oficial do Mickey (10) no Café da Manhã Privado com Mickey e Minnie em Casa.",
           "pendencias": [
             "Falta Casaco Amarelo"
@@ -628,52 +628,6 @@
         },
         "malu": {
           "status": "Definido",
-          "pecas": "Blusa preta de manga longa e calça/saia cinza-clara.",
-          "notas": "",
-          "pendencias": [],
-          "fotos": [
-            "looks/malu-2027-01-06.jpg"
-          ]
-        },
-        "mila": {
-          "status": "Definido",
-          "pecas": "Blusa preta canelada de gola alta, jaqueta cinza de couro sintético e saia xadrez preto e branco.",
-          "notas": "",
-          "pendencias": [],
-          "fotos": [
-            "looks/mila-2027-01-06.jpg"
-          ]
-        },
-        "celina": {
-          "status": "Definido",
-          "pecas": "Blusa listrada preto e branco, jaqueta off-white, calça jeans preta e gorro off-white.",
-          "notas": "Pele sensível: priorizar tecidos macios e respiráveis.",
-          "pendencias": [],
-          "fotos": [
-            "looks/celina-2027-01-06.jpg"
-          ]
-        }
-      }
-    },
-    {
-      "data": "2027-01-07",
-      "looks": {
-        "marina": {
-          "status": "A Separar",
-          "pecas": "",
-          "notas": "Look ainda para separar.",
-          "pendencias": [],
-          "fotos": []
-        },
-        "gama": {
-          "status": "A Separar",
-          "pecas": "",
-          "notas": "Look ainda para separar.",
-          "pendencias": [],
-          "fotos": []
-        },
-        "malu": {
-          "status": "Definido",
           "pecas": "Tricô marrom canelado, blusa/segunda pele cinza e saia xadrez marrom e off-white.",
           "notas": "",
           "pendencias": [],
@@ -697,6 +651,52 @@
           "pendencias": [],
           "fotos": [
             "looks/celina-2027-01-07.jpg"
+          ]
+        }
+      }
+    },
+    {
+      "data": "2027-01-07",
+      "looks": {
+        "marina": {
+          "status": "A Separar",
+          "pecas": "",
+          "notas": "Look ainda para separar.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "gama": {
+          "status": "A Separar",
+          "pecas": "",
+          "notas": "Look ainda para separar.",
+          "pendencias": [],
+          "fotos": []
+        },
+        "malu": {
+          "status": "Definido",
+          "pecas": "Blusa preta de manga longa e calça/saia cinza-clara.",
+          "notas": "",
+          "pendencias": [],
+          "fotos": [
+            "looks/malu-2027-01-06.jpg"
+          ]
+        },
+        "mila": {
+          "status": "Definido",
+          "pecas": "Blusa preta canelada de gola alta, jaqueta cinza de couro sintético e saia xadrez preto e branco.",
+          "notas": "",
+          "pendencias": [],
+          "fotos": [
+            "looks/mila-2027-01-06.jpg"
+          ]
+        },
+        "celina": {
+          "status": "Definido",
+          "pecas": "Blusa listrada preto e branco, jaqueta off-white, calça jeans preta e gorro off-white.",
+          "notas": "Pele sensível: priorizar tecidos macios e respiráveis.",
+          "pendencias": [],
+          "fotos": [
+            "looks/celina-2027-01-06.jpg"
           ]
         }
       }
