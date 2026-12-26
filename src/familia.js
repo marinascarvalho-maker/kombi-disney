@@ -178,10 +178,12 @@ function render({ force = false, anchorDays = false } = {}) {
   const wishSelStart = wishFocused ? wishNome.selectionStart : null
   const wishSelEnd = wishFocused ? wishNome.selectionEnd : null
   const wishPessoaFocused = document.activeElement?.id === 'wishlist-pessoa'
-  const key = [state.view, state.progGeral ? 1 : 0, state.dayIndex, state.lemTab, state.filter, state.chegarFilter, state.dicasFilter, state.personId, state.privado ? 1 : 0, state.looksMode, state.looksMember, state.looksFoto, state.comprasOpen ? 1 : 0, state.wishlistFilter].join('|')
+  const key = [state.view, state.progGeral ? 1 : 0, state.dayIndex, state.lemTab, state.filter, state.chegarFilter, state.dicasFilter, state.personId, state.privado ? 1 : 0, state.looksMode, state.looksMember, state.comprasOpen ? 1 : 0, state.wishlistFilter].join('|')
   const scroller = document.querySelector('.content')
   const keep = key === renderKey && scroller
   const y = keep || anchorDays ? scroller?.scrollTop || 0 : 0
+  const windowY = window.scrollY || 0
+  const windowX = window.scrollX || 0
   const daysBar = anchorDays ? document.querySelector('.days-wrap') : null
   const beforeTop = daysBar ? daysBar.getBoundingClientRect().top : null
   const familiaView = state.view === 'looks' || state.view === 'wishlist'
@@ -191,6 +193,7 @@ function render({ force = false, anchorDays = false } = {}) {
   renderKey = key
   const next = document.querySelector('.content')
   if ((keep || anchorDays) && next) next.scrollTop = y
+  if (keep || anchorDays) window.scrollTo(windowX, windowY)
   if (anchorDays && beforeTop != null && next) {
     const afterBar = document.querySelector('.days-wrap')
     if (afterBar) {
@@ -267,9 +270,69 @@ function enhanceFamilia() {
     if (sheet) sheet.innerHTML = state.view === 'wishlist' ? renderWishlist(state) : renderLooks(state)
     shell?.setAttribute('data-view', state.view)
   }
+  syncLooksLightbox()
+}
+
+function looksScroller() {
+  return document.querySelector('.content')
+}
+
+function readLooksScroll() {
+  const scroller = looksScroller()
+  return {
+    content: scroller?.scrollTop || 0,
+    windowY: window.scrollY || 0,
+    windowX: window.scrollX || 0,
+  }
+}
+
+function restoreLooksScroll(pos) {
+  const scroller = looksScroller()
+  if (scroller) scroller.scrollTop = pos.content
+  window.scrollTo(pos.windowX, pos.windowY)
+}
+
+function syncLooksLightbox() {
   document.querySelector('.looks-lightbox')?.remove()
   const lightbox = renderLooksLightbox(state)
   if (lightbox) document.body.insertAdjacentHTML('beforeend', lightbox)
+}
+
+function openLooksFoto(path, alt, galeria) {
+  const pos = readLooksScroll()
+  state.looksFoto = path
+  state.looksFotoAlt = alt || 'Foto do look'
+  state.looksGaleria = galeria
+  syncLooksLightbox()
+  restoreLooksScroll(pos)
+  document.querySelector('.looks-lightbox-close')?.focus({ preventScroll: true })
+  restoreLooksScroll(pos)
+}
+
+function closeLooksFoto() {
+  const pos = readLooksScroll()
+  const foto = state.looksFoto
+  state.looksFoto = ''
+  state.looksFotoAlt = ''
+  state.looksGaleria = []
+  syncLooksLightbox()
+  restoreLooksScroll(pos)
+  const trigger = [...document.querySelectorAll('[data-looks-foto]')].find((el) => el.dataset.looksFoto === foto)
+  trigger?.focus({ preventScroll: true })
+  restoreLooksScroll(pos)
+}
+
+function shiftLooksFoto(delta) {
+  const pos = readLooksScroll()
+  const galeria = state.looksGaleria || []
+  if (galeria.length > 1) {
+    const atual = Math.max(0, galeria.indexOf(state.looksFoto))
+    const next = (atual + Number(delta) + galeria.length) % galeria.length
+    state.looksFoto = galeria[next]
+    state.looksFotoAlt = `Foto ${next + 1} de ${galeria.length}`
+  }
+  syncLooksLightbox()
+  restoreLooksScroll(pos)
 }
 
 function toggleSet(set, id, key) {
@@ -404,31 +467,22 @@ function onClick(event) {
     return
   }
   if (target.hasAttribute('data-looks-close')) {
-    state.looksFoto = ''
-    state.looksFotoAlt = ''
-    state.looksGaleria = []
-    render({ force: true })
+    closeLooksFoto()
     return
   }
   if (target.dataset.looksFotoNav) {
-    const galeria = state.looksGaleria || []
-    if (galeria.length > 1) {
-      const atual = Math.max(0, galeria.indexOf(state.looksFoto))
-      const next = (atual + Number(target.dataset.looksFotoNav) + galeria.length) % galeria.length
-      state.looksFoto = galeria[next]
-      state.looksFotoAlt = `Foto ${next + 1} de ${galeria.length}`
-    }
-    render({ force: true })
+    shiftLooksFoto(target.dataset.looksFotoNav)
     return
   }
   if (target.dataset.looksFoto) {
-    state.looksFoto = target.dataset.looksFoto
-    state.looksFotoAlt = target.dataset.looksAlt || 'Foto do look'
-    state.looksGaleria = String(target.dataset.looksGaleria || target.dataset.looksFoto)
-      .split('|')
-      .map((item) => item.trim())
-      .filter(Boolean)
-    render({ force: true })
+    openLooksFoto(
+      target.dataset.looksFoto,
+      target.dataset.looksAlt || 'Foto do look',
+      String(target.dataset.looksGaleria || target.dataset.looksFoto)
+        .split('|')
+        .map((item) => item.trim())
+        .filter(Boolean),
+    )
     return
   }
   if (target.dataset.looksMode) {
@@ -755,10 +809,7 @@ function bind() {
       return
     }
     if (event.target === lightbox || event.target.closest('[data-looks-close]')) {
-      state.looksFoto = ''
-      state.looksFotoAlt = ''
-      state.looksGaleria = []
-      render({ force: true })
+      closeLooksFoto()
     }
   })
   document.body.addEventListener('toggle', (event) => {
@@ -796,10 +847,7 @@ function bind() {
   })
   document.addEventListener('keydown', (event) => {
     if (event.key === 'Escape' && state.looksFoto) {
-      state.looksFoto = ''
-      state.looksFotoAlt = ''
-      state.looksGaleria = []
-      render({ force: true })
+      closeLooksFoto()
     }
   })
   window.addEventListener('beforeinstallprompt', (event) => {
