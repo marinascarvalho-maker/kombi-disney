@@ -3785,6 +3785,54 @@
      ]
     }
    ]
+  },
+  {
+   "id": "achadinhos-eua-nossodianoseua",
+   "categoria": "Compras e Lembrancinhas",
+   "badge": "6 Achadinhos",
+   "titulo": "Achadinhos dos EUA para Ficar de Olho",
+   "loja": "Achadinhos Virais nos EUA",
+   "resumo": "Carrossel da @nossodianoseua com 6 produtos virais nos EUA e a comparação de preço com o Brasil: Braun Silk-expert Pro 5, Kodak Charmera Chaveiro, Hatch Restore 3, Hyperice Normatec 3, Dreame Pocket Pro e Ember Mug 2.",
+   "preco": "Comparação de Preço: EUA × Brasil",
+   "instagram": "https://www.instagram.com/p/DhSqyuinR6I/",
+   "credito": "@nossodianoseua",
+   "itens": [
+    {
+     "grupo": "6 Achadinhos dos EUA",
+     "produtos": [
+      {
+       "nome": "Braun Silk-expert Pro 5",
+       "preco": "EUA: US$ 349,99 · Brasil: R$ 4.039,90*",
+       "detalhe": "Depilação a luz pulsada em casa, sem sair para a clínica. Virou o queridinho de quem quer pele lisinha."
+      },
+      {
+       "nome": "Kodak Charmera Chaveiro",
+       "preco": "EUA: US$ 34,99 · Brasil: R$ 429,90",
+       "detalhe": "Parece um chaveiro, mas é uma câmera digital de verdade! A mini câmera virou febre e ainda vem em embalagem surpresa."
+      },
+      {
+       "nome": "Hatch Restore 3",
+       "preco": "EUA: US$ 135,99 · Brasil: R$ 2.842*",
+       "detalhe": "O despertador que simula o nascer do sol para você acordar sem susto, com sons para dormir melhor."
+      },
+      {
+       "nome": "Hyperice Normatec 3",
+       "preco": "EUA: US$ 799,00 · Brasil: R$ 8.521,50",
+       "detalhe": "Botas de compressão que massageiam as pernas e ajudam na recuperação depois do treino."
+      },
+      {
+       "nome": "Dreame Pocket Pro",
+       "preco": "EUA: US$ 99,99 · Brasil: R$ 1.071,36*",
+       "detalhe": "Secador potente que dobra e cabe na mala. Perfeito para viagem, sem abrir mão do cabelo arrumado."
+      },
+      {
+       "nome": "Ember Mug 2",
+       "preco": "EUA: US$ 99,99 · Brasil: R$ 1.108*",
+       "detalhe": "A caneca inteligente que mantém seu café na temperatura certa, do primeiro ao último gole."
+      }
+     ]
+    }
+   ]
   }
  ],
  "compras": {

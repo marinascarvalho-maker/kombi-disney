@@ -374,6 +374,43 @@ assert.equal(pratinhosParques.itens.flatMap((grupo) => grupo.produtos).some((ite
 assert.equal(pratinhosParques.itens.flatMap((grupo) => grupo.produtos).some((item) => item.nome === 'Pizzafari' && item.detalhe === 'Discovery Island'), true)
 assert.equal(JSON.stringify(pratinhosParques).toLowerCase().includes('passaporte'), false)
 assert.equal(JSON.stringify(pratinhosParques).toLowerCase().includes('localizador'), false)
+const achadinhosEua = viagem.dicasCompras.find((dica) => dica.id === 'achadinhos-eua-nossodianoseua')
+assert.equal(achadinhosEua.categoria, 'Compras e Lembrancinhas')
+assert.equal(titleCasePt(achadinhosEua.categoria), 'Compras e Lembrancinhas')
+assert.equal(achadinhosEua.badge, '6 Achadinhos')
+assert.equal(titleCasePt(achadinhosEua.badge), '6 Achadinhos')
+assert.equal(achadinhosEua.titulo, 'Achadinhos dos EUA para Ficar de Olho')
+assert.equal(titleCasePt(achadinhosEua.titulo), 'Achadinhos dos EUA para Ficar de Olho')
+assert.equal(achadinhosEua.loja, 'Achadinhos Virais nos EUA')
+assert.equal(titleCasePt(achadinhosEua.loja), 'Achadinhos Virais nos EUA')
+assert.match(achadinhosEua.resumo, /@nossodianoseua/)
+assert.equal(achadinhosEua.preco, 'Comparação de Preço: EUA × Brasil')
+assert.equal(titleCasePt(achadinhosEua.preco), 'Comparação de Preço: EUA × Brasil')
+assert.equal(achadinhosEua.instagram, 'https://www.instagram.com/p/DhSqyuinR6I/')
+assert.equal(achadinhosEua.credito, '@nossodianoseua')
+assert.equal(Object.hasOwn(achadinhosEua, 'imagem'), false)
+assert.deepEqual(achadinhosEua.itens.map((grupo) => grupo.grupo), ['6 Achadinhos dos EUA'])
+assert.equal(titleCasePt(achadinhosEua.itens[0].grupo), '6 Achadinhos dos EUA')
+const achadinhosProdutos = achadinhosEua.itens.flatMap((grupo) => grupo.produtos)
+assert.equal(achadinhosProdutos.length, 6)
+assert.deepEqual(achadinhosProdutos.map((item) => item.nome), [
+  'Braun Silk-expert Pro 5',
+  'Kodak Charmera Chaveiro',
+  'Hatch Restore 3',
+  'Hyperice Normatec 3',
+  'Dreame Pocket Pro',
+  'Ember Mug 2',
+])
+assert.equal(achadinhosProdutos.some((item) => item.nome === 'Braun Silk-expert Pro 5' && item.preco === 'EUA: US$ 349,99 · Brasil: R$ 4.039,90*' && /luz pulsada em casa, sem sair para a clínica/.test(item.detalhe || '')), true)
+assert.equal(achadinhosProdutos.some((item) => item.nome === 'Kodak Charmera Chaveiro' && item.preco === 'EUA: US$ 34,99 · Brasil: R$ 429,90' && /embalagem surpresa/.test(item.detalhe || '')), true)
+assert.equal(achadinhosProdutos.some((item) => item.nome === 'Hatch Restore 3' && item.preco === 'EUA: US$ 135,99 · Brasil: R$ 2.842*' && /nascer do sol/.test(item.detalhe || '') && /acordar sem susto/.test(item.detalhe || '')), true)
+assert.equal(achadinhosProdutos.some((item) => item.nome === 'Hyperice Normatec 3' && item.preco === 'EUA: US$ 799,00 · Brasil: R$ 8.521,50' && /depois do treino/.test(item.detalhe || '')), true)
+assert.equal(achadinhosProdutos.some((item) => item.nome === 'Dreame Pocket Pro' && item.preco === 'EUA: US$ 99,99 · Brasil: R$ 1.071,36*' && /cabe na mala/.test(item.detalhe || '')), true)
+assert.equal(achadinhosProdutos.some((item) => item.nome === 'Ember Mug 2' && item.preco === 'EUA: US$ 99,99 · Brasil: R$ 1.108*' && /primeiro ao último gole/.test(item.detalhe || '')), true)
+assert.match(readFileSync('src/render.js', 'utf8'), /Ver no Instagram/)
+assert.match(readFileSync('src/render.js', 'utf8'), /creditoRotulo/)
+assert.equal(JSON.stringify(achadinhosEua).toLowerCase().includes('passaporte'), false)
+assert.equal(JSON.stringify(achadinhosEua).toLowerCase().includes('localizador'), false)
 const turkeyLeg = viagem.dicasCompras.find((dica) => dica.id === 'turkey-leg-magic-kingdom')
 assert.equal(turkeyLeg.categoria, 'Comidinhas no Magic Kingdom')
 assert.equal(turkeyLeg.badge, 'Pedido do Tio Jeff')

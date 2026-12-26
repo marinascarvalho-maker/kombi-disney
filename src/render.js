@@ -969,6 +969,8 @@ function renderDicaCard(dica, state) {
   const tel = safeTel(dica.telefone)
   const mapsLabel = dica.maps_rotulo || 'Abrir no Google Maps'
   const mapsLabel2 = dica.maps_rotulo_2 || 'Abrir no Google Maps'
+  const instagramLabel = /instagram\.com\/p\//.test(instagram) ? 'Ver no Instagram' : 'Ver Reels no Instagram'
+  const creditoRotulo = /instagram\.com\/p\//.test(instagram) ? 'Post' : 'Vídeo'
   const fotos = renderDicaFotos(dica)
   return `<article class="card dica-card">
     <div class="dica-foto">
@@ -989,11 +991,11 @@ function renderDicaCard(dica, state) {
     ${renderDicaItens(dica, state)}
     ${renderJaComemos(dica, state)}
     <div class="dica-actions">
-      ${instagram ? `<a class="dica-btn instagram" href="${esc(instagram)}" target="_blank" rel="noopener noreferrer">Ver Reels no Instagram</a>` : ''}
+      ${instagram ? `<a class="dica-btn instagram" href="${esc(instagram)}" target="_blank" rel="noopener noreferrer">${esc(instagramLabel)}</a>` : ''}
       ${maps ? `<a class="dica-btn maps" href="${esc(maps)}" target="_blank" rel="noopener noreferrer">${esc(mapsLabel)}</a>` : ''}
       ${maps2 ? `<a class="dica-btn maps" href="${esc(maps2)}" target="_blank" rel="noopener noreferrer">${esc(mapsLabel2)}</a>` : ''}
     </div>
-    ${dica.credito ? `<p class="fine">Vídeo: ${esc(dica.credito)}</p>` : ''}
+    ${dica.credito ? `<p class="fine">${esc(creditoRotulo)}: ${esc(dica.credito)}</p>` : ''}
   </article>`
 }
 
