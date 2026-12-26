@@ -169,6 +169,10 @@
 }
 .looks-lightbox-nav span { font-weight: 800; color: #FFFFFF; }
 
+.wishlist-filtros {
+  position: static;
+  margin: 4px 0 10px;
+}
 .wishlist-contador { margin: 12px 0; }
 .wishlist-contador h2,
 .wishlist-form-card h2 {
