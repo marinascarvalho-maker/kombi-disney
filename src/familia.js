@@ -13,7 +13,7 @@ import { orlandoNow, orlandoWallToDate, tripPhase } from './lib/time.js'
 import { METEO_TTL, parseForecast, readMeteoCache, writeMeteoCache } from './lib/weather.js'
 import { clockLabel, pageTitle, renderApp, renderFatal } from './render.js'
 import { familiaPageTitle, looksTabButton, renderLooks, renderLooksLightbox } from './familia-looks.js'
-import { WISHLIST_PESSOAS, renderWishlist, wishlistTabButton } from './familia-wishlist.js'
+import { WISHLIST_PESSOAS, filtroWishlistOk, renderWishlist, wishlistTabButton } from './familia-wishlist.js'
 
 const VIEWS = ['hoje', 'lugares', 'chegar', 'lembretes', 'pessoas', 'casa', 'dicas', 'looks', 'wishlist']
 const MEMBROS = ['todos', 'marina', 'gama', 'malu', 'mila', 'celina']
@@ -64,6 +64,7 @@ const state = {
   wishlistExtra: [],
   wishlistNome: '',
   wishlistPessoa: 'Marina',
+  wishlistFilter: 'todos',
   menuOpen: false,
 }
 
@@ -177,7 +178,7 @@ function render({ force = false, anchorDays = false } = {}) {
   const wishSelStart = wishFocused ? wishNome.selectionStart : null
   const wishSelEnd = wishFocused ? wishNome.selectionEnd : null
   const wishPessoaFocused = document.activeElement?.id === 'wishlist-pessoa'
-  const key = [state.view, state.progGeral ? 1 : 0, state.dayIndex, state.lemTab, state.filter, state.chegarFilter, state.dicasFilter, state.personId, state.privado ? 1 : 0, state.looksMode, state.looksMember, state.looksFoto, state.comprasOpen ? 1 : 0].join('|')
+  const key = [state.view, state.progGeral ? 1 : 0, state.dayIndex, state.lemTab, state.filter, state.chegarFilter, state.dicasFilter, state.personId, state.privado ? 1 : 0, state.looksMode, state.looksMember, state.looksFoto, state.comprasOpen ? 1 : 0, state.wishlistFilter].join('|')
   const scroller = document.querySelector('.content')
   const keep = key === renderKey && scroller
   const y = keep || anchorDays ? scroller?.scrollTop || 0 : 0
@@ -385,7 +386,7 @@ function onClick(event) {
     event.preventDefault()
     return
   }
-  const target = event.target.closest('button[data-nav], button[data-day], [data-delta], [data-filter], [data-chegar-filter], [data-dicas-filter], [data-prog], [data-person], [data-done], [data-mala], [data-pdone], [data-dica-item], [data-dica-sabor], [data-lem], [data-ics], [data-install], [data-dismiss-install], [data-reload], [data-xl], [data-copy], [data-copy-endereco], [data-focus-place], [data-looks-mode], [data-looks-member], [data-looks-foto], [data-looks-foto-nav], [data-looks-close], [data-compra], [data-wishlist], [data-wishlist-remove], [data-menu-open], [data-menu-close]')
+  const target = event.target.closest('button[data-nav], button[data-day], [data-delta], [data-filter], [data-chegar-filter], [data-dicas-filter], [data-prog], [data-person], [data-done], [data-mala], [data-pdone], [data-dica-item], [data-dica-sabor], [data-lem], [data-ics], [data-install], [data-dismiss-install], [data-reload], [data-xl], [data-copy], [data-copy-endereco], [data-focus-place], [data-looks-mode], [data-looks-member], [data-looks-foto], [data-looks-foto-nav], [data-looks-close], [data-compra], [data-wishlist], [data-wishlist-remove], [data-wishlist-filter], [data-menu-open], [data-menu-close]')
   if (!target || !state.data) {
     if (target?.hasAttribute('data-reload')) location.reload()
     return
@@ -453,6 +454,12 @@ function onClick(event) {
   }
   if (target.dataset.wishlist) {
     toggleWishlist(target.dataset.wishlist)
+    return
+  }
+  if (target.dataset.wishlistFilter) {
+    state.view = 'wishlist'
+    state.wishlistFilter = filtroWishlistOk(target.dataset.wishlistFilter)
+    render({ force: true })
     return
   }
   if (target.dataset.nav) {
@@ -866,6 +873,8 @@ async function boot() {
     if (modo === 'membro' || modo === 'dia') state.looksMode = modo
     const membro = params.get('membro')
     if (MEMBROS.includes(membro)) state.looksMember = membro
+    const wishlistPessoa = params.get('wishlist')
+    if (wishlistPessoa) state.wishlistFilter = filtroWishlistOk(wishlistPessoa)
     const today = orlandoNow(state.now).iso
     state.dayIndex = focusDay(state.data, today)
     const dia = params.get('dia')

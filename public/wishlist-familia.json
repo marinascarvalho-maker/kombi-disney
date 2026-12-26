@@ -1,6 +1,6 @@
 {
   "titulo": "Wishlist de Compras",
-  "atualizado_em": "2026-12-24",
+  "atualizado_em": "2026-12-26",
   "pessoas": ["Marina", "Gama", "Malu", "Mila", "Celina", "Geral"],
   "itens": [
     {
@@ -12,6 +12,24 @@
       "id": "mochila-gama",
       "item": "Mochila",
       "pessoa": "Gama"
+    },
+    {
+      "id": "camisa-burberry-gama",
+      "item": "Camisa Burberry (Principalmente Branca de Botão)",
+      "pessoa": "Gama",
+      "detalhe": "Sempre olhar as camisas da Burberry. Prioridade para uma camisa branca de botão para substituir a dele, que está desgastada na axila."
+    },
+    {
+      "id": "camisas-lisas-gama",
+      "item": "Camisas Lisas em Tecidos Diferenciados",
+      "pessoa": "Gama",
+      "detalhe": "Como ele já tem muitas camisas, procurar apenas peças lisas com tecidos super diferenciados."
+    },
+    {
+      "id": "camisas-polo-gama",
+      "item": "Camisas Polo (Conferir Cores Antes)",
+      "pessoa": "Gama",
+      "detalhe": "Conferir as fotos das cores que ele já tem, que a Marina vai enviar para catalogar, para não repetir."
     },
     {
       "id": "birken-mila",

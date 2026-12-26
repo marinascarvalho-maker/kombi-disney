@@ -8,6 +8,7 @@ import { attendance, findIconFile } from '../src/lib/people.js'
 import { fillRoute, ingressoLabel, safeMailto, safeTel, statusLabel, titleCasePt } from '../src/lib/text.js'
 import { countdownLabel, formatLong, fortalezaNow, orlandoNow, orlandoWallToDate, tripPhase } from '../src/lib/time.js'
 import { renderLooks } from '../src/familia-looks.js'
+import { renderWishlist } from '../src/familia-wishlist.js'
 
 const viagem = JSON.parse(readFileSync('public/viagem.json', 'utf8'))
 const chegar = JSON.parse(readFileSync('public/como-chegar.json', 'utf8'))
@@ -505,13 +506,35 @@ assert.deepEqual(
   [
     ['Computador', 'Marina'],
     ['Mochila', 'Gama'],
+    ['Camisa Burberry (Principalmente Branca de Botão)', 'Gama'],
+    ['Camisas Lisas em Tecidos Diferenciados', 'Gama'],
+    ['Camisas Polo (Conferir Cores Antes)', 'Gama'],
     ['Birken?', 'Mila'],
     ['Mochila', 'Celina'],
     ['Camisa / Suéter Ralph Lauren', 'Malu'],
   ],
 )
+assert.match(wishlistFamilia.itens.find((item) => item.id === 'camisa-burberry-gama').detalhe, /branca de botão/)
+assert.match(wishlistFamilia.itens.find((item) => item.id === 'camisa-burberry-gama').detalhe, /desgastada na axila/)
+assert.match(wishlistFamilia.itens.find((item) => item.id === 'camisas-lisas-gama').detalhe, /tecidos super diferenciados/)
+assert.match(wishlistFamilia.itens.find((item) => item.id === 'camisas-polo-gama').detalhe, /Marina vai enviar para catalogar/)
+const wishlistHtml = renderWishlist({ wishlist: wishlistFamilia })
+assert.match(wishlistHtml, /Camisa Burberry \(Principalmente Branca de Botão\)/)
+assert.match(wishlistHtml, /Camisas Lisas em Tecidos Diferenciados/)
+assert.match(wishlistHtml, /Camisas Polo \(Conferir Cores Antes\)/)
+assert.match(wishlistHtml, /data-wishlist-filter="Gama"/)
+assert.match(wishlistHtml, /Filtrar Por Membro/)
+const wishlistGamaHtml = renderWishlist({ wishlist: wishlistFamilia, wishlistFilter: 'Gama' })
+assert.match(wishlistGamaHtml, /Camisa Burberry \(Principalmente Branca de Botão\)/)
+assert.match(wishlistGamaHtml, /Camisas Lisas em Tecidos Diferenciados/)
+assert.match(wishlistGamaHtml, /Camisas Polo \(Conferir Cores Antes\)/)
+assert.match(wishlistGamaHtml, /<h3>Gama<\/h3>/)
+assert.equal(wishlistGamaHtml.includes('<h3>Marina</h3>'), false)
+assert.equal(wishlistGamaHtml.includes('Computador'), false)
+assert.equal(wishlistGamaHtml.includes('Birken?'), false)
 assert.match(readFileSync('src/familia.js', 'utf8'), /wishlist-familia\.json/)
 assert.match(readFileSync('src/familia.js', 'utf8'), /data-nav="wishlist"/)
+assert.match(readFileSync('src/familia.js', 'utf8'), /data-wishlist-filter/)
 assert.match(readFileSync('src/familia-wishlist.js', 'utf8'), /Wishlist de Compras/)
 assert.match(readFileSync('src/familia-wishlist.js', 'utf8'), /Adicionar Novo Item/)
 assert.match(readFileSync('src/familia-wishlist.js', 'utf8'), /kombi-familia-wishlist-feitos|wishlistDone/)
