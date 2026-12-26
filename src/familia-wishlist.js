@@ -1,4 +1,4 @@
-import { asset, esc } from './lib/text.js'
+import { asset, esc, safeUrl } from './lib/text.js'
 
 export const WISHLIST_PESSOAS = ['Marina', 'Gama', 'Malu', 'Mila', 'Celina', 'Geral']
 export const WISHLIST_FILTROS = ['todos', ...WISHLIST_PESSOAS]
@@ -25,8 +25,20 @@ const FALLBACK_ITENS = [
     detalhe: 'Conferir as fotos das cores que ele já tem, que a Marina vai enviar para catalogar, para não repetir.',
   },
   { id: 'birken-mila', item: 'Birken?', pessoa: 'Mila' },
+  {
+    id: 'daise-mystery-charm-mila',
+    item: 'DAISE Mystery Charm Bracelet with Beauty Micro Minis',
+    pessoa: 'Mila',
+    detalhe: 'Pulseira / Chaveiro com Mini Produtos de Beleza. Loja: Walmart (e Ulta online). Preço estimado: ~US$ 10 cada (US$ 9,97–9,99). Blind box em formato de bolinha que abre ao meio com pulseira/chaveiro lilás + 4 mini produtos de beleza de verdade (mini lip balm em formato de sorvete, mini body butter, mini perfume sólido em flor e mini body scrub) e pingentes. São 4 versões colecionáveis (romã, melancia, abacaxi e cereja) — esgota rápido no Walmart! Reel de referência (@trendyfavefinds): https://www.instagram.com/reel/DgqNo1Lh1se/. Compra no Walmart: https://www.walmart.com/ip/DAISE-Mystery-Charm-Bracelet-with-Real-Beauty-Micro-Minis-9-3-g-0-3-oz/20029763132. Compra na Ulta online: https://www.ulta.com/p/mystery-charm-bracelet-with-beauty-micro-minis-pimprod2062859',
+  },
   { id: 'mochila-celina', item: 'Mochila', pessoa: 'Celina' },
   { id: 'ralph-lauren-malu', item: 'Camisa / Suéter Ralph Lauren', pessoa: 'Malu' },
+  {
+    id: 'daise-mystery-charm-malu',
+    item: 'DAISE Mystery Charm Bracelet with Beauty Micro Minis',
+    pessoa: 'Malu',
+    detalhe: 'Pulseira / Chaveiro com Mini Produtos de Beleza. Loja: Walmart (e Ulta online). Preço estimado: ~US$ 10 cada (US$ 9,97–9,99). Blind box em formato de bolinha que abre ao meio com pulseira/chaveiro lilás + 4 mini produtos de beleza de verdade (mini lip balm em formato de sorvete, mini body butter, mini perfume sólido em flor e mini body scrub) e pingentes. São 4 versões colecionáveis (romã, melancia, abacaxi e cereja) — esgota rápido no Walmart! Reel de referência (@trendyfavefinds): https://www.instagram.com/reel/DgqNo1Lh1se/. Compra no Walmart: https://www.walmart.com/ip/DAISE-Mystery-Charm-Bracelet-with-Real-Beauty-Micro-Minis-9-3-g-0-3-oz/20029763132. Compra na Ulta online: https://www.ulta.com/p/mystery-charm-bracelet-with-beauty-micro-minis-pimprod2062859',
+  },
 ]
 
 function pessoaOk(value) {
@@ -42,7 +54,7 @@ function itemOk(entry) {
   const id = String(entry.id || '').trim()
   const item = String(entry.item || '').trim()
   if (!id || !item) return null
-  const detalhe = String(entry.detalhe || '').trim().slice(0, 240)
+  const detalhe = String(entry.detalhe || '').trim().slice(0, 900)
   return {
     id,
     item: item.slice(0, 80),
@@ -62,6 +74,30 @@ export function itensWishlist(state) {
 
 export function wishlistMarcada(state, id) {
   return Boolean(state.wishlistDone?.has(id))
+}
+
+function linksDoDetalhe(detalhe) {
+  const found = String(detalhe || '').match(/https:\/\/[^\s)]+/g) || []
+  const seen = new Set()
+  return found.map((raw) => safeUrl(raw.replace(/[.,;]+$/, ''))).filter((href) => {
+    if (!href || seen.has(href)) return false
+    seen.add(href)
+    return true
+  })
+}
+
+function rotuloLink(href) {
+  if (href.includes('instagram.com')) return 'Ver Reel no Instagram'
+  if (href.includes('walmart.com')) return 'Comprar no Walmart'
+  if (href.includes('ulta.com')) return 'Comprar na Ulta'
+  return 'Abrir Link'
+}
+
+function textoSemLinks(detalhe) {
+  return String(detalhe || '')
+    .replace(/\s*(Reel de referência \(@trendyfavefinds\):|Compra no Walmart:|Compra na Ulta online:)\s*https:\/\/\S+/gi, '')
+    .replace(/\s+/g, ' ')
+    .trim()
 }
 
 function renderFiltros(state, itens) {
@@ -91,7 +127,11 @@ export function renderWishlist(state) {
       const remove = entry.manual
         ? `<button type="button" class="wishlist-remove" data-wishlist-remove="${esc(entry.id)}">Remover</button>`
         : ''
-      const detalhe = entry.detalhe || entry.pessoa
+      const detalhe = textoSemLinks(entry.detalhe) || entry.pessoa
+      const links = linksDoDetalhe(entry.detalhe)
+      const linksHtml = links.length
+        ? `<div class="wishlist-links">${links.map((href) => `<a class="wishlist-link" href="${esc(href)}" target="_blank" rel="noopener">${esc(rotuloLink(href))}</a>`).join('')}</div>`
+        : ''
       return `<div class="wishlist-row">
         <button type="button" class="dica-item${on ? ' is-on' : ''}" data-wishlist="${esc(entry.id)}" aria-pressed="${on ? 'true' : 'false'}">
           <span class="box" aria-hidden="true">${on ? '✓' : ''}</span>
@@ -101,6 +141,7 @@ export function renderWishlist(state) {
           </span>
         </button>
         ${remove}
+        ${linksHtml}
       </div>`
     }).join('')
     return `<section class="dica-grupo wishlist-grupo">
