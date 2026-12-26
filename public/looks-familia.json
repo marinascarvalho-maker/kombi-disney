@@ -1,6 +1,6 @@
 {
   "titulo": "Looks da Família",
-  "atualizado_em": "2026-12-24",
+  "atualizado_em": "2026-12-25",
   "membros": [
     {
       "id": "marina",
@@ -38,39 +38,49 @@
       "data": "2026-12-26",
       "looks": {
         "marina": {
-          "status": "A Separar",
+          "status": "Definido",
           "pecas": "Casaco / Moletom Preto oficial da viagem (P) + look confortável de voo",
           "notas": "Fardinha preta da viagem no embarque. Separar peças folgadas para o voo longo.",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/todos-2026-12-26-camisa-preta.jpg"
+          ]
         },
         "gama": {
-          "status": "A Separar",
+          "status": "Definido",
           "pecas": "Casaco / Moletom Preto oficial da viagem (G) + look confortável de voo",
           "notas": "Fardinha preta da viagem no embarque. Separar peças folgadas para o voo longo.",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/todos-2026-12-26-camisa-preta.jpg"
+          ]
         },
         "malu": {
-          "status": "A Definir",
+          "status": "Definido",
           "pecas": "",
-          "notas": "Embarque ainda sem foto etiquetada. O casaco / moletom preto oficial da viagem (14) continua como referência para separar.",
+          "notas": "O casaco / moletom preto oficial da viagem (14) continua como referência para separar.",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/todos-2026-12-26-camisa-preta.jpg"
+          ]
         },
         "mila": {
-          "status": "A Definir",
+          "status": "Definido",
           "pecas": "",
-          "notas": "Embarque ainda sem foto etiquetada. O casaco / moletom preto oficial da viagem (12) continua como referência para separar.",
+          "notas": "O casaco / moletom preto oficial da viagem (12) continua como referência para separar.",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/todos-2026-12-26-camisa-preta.jpg"
+          ]
         },
         "celina": {
-          "status": "A Definir",
+          "status": "Definido",
           "pecas": "",
-          "notas": "Embarque ainda sem foto etiquetada. O casaco / moletom preto oficial da viagem (6) continua como referência. Pele sensível: conferir se o casaco / moletom é macio.",
+          "notas": "O casaco / moletom preto oficial da viagem (6) continua como referência. Pele sensível: conferir se o casaco / moletom é macio.",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/todos-2026-12-26-camisa-preta.jpg"
+          ]
         }
       }
     },
@@ -78,18 +88,22 @@
       "data": "2026-12-27",
       "looks": {
         "marina": {
-          "status": "A Separar",
-          "pecas": "",
-          "notas": "Look ainda para separar.",
+          "status": "Definido",
+          "pecas": "Jaqueta vinho matelassê, suéter cinza de gola alta e calça marrom.",
+          "notas": "",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/marina-2026-12-27.jpg"
+          ]
         },
         "gama": {
-          "status": "A Separar",
-          "pecas": "",
-          "notas": "Look ainda para separar.",
+          "status": "Definido",
+          "pecas": "Camisa manga longa raglan vermelha e off-white, calça azul-marinho e jeans.",
+          "notas": "",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/gama-2026-12-27.jpg"
+          ]
         },
         "malu": {
           "status": "Definido",
@@ -126,18 +140,22 @@
       "data": "2026-12-28",
       "looks": {
         "marina": {
-          "status": "A Separar",
-          "pecas": "Camisa Conforto Off-White com ribana vermelha oficial da viagem (P), inicial M / Mickey",
+          "status": "Definido",
+          "pecas": "Camiseta off-white listrada de preto com gola/punhos vermelhos do Mickey, calça preta e cintos vinho/caramelo.",
           "notas": "Look combinado do Magic Kingdom: off-white com vermelho.",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/marina-2026-12-28.jpg"
+          ]
         },
         "gama": {
-          "status": "A Separar",
-          "pecas": "Camisa Conforto Off-White com ribana vermelha oficial da viagem (G), inicial GF / Mickey",
+          "status": "Definido",
+          "pecas": "Camisa Conforto oficial off-white com ribana vermelha do Mickey.",
           "notas": "Look combinado do Magic Kingdom: off-white com vermelho.",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/gama-2026-12-28.jpg"
+          ]
         },
         "malu": {
           "status": "Definido",
@@ -173,18 +191,22 @@
       "data": "2026-12-29",
       "looks": {
         "marina": {
-          "status": "A Separar",
-          "pecas": "",
-          "notas": "Look ainda para separar.",
+          "status": "Definido",
+          "pecas": "Calça jeans azul, cinto vinho e echarpe/cardigã off-white com faixa rosa.",
+          "notas": "",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/marina-2026-12-29.jpg"
+          ]
         },
         "gama": {
-          "status": "A Separar",
-          "pecas": "",
-          "notas": "Look ainda para separar.",
+          "status": "Definido",
+          "pecas": "Suéter vinho listrado de botões Abercrombie, calça jeans azul e cinto caramelo.",
+          "notas": "",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/gama-2026-12-29.jpg"
+          ]
         },
         "malu": {
           "status": "Em Montagem",
@@ -221,18 +243,22 @@
       "data": "2026-12-30",
       "looks": {
         "marina": {
-          "status": "A Separar",
-          "pecas": "",
-          "notas": "Look do dia pras fotos em família das 13h00 às 14h00: Todos de Preto — Look da Viagem. Look ainda para separar.",
+          "status": "Definido",
+          "pecas": "Suéter de tricô listrado colorido azul, pink, off-white e verde-água com calça jeans azul.",
+          "notas": "Look do dia pras fotos em família das 13h00 às 14h00: Todos de Preto — Look da Viagem.",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/marina-2026-12-30.jpg"
+          ]
         },
         "gama": {
-          "status": "A Separar",
-          "pecas": "",
-          "notas": "Look do dia pras fotos em família das 13h00 às 14h00: Todos de Preto — Look da Viagem. Look ainda para separar.",
+          "status": "Definido",
+          "pecas": "Camiseta cinza-clara mescla com bolso e bermuda jeans azul.",
+          "notas": "Look do dia pras fotos em família das 13h00 às 14h00: Todos de Preto — Look da Viagem.",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/gama-2026-12-30.jpg"
+          ]
         },
         "malu": {
           "status": "Definido",
@@ -267,18 +293,22 @@
       "data": "2026-12-31",
       "looks": {
         "marina": {
-          "status": "A Separar",
-          "pecas": "",
+          "status": "Definido",
+          "pecas": "Colete de tricô vazado verde-menta e short/saia branca.",
           "notas": "Noite fria no Réveillon / The Lights Fest. Levar camada térmica.",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/marina-2026-12-31.jpg"
+          ]
         },
         "gama": {
-          "status": "A Separar",
-          "pecas": "",
+          "status": "Definido",
+          "pecas": "Suéter bege/cinza BOSS e calça jeans azul.",
           "notas": "Noite fria no Réveillon / The Lights Fest. Levar camada térmica.",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/gama-2026-12-31.jpg"
+          ]
         },
         "malu": {
           "status": "Definido",
@@ -313,18 +343,22 @@
       "data": "2027-01-01",
       "looks": {
         "marina": {
-          "status": "A Separar",
-          "pecas": "",
-          "notas": "Look ainda para separar.",
+          "status": "Definido",
+          "pecas": "Suéter azul-claro de tricô trançado, cinto fino marrom e calça mostarda.",
+          "notas": "",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/marina-2027-01-01.jpg"
+          ]
         },
         "gama": {
-          "status": "A Separar",
-          "pecas": "",
-          "notas": "Look ainda para separar.",
+          "status": "Definido",
+          "pecas": "Camiseta off-white canelada e jeans azul-escuro.",
+          "notas": "",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/gama-2027-01-01.jpg"
+          ]
         },
         "malu": {
           "status": "Definido",
@@ -360,18 +394,22 @@
       "data": "2027-01-02",
       "looks": {
         "marina": {
-          "status": "A Separar",
-          "pecas": "",
+          "status": "Definido",
+          "pecas": "Colete rosa de tricô com corações vermelhos, blusa vermelha de tricô e calça branca — legenda \"02 m Minnion\".",
           "notas": "Café do Grinch pela manhã (tema natalino opcional) + Islands of Adventure.",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/marina-2027-01-02.jpg"
+          ]
         },
         "gama": {
-          "status": "A Separar",
-          "pecas": "",
+          "status": "Definido",
+          "pecas": "Suéter cinza-claro com listras pretas horizontais e jeans azul — legenda \"02 gf minino\".",
           "notas": "Café do Grinch pela manhã (tema natalino opcional) + Islands of Adventure.",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/gama-2027-01-02.jpg"
+          ]
         },
         "malu": {
           "status": "Definido",
@@ -407,18 +445,22 @@
       "data": "2027-01-03",
       "looks": {
         "marina": {
-          "status": "A Separar",
-          "pecas": "",
-          "notas": "Look ainda para separar.",
+          "status": "Definido",
+          "pecas": "Suéter vinho bordado \"Rasen\" e calça bege/caqui — legenda \"03 m harry\".",
+          "notas": "",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/marina-2027-01-03.jpg"
+          ]
         },
         "gama": {
-          "status": "A Separar",
-          "pecas": "",
-          "notas": "Look ainda para separar.",
+          "status": "Definido",
+          "pecas": "Camiseta azul-marinho de listras finas brancas Abercrombie e jeans azul — legenda \"03 gf harry\".",
+          "notas": "",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/gama-2027-01-03.jpg"
+          ]
         },
         "malu": {
           "status": "Em Montagem",
@@ -457,18 +499,22 @@
       "data": "2027-01-04",
       "looks": {
         "marina": {
-          "status": "A Separar",
-          "pecas": "Pijama oficial do Mickey pela manhã: Pijama Inglês M + Short XGG",
+          "status": "Definido",
+          "pecas": "Pijama oficial do Mickey pela manhã: Pijama Inglês M + Short XGG. Suéter preto de listras brancas horizontais e jeans azul.",
           "notas": "Café da Manhã Privado com Mickey e Minnie em Casa.",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/marina-2027-01-04.jpg"
+          ]
         },
         "gama": {
-          "status": "A Separar",
-          "pecas": "Pijama oficial do Mickey pela manhã: Pijama Conforto GG + Short XGG",
+          "status": "Definido",
+          "pecas": "Pijama oficial do Mickey pela manhã: Pijama Conforto GG + Short XGG. Camiseta/blusa cinza-escura lisa e jeans azul.",
           "notas": "Café da Manhã Privado com Mickey e Minnie em Casa.",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/gama-2027-01-04.jpg"
+          ]
         },
         "malu": {
           "status": "Definido",
@@ -507,18 +553,24 @@
       "data": "2027-01-05",
       "looks": {
         "marina": {
-          "status": "A Separar",
-          "pecas": "",
-          "notas": "Look ainda para separar.",
+          "status": "Definido",
+          "pecas": "Dia: blusa preta matelassê com lateral cinza e calça cinza canelada. Jollywood: camiseta do Woody Toy Story e jeans azul.",
+          "notas": "",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/marina-2027-01-05-dia.jpg",
+            "looks/marina-2027-01-05-jolly.jpg"
+          ]
         },
         "gama": {
-          "status": "A Separar",
-          "pecas": "",
-          "notas": "Look ainda para separar.",
+          "status": "Definido",
+          "pecas": "Dia: camiseta cinza mescla lisa e jeans azul. Jollywood: camiseta do Buzz Lightyear Toy Story e jeans azul.",
+          "notas": "",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/gama-2027-01-05-dia.jpg",
+            "looks/gama-2027-01-05-jolly.jpg"
+          ]
         },
         "malu": {
           "status": "Em Montagem",
@@ -557,18 +609,22 @@
       "data": "2027-01-06",
       "looks": {
         "marina": {
-          "status": "A Separar",
-          "pecas": "",
-          "notas": "Look ainda para separar.",
+          "status": "Definido",
+          "pecas": "Suéter preto com logo branco, camisa listrada azul e branca e calça caqui.",
+          "notas": "",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/marina-2027-01-06.jpg"
+          ]
         },
         "gama": {
-          "status": "A Separar",
-          "pecas": "",
-          "notas": "Look ainda para separar.",
+          "status": "Definido",
+          "pecas": "Suéter azul-marinho de listras horizontais cinza e jeans azul.",
+          "notas": "",
           "pendencias": [],
-          "fotos": []
+          "fotos": [
+            "looks/gama-2027-01-06.jpg"
+          ]
         },
         "malu": {
           "status": "Definido",
@@ -711,6 +767,33 @@
           "pecas": "Conjunto off-white com mini corações vermelhos: camiseta oversized + shorts.",
           "fotos": [
             "looks/sem-dona-casa-confortavel-conjunto-coracoes.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gama",
+      "titulo": "Gama",
+      "itens": [
+        {
+          "titulo": "Camisetas Extras",
+          "pecas": "Duas camisetas extras: verde-acinzentada e vinho.",
+          "fotos": [
+            "looks/gama-extra-1.jpg"
+          ]
+        },
+        {
+          "titulo": "Peças Extras",
+          "pecas": "Peças extras: calça/bermuda preta, short preto e camiseta azul-marinho.",
+          "fotos": [
+            "looks/gama-extra-2.jpg"
+          ]
+        },
+        {
+          "titulo": "Camisetas Manga Curta",
+          "pecas": "Três camisetas manga curta extras: azul-marinho BOSS, cinza-escura e verde-clara Ricardo Almeida.",
+          "fotos": [
+            "looks/gama-extra-3-curta.jpg"
           ]
         }
       ]
