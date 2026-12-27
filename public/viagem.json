@@ -4359,6 +4359,51 @@
      ]
     }
    ]
+  },
+  {
+   "id": "dollar-tree-dupes-maquiagem",
+   "categoria": "Compras e Lembrancinhas",
+   "badge": "6 Achadinhos",
+   "titulo": "Dupes da Sephora na Dollar Tree",
+   "loja": "Dollar Tree",
+   "resumo": "Post da @by.priscilasena com 6 achadinhos de maquiagem na Dollar Tree, apresentados como alternativas mais econômicas a produtos da Sephora: Rhode, Kylie Cosmetics, Milk Makeup, Drunk Elephant, Anastasia Beverly Hills e Maybelline. As fórmulas e os resultados podem ser diferentes.",
+   "instagram": "https://www.instagram.com/p/DhGBrftmxXm/",
+   "credito": "@by.priscilasena",
+   "imagem": "./dicas/dollar-tree-dupes-maquiagem.jpg",
+   "dicas_praticas": [
+    "As fórmulas e os resultados podem ser diferentes dos produtos de referência."
+   ],
+   "itens": [
+    {
+     "grupo": "Maquiagem",
+     "produtos": [
+      {
+       "nome": "Marie Claire Contour Stick",
+       "detalhe": "Comparado ao Rhode Pocket Blush; tom Warm Brown. Embalagens parecidas, funções diferentes."
+      },
+      {
+       "nome": "b.pure Lip Contour Kit",
+       "detalhe": "Comparado ao Kylie Cosmetics Lip Kit. Batom líquido brilhante e lápis de contorno; o da Kylie é líquido matte."
+      },
+      {
+       "nome": "b.pure Lip & Cheek Jelly Tint",
+       "detalhe": "Comparado ao Milk Makeup Cooling Water Jelly Tint. Para lábios e bochechas, com ácido hialurônico; tons Plum e Pink."
+      },
+      {
+       "nome": "Le Mercerie Perfect Cover Bronzer Drops",
+       "detalhe": "Comparado ao Drunk Elephant D-Bronzi Drops; 30 ml."
+      },
+      {
+       "nome": "Marie Claire Dual-Ended Brow Pencil",
+       "detalhe": "Comparado ao Anastasia Beverly Hills Brow Wiz. Lápis de sobrancelha com escovinha; tom Soft Brown."
+      },
+      {
+       "nome": "Beauty Intuition Plumping & Lengthening",
+       "detalhe": "Comparadas à Maybelline Lash Sensational Sky High. Versões para volume e alongamento, cor Matte Black."
+      }
+     ]
+    }
+   ]
   }
  ],
  "compras": {
