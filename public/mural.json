@@ -1,0 +1,196 @@
+{
+  "titulo": "Mural de Fotos e Diário de Viagem",
+  "atualizado_em": "2026-12-27",
+  "como_alimentar": "Para cada dia, acrescente em fotos os arquivos marcados com coração pela Marina (arquivo, legenda opcional). Preencha video.arquivo com o mini vídeo do dia e diario.texto com o relato. Os arquivos ficam em public/mural/acervo/.",
+  "acervo": {
+    "fotos": 26,
+    "videos": 1,
+    "desde": "2026-12-26",
+    "pasta": "mural/acervo",
+    "manifesto": "mural/acervo/manifest.json"
+  },
+  "dias": [
+    {
+      "data": "2026-12-26",
+      "fotos": [],
+      "video": {
+        "arquivo": "",
+        "titulo": "",
+        "legenda": "",
+        "poster": ""
+      },
+      "diario": {
+        "titulo": "",
+        "texto": ""
+      }
+    },
+    {
+      "data": "2026-12-27",
+      "fotos": [],
+      "video": {
+        "arquivo": "",
+        "titulo": "",
+        "legenda": "",
+        "poster": ""
+      },
+      "diario": {
+        "titulo": "",
+        "texto": ""
+      }
+    },
+    {
+      "data": "2026-12-28",
+      "fotos": [],
+      "video": {
+        "arquivo": "",
+        "titulo": "",
+        "legenda": "",
+        "poster": ""
+      },
+      "diario": {
+        "titulo": "",
+        "texto": ""
+      }
+    },
+    {
+      "data": "2026-12-29",
+      "fotos": [],
+      "video": {
+        "arquivo": "",
+        "titulo": "",
+        "legenda": "",
+        "poster": ""
+      },
+      "diario": {
+        "titulo": "",
+        "texto": ""
+      }
+    },
+    {
+      "data": "2026-12-30",
+      "fotos": [],
+      "video": {
+        "arquivo": "",
+        "titulo": "",
+        "legenda": "",
+        "poster": ""
+      },
+      "diario": {
+        "titulo": "",
+        "texto": ""
+      }
+    },
+    {
+      "data": "2026-12-31",
+      "fotos": [],
+      "video": {
+        "arquivo": "",
+        "titulo": "",
+        "legenda": "",
+        "poster": ""
+      },
+      "diario": {
+        "titulo": "",
+        "texto": ""
+      }
+    },
+    {
+      "data": "2027-01-01",
+      "fotos": [],
+      "video": {
+        "arquivo": "",
+        "titulo": "",
+        "legenda": "",
+        "poster": ""
+      },
+      "diario": {
+        "titulo": "",
+        "texto": ""
+      }
+    },
+    {
+      "data": "2027-01-02",
+      "fotos": [],
+      "video": {
+        "arquivo": "",
+        "titulo": "",
+        "legenda": "",
+        "poster": ""
+      },
+      "diario": {
+        "titulo": "",
+        "texto": ""
+      }
+    },
+    {
+      "data": "2027-01-03",
+      "fotos": [],
+      "video": {
+        "arquivo": "",
+        "titulo": "",
+        "legenda": "",
+        "poster": ""
+      },
+      "diario": {
+        "titulo": "",
+        "texto": ""
+      }
+    },
+    {
+      "data": "2027-01-04",
+      "fotos": [],
+      "video": {
+        "arquivo": "",
+        "titulo": "",
+        "legenda": "",
+        "poster": ""
+      },
+      "diario": {
+        "titulo": "",
+        "texto": ""
+      }
+    },
+    {
+      "data": "2027-01-05",
+      "fotos": [],
+      "video": {
+        "arquivo": "",
+        "titulo": "",
+        "legenda": "",
+        "poster": ""
+      },
+      "diario": {
+        "titulo": "",
+        "texto": ""
+      }
+    },
+    {
+      "data": "2027-01-06",
+      "fotos": [],
+      "video": {
+        "arquivo": "",
+        "titulo": "",
+        "legenda": "",
+        "poster": ""
+      },
+      "diario": {
+        "titulo": "",
+        "texto": ""
+      }
+    },
+    {
+      "data": "2027-01-07",
+      "fotos": [],
+      "video": {
+        "arquivo": "",
+        "titulo": "",
+        "legenda": "",
+        "poster": ""
+      },
+      "diario": {
+        "titulo": "",
+        "texto": ""
+      }
+    }
+  ]
+}

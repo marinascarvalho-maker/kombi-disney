@@ -1065,6 +1065,109 @@ details.fonte summary { min-height: 44px; display: flex; align-items: center; fo
   .hero { padding: 12px; }
   .hero h1 { font-size: 1.7rem; }
 }
+.mural-lede { margin: 0 0 6px; }
+.mural-acervo { margin: 0 0 10px; }
+.mural-filtros { position: static; margin-bottom: 8px; }
+.mural-dia { margin: 8px 0 18px; }
+.mural-dia-head h2 {
+  font-family: Fredoka, Nunito, sans-serif;
+  font-size: 1.35rem;
+  margin: 0 0 4px;
+}
+.mural-vazio p { margin: 0; }
+.mural-grade {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.mural-foto-card { margin: 0; }
+.mural-foto {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--line);
+  background: var(--soft);
+  border-radius: 16px;
+  overflow: hidden;
+}
+.mural-foto img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+.mural-foto-card figcaption {
+  margin: 6px 2px 0;
+  font-size: 0.88rem;
+  color: var(--muted);
+  font-weight: 700;
+}
+.mural-video h3, .mural-diario h3 {
+  margin: 0 0 8px;
+  font-family: Fredoka, Nunito, sans-serif;
+  font-size: 1.1rem;
+}
+.mural-video video {
+  display: block;
+  width: 100%;
+  max-height: 360px;
+  background: #000000;
+  border-radius: 16px;
+}
+.mural-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: rgb(0 0 0 / 94%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: calc(16px + env(safe-area-inset-top)) 16px calc(16px + env(safe-area-inset-bottom));
+}
+.mural-lightbox img {
+  max-width: min(100%, 560px);
+  max-height: calc(100vh - 96px);
+  max-height: calc(100dvh - 96px);
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 16px;
+}
+.mural-lightbox-close {
+  align-self: flex-end;
+  margin-bottom: 10px;
+  border: 0;
+  background: var(--amarelo);
+  color: var(--ink);
+  border-radius: 999px;
+  min-height: 44px;
+  padding: 8px 16px;
+  font-weight: 800;
+}
+.mural-lightbox-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+.mural-lightbox-nav button {
+  border: 0;
+  background: var(--card);
+  color: var(--ink);
+  border-radius: 999px;
+  min-height: 44px;
+  padding: 8px 14px;
+  font-weight: 800;
+}
+.mural-lightbox-nav span { font-weight: 800; color: #FFFFFF; }
+@media (min-width: 560px) {
+  .mural-grade { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .mural-foto img { height: 170px; }
+}
+
 @media (min-width: 768px) {
   :root { --app-max: 560px; }
   html, body { background: var(--soft); }

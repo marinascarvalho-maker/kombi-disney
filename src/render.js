@@ -4,6 +4,7 @@ import { attendance, findIconFile } from './lib/people.js'
 import { asset, cap, esc, fillRoute, ingressoLabel, joinNames, safeIcon, safeMailto, safeTel, safeUrl, stableId, statusClass, statusLabel, titleCasePt } from './lib/text.js'
 import { countdownLabel, formatLong, formatTemp, fortalezaNow, orlandoNow, reminderUrgency, tripPhase, URGENCY_LABEL } from './lib/time.js'
 import { wmo } from './lib/weather.js'
+import { renderMural } from './mural.js'
 
 const LOGO = 'logo/logo-kombi-disney-v1-transparente.png'
 
@@ -27,6 +28,7 @@ const FALLBACK = [
 ]
 const TABS = [
   ['hoje', 'Hoje', STICK.feliz],
+  ['mural', 'Mural', STICK.coracao],
   ['dicas', 'Dicas', 'icons/mickey/brilho.png'],
   ['lugares', 'Lugares', STICK.estrela],
   ['chegar', 'Como Chegar', 'icons/mickey/mickey-bone-oculos.png'],
@@ -135,6 +137,7 @@ export function pageTitle(state) {
   if (state.view === 'pessoas') return 'A Turma · Kombi Disney'
   if (state.view === 'casa') return 'Casa · Kombi Disney'
   if (state.view === 'dicas') return 'Dicas da Viagem · Kombi Disney'
+  if (state.view === 'mural') return 'Mural de Fotos e Diário de Viagem · Kombi Disney'
   if (state.view === 'hoje' && state.progGeral) return 'Programação Geral · Kombi Disney'
   if (c.phase.phase === 'antes') return `${titleCasePt(countdownLabel(c.phase.faltam))} · Kombi Disney`
   if (c.phase.phase === 'depois') return 'Viagem Concluída · Kombi Disney'
@@ -1319,6 +1322,7 @@ function renderView(state, c) {
   if (state.view === 'pessoas') return renderPeople(state, c)
   if (state.view === 'casa') return renderCasa(state)
   if (state.view === 'dicas') return renderDicasCompras(state)
+  if (state.view === 'mural') return renderMural(state)
   return renderHoje(state, c)
 }
 
