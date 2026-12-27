@@ -11,10 +11,16 @@ import { bindAppHeight } from './lib/viewport.js'
 import { orlandoNow, orlandoWallToDate, tripPhase } from './lib/time.js'
 import { METEO_TTL, parseForecast, readMeteoCache, writeMeteoCache } from './lib/weather.js'
 import { clockLabel, pageTitle, renderApp, renderFatal } from './render.js'
+import { renderMuralLightbox } from './mural.js'
 
-const VIEWS = ['hoje', 'lugares', 'chegar', 'lembretes', 'pessoas', 'casa', 'dicas']
+const VIEWS = ['hoje', 'mural', 'lugares', 'chegar', 'lembretes', 'pessoas', 'casa', 'dicas']
 const state = {
   data: null,
+  mural: null,
+  muralDia: 'todos',
+  muralFoto: '',
+  muralFotoAlt: '',
+  muralGaleria: [],
   chegar: null,
   chegarFilter: 'todas',
   chegarQuery: '',
@@ -134,7 +140,7 @@ function render({ force = false, anchorDays = false } = {}) {
   const searchFocused = document.activeElement?.id === 'busca-chegar'
   const selStart = searchFocused ? search.selectionStart : null
   const selEnd = searchFocused ? search.selectionEnd : null
-  const key = [state.view, state.progGeral ? 1 : 0, state.dayIndex, state.lemTab, state.filter, state.chegarFilter, state.dicasFilter, state.personId, state.privado ? 1 : 0].join('|')
+  const key = [state.view, state.progGeral ? 1 : 0, state.dayIndex, state.lemTab, state.filter, state.chegarFilter, state.dicasFilter, state.personId, state.privado ? 1 : 0, state.muralDia, state.muralFoto].join('|')
   const scroller = document.querySelector('.content')
   const keep = key === renderKey && scroller
   const y = keep || anchorDays ? scroller?.scrollTop || 0 : 0
@@ -173,7 +179,48 @@ function render({ force = false, anchorDays = false } = {}) {
     })
   }
   if (!keep) centerActiveTab()
+  syncMuralLightbox()
   document.title = pageTitle(state)
+}
+
+function syncMuralLightbox() {
+  document.querySelector('.mural-lightbox')?.remove()
+  const lightbox = renderMuralLightbox(state)
+  if (lightbox) document.body.insertAdjacentHTML('beforeend', lightbox)
+}
+
+function closeMuralFotoState() {
+  state.muralFoto = ''
+  state.muralFotoAlt = ''
+  state.muralGaleria = []
+}
+
+function openMuralFoto(path, alt, galeria) {
+  state.muralFoto = path
+  state.muralFotoAlt = alt || 'Foto do mural'
+  state.muralGaleria = galeria
+  render({ force: true })
+  document.querySelector('.mural-lightbox-close')?.focus({ preventScroll: true })
+}
+
+function closeMuralFoto() {
+  const foto = state.muralFoto
+  closeMuralFotoState()
+  render({ force: true })
+  const trigger = [...document.querySelectorAll('[data-mural-foto]')].find((el) => el.dataset.muralFoto === foto)
+  trigger?.focus({ preventScroll: true })
+}
+
+function shiftMuralFoto(delta) {
+  const galeria = state.muralGaleria || []
+  if (galeria.length > 1) {
+    const atual = Math.max(0, galeria.indexOf(state.muralFoto))
+    const next = (atual + Number(delta) + galeria.length) % galeria.length
+    state.muralFoto = galeria[next]
+    state.muralFotoAlt = `Foto ${next + 1} de ${galeria.length}`
+  }
+  render({ force: true })
+  document.querySelector('.mural-lightbox-close')?.focus({ preventScroll: true })
 }
 
 function toggleSet(set, id, key) {
@@ -229,7 +276,7 @@ function onClick(event) {
     event.preventDefault()
     return
   }
-  const target = event.target.closest('[data-nav], button[data-day], [data-delta], [data-filter], [data-chegar-filter], [data-dicas-filter], [data-prog], [data-person], [data-done], [data-mala], [data-pdone], [data-dica-item], [data-dica-sabor], [data-lem], [data-ics], [data-install], [data-dismiss-install], [data-reload], [data-xl], [data-copy], [data-copy-endereco], [data-focus-place], [data-menu-open], [data-menu-close]')
+  const target = event.target.closest('[data-nav], button[data-day], [data-delta], [data-filter], [data-chegar-filter], [data-dicas-filter], [data-prog], [data-person], [data-done], [data-mala], [data-pdone], [data-dica-item], [data-dica-sabor], [data-lem], [data-ics], [data-install], [data-dismiss-install], [data-reload], [data-xl], [data-copy], [data-copy-endereco], [data-focus-place], [data-menu-open], [data-menu-close], [data-mural-dia], [data-mural-foto], [data-mural-foto-nav], [data-mural-close]')
   if (!target || !state.data) {
     if (target?.hasAttribute('data-reload')) location.reload()
     return
@@ -246,12 +293,40 @@ function onClick(event) {
     document.querySelector('.menu-btn')?.focus()
     return
   }
+  if (target.hasAttribute('data-mural-close')) {
+    closeMuralFoto()
+    return
+  }
+  if (target.dataset.muralFotoNav) {
+    shiftMuralFoto(target.dataset.muralFotoNav)
+    return
+  }
+  if (target.dataset.muralFoto) {
+    openMuralFoto(
+      target.dataset.muralFoto,
+      target.dataset.muralAlt || 'Foto do mural',
+      String(target.dataset.muralGaleria || target.dataset.muralFoto)
+        .split('|')
+        .map((item) => item.trim())
+        .filter(Boolean),
+    )
+    return
+  }
+  if (target.dataset.muralDia) {
+    state.view = 'mural'
+    state.muralDia = target.dataset.muralDia === 'todos' || state.data.dias.some((day) => day.data === target.dataset.muralDia)
+      ? target.dataset.muralDia
+      : 'todos'
+    render({ force: true })
+    return
+  }
   if (target.dataset.nav) {
     const fromMenu = Boolean(target.closest('.menu-drawer'))
     if (VIEWS.includes(target.dataset.nav)) state.view = target.dataset.nav
     if (target.dataset.lem) state.lemTab = target.dataset.lem
     if (target.dataset.nav === 'hoje') state.progGeral = false
     if (target.dataset.nav === 'dicas' && target.dataset.dicasFilter) state.dicasFilter = target.dataset.dicasFilter
+    if (target.dataset.nav !== 'mural') closeMuralFotoState()
     state.menuOpen = false
     render({ force: true })
     if (fromMenu) scrollPageToTop()
@@ -492,6 +567,17 @@ function bind() {
   }, true)
   const root = document.getElementById('app')
   root.addEventListener('click', onClick)
+  document.body.addEventListener('click', (event) => {
+    const lightbox = event.target.closest('.mural-lightbox')
+    if (!lightbox) return
+    if (event.target.closest('[data-mural-foto-nav]')) {
+      onClick(event)
+      return
+    }
+    if (event.target === lightbox || event.target.closest('[data-mural-close]')) {
+      closeMuralFoto()
+    }
+  })
   root.addEventListener('submit', onSubmit)
   root.addEventListener('change', onChange)
   root.addEventListener('input', (event) => {
@@ -510,6 +596,14 @@ function bind() {
       state.menuOpen = false
       render({ force: true })
       document.querySelector('.menu-btn')?.focus()
+      return
+    }
+    if (event.key === 'Escape' && state.muralFoto) {
+      closeMuralFoto()
+      return
+    }
+    if (state.muralFoto && (event.key === 'ArrowRight' || event.key === 'ArrowLeft')) {
+      shiftMuralFoto(event.key === 'ArrowRight' ? 1 : -1)
       return
     }
     if (!state.data || state.menuOpen || state.view !== 'hoje') return
@@ -554,16 +648,18 @@ async function boot() {
   bind()
   registerSw()
   try {
-    const [viagemRes, iconsRes, chegarRes] = await Promise.all([
+    const [viagemRes, iconsRes, chegarRes, muralRes] = await Promise.all([
       fetch(asset('viagem.json'), { cache: 'no-store' }),
       fetch(asset('icons/icons.json')),
       fetch(asset('como-chegar.json'), { cache: 'no-store' }),
+      fetch(asset('mural.json'), { cache: 'no-store' }),
     ])
     if (!viagemRes.ok) throw new Error('roteiro')
     state.data = await viagemRes.json()
     if (!state.data?.dias?.length || !state.data.viagem?.inicio) throw new Error('formato')
     state.icons = iconsRes.ok ? await iconsRes.json() : {}
     state.chegar = chegarRes.ok ? await chegarRes.json() : null
+    state.mural = muralRes.ok ? await muralRes.json() : null
     if (state.personId && !state.data.participantes.some((p) => p.id === state.personId)) state.personId = ''
     const params = new URLSearchParams(location.search)
     const agora = params.get('agora')
@@ -579,6 +675,7 @@ async function boot() {
     if (dia) {
       const index = state.data.dias.findIndex((day) => day.data === dia)
       if (index >= 0) state.dayIndex = index
+      if (state.view === 'mural' && (dia === 'todos' || index >= 0)) state.muralDia = dia
     }
     if (!state.data.lugares.some((p) => p.id === state.housePlaceId)) {
       state.housePlaceId = state.data.lugares[0]?.id || ''

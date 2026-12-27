@@ -104,6 +104,8 @@ self.addEventListener('fetch', (event) => {
     || url.pathname.endsWith('como-chegar.json')
     || url.pathname.endsWith('looks-familia.json')
     || url.pathname.endsWith('wishlist-familia.json')
+    || url.pathname.endsWith('mural.json')
+    || url.pathname.endsWith('mural/acervo/manifest.json')
     || url.pathname.endsWith('index.html')
     || url.pathname.endsWith('familia.html')
     || url.pathname.endsWith('apresentacao-kombi-disney.html')

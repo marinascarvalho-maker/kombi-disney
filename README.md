@@ -30,6 +30,8 @@ Para simular o dia, acrescente na URL (horário de Orlando):
 
 O único arquivo de dados públicos é `public/viagem.json`. Edite esse arquivo (dias, lugares, lembretes, participantes, clima). Não espalhe esses dados no código.
 
+O mural da viagem fica em `public/mural.json`. Cada dia tem `fotos` (só as marcadas com ❤️ pela Marina), `video` (mini vídeo do dia, com título, legenda e pôster opcional) e `diario`. Os arquivos de mídia ficam em `public/mural/acervo/`, com o catálogo em `public/mural/acervo/manifest.json`. A aba **Mural de Fotos e Diário de Viagem** aparece no app do grupo e em `familia.html`.
+
 A apresentação interativa da viagem fica em `public/apresentacao-kombi-disney.html` e é publicada em `./apresentacao-kombi-disney.html`.
 
 Depois:
@@ -88,6 +90,7 @@ As figurinhas em `public/icons/` são para o uso privado da família.
 ## O que o app mostra
 
 - **Hoje:** contagem até 26/12, “Dia X de 13” com o próximo horário em destaque, ou “Viagem concluída”. Dá para deslizar ou tocar nos dias. No fim da página, em Programação Geral e em Lembretes → Úteis, ficam os links **Abrir Apresentação Interativa da Viagem** e **Baixar Apresentação (Arquivo Offline)**.
+- **Mural:** fotos marcadas com ❤️ pela Marina, mini vídeo do dia e diário, com filtro por dia e visualização geral.
 - **Dia:** look do dia, clima, sugestão de roupa, status do ingresso, horário (ou “a confirmar”, sem inventar), tempo e km da casa, botões do Google Maps, Waze e Apple Maps.
 - **Lugares:** parques, compras, restaurantes e passeios.
 - **Como Chegar:** endereços, distância e tempo de carro a partir da casa, com busca, filtro por categoria e botões para copiar o endereço ou abrir o Google Maps e o Waze.

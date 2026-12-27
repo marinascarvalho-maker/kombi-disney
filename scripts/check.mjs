@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { clothingAdvice } from '../src/lib/clothes.js'
 import { decryptJson } from '../src/lib/crypto.js'
 import { currentItemIndex, nextItemIndex, openState } from '../src/lib/hours.js'
@@ -9,6 +9,7 @@ import { fillRoute, ingressoLabel, safeMailto, safeTel, statusLabel, titleCasePt
 import { countdownLabel, formatLong, fortalezaNow, orlandoNow, orlandoWallToDate, tripPhase } from '../src/lib/time.js'
 import { renderLooks } from '../src/familia-looks.js'
 import { renderWishlist } from '../src/familia-wishlist.js'
+import { renderMural, renderMuralLightbox } from '../src/mural.js'
 
 const viagem = JSON.parse(readFileSync('public/viagem.json', 'utf8'))
 const chegar = JSON.parse(readFileSync('public/como-chegar.json', 'utf8'))
@@ -954,6 +955,89 @@ for (const local of locaisChegar) {
 }
 assert.equal(chegar.origem.endereco.includes('16284 St Martin St'), true)
 assert.equal(JSON.stringify(chegar).includes('FAMILY_CODE'), false)
+
+const mural = JSON.parse(readFileSync('public/mural.json', 'utf8'))
+const muralManifest = JSON.parse(readFileSync('public/mural/acervo/manifest.json', 'utf8'))
+assert.equal(mural.titulo, 'Mural de Fotos e Diário de Viagem')
+assert.equal(mural.titulo, titleCasePt(mural.titulo))
+assert.equal(mural.dias.length, 13)
+assert.deepEqual(mural.dias.map((dia) => dia.data), viagem.dias.map((dia) => dia.data))
+assert.equal(mural.dias[0].data, '2026-12-26')
+assert.equal(mural.dias.at(-1).data, '2027-01-07')
+assert.equal(mural.acervo.fotos, 26)
+assert.equal(mural.acervo.videos, 1)
+assert.equal(mural.acervo.desde, '2026-12-26')
+assert.equal(muralManifest.fotos, 26)
+assert.equal(muralManifest.videos, 1)
+assert.equal(muralManifest.total, 27)
+assert.equal(muralManifest.midias.length, 27)
+assert.equal(muralManifest.midias.filter((item) => item.tipo === 'foto').length, 26)
+assert.equal(muralManifest.midias.filter((item) => item.tipo === 'video').length, 1)
+assert.equal(muralManifest.midias.every((item) => item.coracao_marina === false), true)
+for (const dia of mural.dias) {
+  assert.equal(Array.isArray(dia.fotos), true, dia.data)
+  assert.equal(dia.fotos.length, 0, dia.data)
+  assert.equal(typeof dia.video?.arquivo, 'string', dia.data)
+  assert.equal(typeof dia.diario?.texto, 'string', dia.data)
+}
+for (const midia of muralManifest.midias) {
+  assert.match(midia.arquivo, /^mural\/acervo\/\d{4}-\d{2}-\d{2}\/[a-z0-9._-]+\.(jpg|mp4)$/)
+  assert.equal(existsSync(`public/${midia.arquivo}`), true, midia.arquivo)
+}
+const fotosAcervo = readdirSync('public/mural/acervo/2026-12-26').concat(readdirSync('public/mural/acervo/2026-12-27'))
+assert.equal(fotosAcervo.filter((name) => name.endsWith('.jpg')).length, 26)
+assert.equal(fotosAcervo.filter((name) => name.endsWith('.mp4')).length, 1)
+const muralPublico = `${JSON.stringify(mural)}\n${JSON.stringify(muralManifest)}`.toLowerCase()
+for (const needle of ['passaporte', 'localizador', 'senha', 'whatsapp', '@s.whatsapp.net', 'jid', 'código da porta', 'codigo da porta']) {
+  assert.equal(muralPublico.includes(needle), false, needle)
+}
+assert.equal(/\b5585\d{8,}\b/.test(muralPublico), false)
+const muralHtml = renderMural({ data: viagem, mural, muralDia: 'todos' })
+assert.match(muralHtml, /Mural de Fotos e Diário de Viagem/)
+assert.match(muralHtml, /Visualização Geral/)
+assert.match(muralHtml, /Mural de Fotos/)
+assert.match(muralHtml, /Mini Vídeo do Dia/)
+assert.match(muralHtml, /Diário do Dia/)
+assert.match(muralHtml, /❤️/)
+assert.match(muralHtml, /26 fotos e 1 vídeo desde 26\/12/)
+assert.match(muralHtml, /data-mural-dia="todos"/)
+assert.match(muralHtml, /data-mural-dia="2026-12-26"/)
+assert.match(muralHtml, /data-mural-dia="2027-01-07"/)
+assert.equal(muralHtml.includes('data-mural-foto='), false)
+const muralDia26 = renderMural({ data: viagem, mural, muralDia: '2026-12-26' })
+assert.match(muralDia26, /Sábado, 26 de Dezembro/)
+assert.equal(muralDia26.includes('Domingo, 27 de Dezembro'), false)
+const muralComFoto = structuredClone(mural)
+muralComFoto.dias[0].fotos = [{ arquivo: 'mural/acervo/2026-12-26/2026-12-26-01.jpg', legenda: 'Bom Dia na Viagem' }]
+muralComFoto.dias[0].video = {
+  arquivo: 'mural/acervo/2026-12-26/2026-12-26-15.mp4',
+  titulo: 'Chegada em Orlando',
+  legenda: 'Primeiro mini vídeo',
+  poster: 'mural/acervo/2026-12-26/2026-12-26-01.jpg',
+}
+muralComFoto.dias[0].diario = { titulo: 'Chegada', texto: 'A Kombi chegou e o dia começou feliz.' }
+const muralFotoHtml = renderMural({ data: viagem, mural: muralComFoto, muralDia: '2026-12-26' })
+assert.match(muralFotoHtml, /data-mural-foto="mural\/acervo\/2026-12-26\/2026-12-26-01.jpg"/)
+assert.match(muralFotoHtml, /Bom Dia na Viagem/)
+assert.match(muralFotoHtml, /<video controls playsinline preload="metadata" poster="/)
+assert.match(muralFotoHtml, /Chegada em Orlando/)
+assert.match(muralFotoHtml, /A Kombi chegou e o dia começou feliz/)
+const muralLightboxHtml = renderMuralLightbox({
+  muralFoto: 'mural/acervo/2026-12-26/2026-12-26-01.jpg',
+  muralFotoAlt: 'Bom Dia na Viagem',
+  muralGaleria: ['mural/acervo/2026-12-26/2026-12-26-01.jpg', 'mural/acervo/2026-12-26/2026-12-26-02.jpg'],
+})
+assert.match(muralLightboxHtml, /data-mural-close/)
+assert.match(muralLightboxHtml, /Anterior/)
+assert.match(muralLightboxHtml, /Próxima/)
+assert.match(readFileSync('src/render.js', 'utf8'), /\['mural', 'Mural'/)
+assert.match(readFileSync('src/render.js', 'utf8'), /Mural de Fotos e Diário de Viagem/)
+assert.match(readFileSync('src/main.js', 'utf8'), /mural\.json/)
+assert.match(readFileSync('src/familia.js', 'utf8'), /mural\.json/)
+assert.match(readFileSync('src/main.js', 'utf8'), /data-mural-foto/)
+assert.match(readFileSync('src/familia.js', 'utf8'), /data-mural-foto/)
+assert.match(readFileSync('src/styles.css', 'utf8'), /\.mural-lightbox/)
+assert.match(readFileSync('scripts/build-sw.mjs', 'utf8'), /mural\.json/)
 
 if (code) {
   const abertoPrivado = await decryptJson(enc, code)
